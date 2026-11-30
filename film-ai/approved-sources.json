@@ -8175,6 +8175,66 @@
         "sha256": "d7ee322f18da7303cd2dea9ae608bc1f46b91f905693fd6052e5011d5f9ed685"
       }
     ],
+    "src-9841f35466286b51": [
+      {
+        "src": "film-ai/shots/WORKCONCEPT-20261118-src-9841f35466286b51.webp",
+        "sha256": "bbd52b2fc51be9846eb46a3325aebe99a64091e2c119beb921c25845b6e0312a"
+      },
+      {
+        "src": "film-ai/src-9841f35466286b51.jpg",
+        "sha256": "6be9d8511c5c1678695e22c89c25486bd6994a6fd2ce10f8ce7377e6cf2ea57d"
+      }
+    ],
+    "src-997a1914ff0b75c1": [
+      {
+        "src": "film-ai/decks/film-src-997a1914ff0b75c1.webp",
+        "sha256": "95209a37c87f28ff3364fcd30a974b2a75181d4d82af71c52fb02def353cc6f1"
+      },
+      {
+        "src": "film-ai/src-997a1914ff0b75c1.jpg",
+        "sha256": "a39fd2afcb3477075469a79c86cf6c623dd57ae40892a123c732bd1368c55085"
+      }
+    ],
+    "src-99ad3d6f5bf4ec2d": [
+      {
+        "src": "film-ai/shots/WORKCONCEPT-20261118-src-99ad3d6f5bf4ec2d.webp",
+        "sha256": "be8ae2acb8e5f5872317e2449114ccc1d96cf46a6fc0d2b9a7f20cd2af2b50e0"
+      },
+      {
+        "src": "film-ai/src-99ad3d6f5bf4ec2d.jpg",
+        "sha256": "323e091ee2940dd02916f1dce09aea7abdabdf87d0e94c636db182d390cf88df"
+      }
+    ],
+    "src-9ad262bbdb2e813f": [
+      {
+        "src": "film-ai/shots/WORKCONCEPT-20261118-src-9ad262bbdb2e813f.webp",
+        "sha256": "5831e14a18b3cfb738006e64e0dbc5c06bfb3f128399202579186e00ace7e8fc"
+      },
+      {
+        "src": "film-ai/src-9ad262bbdb2e813f.jpg",
+        "sha256": "3558bfacc8fd27888f63834040ba9ea0178bcacafe181d01721f4d7ce17346c9"
+      }
+    ],
+    "src-9b388fba10e9e1bd": [
+      {
+        "src": "film-ai/shots/WORKCONCEPT-20261124-reflection-in-a-dead-diamond-2025-gpt.webp",
+        "sha256": "40d9b116be2d1424d29733f10ff7ef9dc788aadd8fe4d6447c2635fc8c158d10"
+      },
+      {
+        "src": "film-ai/src-9b388fba10e9e1bd.jpg",
+        "sha256": "4909e78726bed948f389bd6fd4cb1ed252a06a83c34e2be4a8575d64c3dc0154"
+      }
+    ],
+    "src-9cf37f25546d7065": [
+      {
+        "src": "film-ai/shots/YS-20261106F4-CL68-src-9cf37f25546d7065-006.webp",
+        "sha256": "b3b4c60e9a74a08380af455170f87f2e9242fa86108e142af9fe555e4ed03161"
+      },
+      {
+        "src": "film-ai/src-9cf37f25546d7065.jpg",
+        "sha256": "4c829804d737bcf95720f8d6cf505dfbfc1fc79f6592780da04a61364a31efa4"
+      }
+    ],
     "tampopo-1985": [
       {
         "src": "film-ai/decks/film-tampopo-1985.webp",

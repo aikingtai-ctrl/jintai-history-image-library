@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T09:46:46.963031+08:00",
+  "updated_at": "2026-11-30T14:01:28.410497+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -6071,6 +6071,195 @@
       "sha256": "db7264c17af611d5dc273eacaee386b98e70d758ad32786a9fb5092a89d5aa50",
       "reason": "黑白女子与男孩室内对话同 1995 彩色影片制式冲突，且不呈足球/球队。",
       "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-986cb92a02392804",
+      "src": "film-ai/src-986cb92a02392804.jpg",
+      "sha256": "fab4a00bea62cb7b7a03e233b901fd2b5ea227b2a620f2f131855cca3992fc0c",
+      "reason": "黑白成人女性抱男童不指向两男孩河上主线，人物/原帧身份不可核；暂缓。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9893421b197c4383",
+      "src": "film-ai/src-9893421b197c4383.jpg",
+      "sha256": "c18490d3d7de43de665877a6c50ca3ff2abdf3c536f063daa668eb3e6fc0b2f5",
+      "reason": "三人围着镜头与器材讨论，明显是拍摄现场/工作照，不是影片内场景。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-99d3a7396b177097",
+      "src": "film-ai/src-99d3a7396b177097.jpg",
+      "sha256": "239bb4fc0712f2962b57ea17d6119c20a2b502089eef530bae5a05b233c8e767",
+      "reason": "雨玻璃后两名近现代样貌男子与古村/世纪之交锚点不一致，尚未查明是否串片。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9a1ee95df0256c9f",
+      "src": "film-ai/src-9a1ee95df0256c9f.jpg",
+      "sha256": "d030e2ce6a3e734523c03082f7183855bf2a1677e163ff7ce343e0f0aa49c2cc",
+      "reason": "单人牛仔近景人物身份不可核；可能是其他西部片泛图，暂缓。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9a290bea89a77c03",
+      "src": "film-ai/src-9a290bea89a77c03.jpg",
+      "sha256": "4a65706c9df75552361caa66256e00552ea7fbd6124f32c2ca62c90c7f429eaf",
+      "reason": "猪肉屠宰特写与片名有粗泛联想，但无电影人物、餐馆或镜头证据且易误读为原案画面。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9a29301d400ecfd8",
+      "src": "film-ai/src-9a29301d400ecfd8.jpg",
+      "sha256": "aaeae387388524790bdfa8a666fbf0d07418b6f4511fdfc3f190cea07ea498b5",
+      "reason": "黑白侧脸和蓝色弧线是抽象徽记/海报式设计，不是可用第二剧照。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9a5b6e252acef7b9",
+      "src": "film-ai/src-9a5b6e252acef7b9.jpg",
+      "sha256": "da056f345bbcf724eb87ce6199e95ae74b6684a707501a63ec3ac58f50bd1bc9",
+      "reason": "单独东亚商务男士头像缺 Bond/赌场剧情锚点，人物身份及串片可能性未排除。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9aaabb4a12cd3d13",
+      "src": "film-ai/src-9aaabb4a12cd3d13.jpg",
+      "sha256": "222857bc951d271d31b2dede03cf71cde1d56b74377561ca92ac6c1edcad0243",
+      "reason": "舞台吉他手可能被误认作 Hendrix 原始影像，具体表演者/帧/年份未能核实。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9ab44042a058ce86",
+      "src": "film-ai/src-9ab44042a058ce86.jpg",
+      "sha256": "0e95edb2fa8fd045f1ced530afe42face153ea1fbb22c6e38e9a48fa4b10d3cf",
+      "reason": "画面直接写 EL BUEN VALLE，是片名字卡/风景标题设计，不是第二纪实场景。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9b21d9946025ea18",
+      "src": "film-ai/src-9b21d9946025ea18.jpg",
+      "sha256": "63292022b290e5ab88b247962f8b52999341c8f3438e7d9efe469dcbfda8ef94",
+      "reason": "仅手触青苔特写，泛自然素材，缺人物/年代/影片专属锚点。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9b5630bd0987f6a5",
+      "src": "film-ai/src-9b5630bd0987f6a5.jpg",
+      "sha256": "a1df2628a863630e05da9a1d12c3a3797d20699a42cc96189afcaf34b80f7296",
+      "reason": "背光卧室人影泛恐怖画面，无法确认人物、地点或片目关联。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9b665af668f20861",
+      "src": "film-ai/src-9b665af668f20861.jpg",
+      "sha256": "61d51fcdf1d729b23f53b977c85a5dddda70b66976d68e71a574bccb9a67862f",
+      "reason": "竖版 WITHOUТ WARNING 字样与灾难图像是宣传海报，不是第二场景。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9ba6621a23a5aff1",
+      "src": "film-ai/src-9ba6621a23a5aff1.jpg",
+      "sha256": "ee317f55aad452db8f40cc4ef588bcbcc87e6f7303652c4ac70a697b8e250af2",
+      "reason": "三人黑白家庭肖像是否为弗兰克家族真照片未核；历史人物相貌不可猜认。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9bb951d1ef23e538",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-9bb951d1ef23e538.webp",
+      "sha256": "a1c2bf5fe645f10f8b2a1c64f1c8741268ff00f243c51151e9b8c7e90fda711c",
+      "reason": "海峡战士图与既审 300-2006 第1图 SHA 完全相同，禁止以来源ID新建影片卡；待合并后复审。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9bb951d1ef23e538",
+      "src": "film-ai/src-9bb951d1ef23e538.jpg",
+      "sha256": "55dc6bc7155bb6ba78385a25dc88db87fdfa94c836e3d3b8cc1fd947dda31778",
+      "reason": "宫廷人物图有题材关联但同片来源别名未入库；待 canonical 片目与图库复审。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9bedd301fa56948d",
+      "src": "film-ai/src-9bedd301fa56948d.jpg",
+      "sha256": "a0161038a09edec8007e926789eee30b75348d7c437fb9c3b169ab964698bf01",
+      "reason": "单人男子肖像缺妻儿/归乡/身份情节锚点，演员外观不可凭感官认定。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9bf31f75cd3197b9",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-9bf31f75cd3197b9.webp",
+      "sha256": "b34ebf5e0e4b1246d01321284479bd8fa0d50fa08d1d4e99995a7cec7bbe1385",
+      "reason": "精确复用 canonical se7en-1995 已准入图，必须先合并同片别名，不得新增卡或重复上架。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9bf31f75cd3197b9",
+      "src": "film-ai/src-9bf31f75cd3197b9.jpg",
+      "sha256": "9e4f984f6a1b1ab40f03fce3813ba188a7931dfafedf8811df622fa685acdb6f",
+      "reason": "红光走廊两名白人搭档与原片 Somerset/Mills 主要探员组合不符；疑混片生成图。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9c3a172e04476e47",
+      "src": "film-ai/src-9c3a172e04476e47.jpg",
+      "sha256": "2861cb5edf1a00f501e2ab01a1f8a0e9824779b701f3ee7772da3f512c94b672",
+      "reason": "男女头像加下方拼图是竖版宣传海报，不是可作为第二场景的剧照。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9c5206ab98d49e67",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-9c5206ab98d49e67.webp",
+      "sha256": "88a2de57614b6e8603e1d2436998d9689893f924c0d9f264d0a95819edf3aecc",
+      "reason": "苏式公寓内独坐人物是主题级猜想，缺原片场景与角色锚点。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9c5206ab98d49e67",
+      "src": "film-ai/src-9c5206ab98d49e67.jpg",
+      "sha256": "c7820fab616b4ee47374c8f824ffe357843750b78927b4c98e9ae3470299fea8",
+      "reason": "蓝幕前现代人物剪影与01形式差异大，但仍无原片身份或故事锚点，暂缓。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9c8848cab094035a",
+      "src": "film-ai/src-9c8848cab094035a.jpg",
+      "sha256": "6445a18d23cd3b995e92980f3e2779f7aa5ae1cab36b984e86e718925f979f7a",
+      "reason": "单人礼服站在媒体墙前是红毯/宣传照，不是电影剧情场景。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9ca4c80b4f2337c8",
+      "src": "film-ai/src-9ca4c80b4f2337c8.jpg",
+      "sha256": "2a954112fb6f9dce06f9b52268216bff52f6cbcbdfcef410d276bde84e819c81",
+      "reason": "仅秋树公路与汽车，缺人物和影片专属情节锚点。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9cd32c4fb3300504",
+      "src": "film-ai/src-9cd32c4fb3300504.jpg",
+      "sha256": "c51589dcb406423491acf2a76af32f6e1704b33ba44ba32b0d3a45cf212dcf76",
+      "reason": "沙滩落日置于钥匙孔轮廓是海报式象征插图，不是电影剧情场景。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9ced1b1517ebab67",
+      "src": "film-ai/src-9ced1b1517ebab67.jpg",
+      "sha256": "40c7bbe23299840addd9c7047281608db7442d64756f824499540aa8a97ec3f7",
+      "reason": "家庭群像上叠加 LUCAS BARNES 等虚构人员字卡，非原片演员署名及非纯场景。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9d48010a91e51e81",
+      "src": "film-ai/src-9d48010a91e51e81.jpg",
+      "sha256": "bf754102b1a2f126eec6e1ca94bc8b645e7b212255c42896f5ed79057f033712",
+      "reason": "图片直接写另一片名 Der stille Weg，属于串片字卡/海报，不可用。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9d60b6d0a26435e6",
+      "src": "film-ai/src-9d60b6d0a26435e6.jpg",
+      "sha256": "3eeae216f157de907662f2aee33aba4d2ed9982736bb1176f2582a6f16f80e5b",
+      "reason": "单人中年女星肖像未证实为片内人物或原帧，缺芭蕾场景锚点。",
+      "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
