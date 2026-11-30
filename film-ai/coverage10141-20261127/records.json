@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 43,
+  "generated": 54,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2218,6 +2218,264 @@
       "adaptationNote": "按该作品首条可核对画面描述生成；未证实为影片开场首镜，因此明确标注非首镜。未沿用通用设备风格模板。"
     },
     {
+      "wid": "src-wd-q1662410",
+      "title": "你在战争中做了什么，爸爸？",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1662410.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1662410.png",
+        "sha256": "8f01a8520f82b4b848cc0fd96a5e8c8d0509f6afcaac103a1900f77973992d5f",
+        "bytes": 2680094,
+        "width": 1926,
+        "height": 817,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "1034f43c534f83525e326349c8b72bb150241faeeba1fe47eddb87247802d2be",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "二战西西里村庄广场，穿朴素军服的成年美军军官与意大利军官站在石拱门下交谈，身后村民为节庆悬挂彩旗、摆放长桌。",
+      "actualPrompt": "Create one original cinematic photographic content-reference frame of a lighthearted wartime comedy set in a small Sicilian village during World War II. Two fully clothed ADULT officers, one American in olive field uniform and one Italian in plain gray-green uniform, stand under a weathered stone arch speaking with slightly puzzled but friendly expressions. Their hands are empty and relaxed. Behind them adult villagers prepare a peaceful square with a long wooden table, simple unmarked earthenware jugs and colorful pennant bunting, sunlit stucco houses and old shutters. Late-afternoon Mediterranean light, warm dusty ochre and muted olive colors, 1960s color-film grain, natural eye-level wide 2.35:1 photographic composition, gentle comic tension. Original fictional faces, no famous actors, no battle, drunkenness, injuries, weapons aimed at anyone, extremist symbols, legible text, captions, logos, poster or collage. AI content concept, not an authentic film frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/19557-WHAT-DID-YOU-DO-IN-THE-WAR-DADDY?cxt=filmography",
+          "basis": "AFI确认1966年Blake Edwards作品，西西里村庄意军愿意在足球赛和年度节庆之后投降"
+        }
+      ],
+      "adaptationNote": "首条是通用空间确立术语，无具体首镜依据。根据AFI的村庄投降与保留节庆情节构思，明确非首镜，省略战斗、醉酒和性情节。"
+    },
+    {
+      "wid": "src-wd-q1674804",
+      "title": "猛鬼嬉春",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674804.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1674804.png",
+        "sha256": "50a7c0aec1c81c50076f071869f2d01cb5a8e6f17c18093151d739929030deba",
+        "bytes": 2597479,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "dfee471c2ecc45ce076a1ec4d26e64e27c96303677a716a465b006e0aad2573d",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "维多利亚时代的夜间古宅门厅，两名穿深色外套的原创成年侦探提灯观察一尊完整穿衣的普通商店假人，阴影夸张而带喜剧感。",
+      "actualPrompt": "Create one original cinematic photographic comic-gothic content-reference scene set in a Victorian English mansion at night. Two fully clothed original ADULT male detectives in dark wool coats, waistcoats and bowler hats stand in a dusty entrance hall, sharing baffled expressions while examining an ordinary wooden shop mannequin dressed modestly in a long high-neck Victorian dress. One detective holds a small lantern at chest height; the other holds a closed notebook. The mannequin is clearly a normal inanimate display prop, no human transformation. Ornate stairs, faded wallpaper, an umbrella stand, exaggerated long shadows, cool moonlight and warm lantern light, playful theatrical 1960s British color-film texture, eye-level medium-wide 1.85:1 composition. No kidnapping, restrained people, nudity, injuries, violence, actor likenesses, readable text, lettering, logos, poster or collage. An AI content concept, not a real movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.bfiplayerclassics.com/studiocanal-films/videos/carry-on-screaming",
+          "basis": "BFI发行页确认侦探调查古宅与假人谜团的喜剧恐怖情节；门厅调查为概念推断"
+        }
+      ],
+      "adaptationNote": "首条为终章留白模板，无首镜依据。依据BFI发行简介的侦探、古宅和商店假人线索作内容构思，取消绑架与人体变化过程，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1674806",
+      "title": "艳后嬉春",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674806.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1674806.png",
+        "sha256": "6a714f380cf0b95560de0874899a99b71215bc0be2e77212998d488a3c88d0c4",
+        "bytes": 2864026,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "27247b3e27c8da5d3160e9bf10255d2f90eeea6f4755436fb16b7e928cb9c15c",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "古罗马宫廷喜剧概念，穿完整白色长袍与紫披巾的成年统治者，面对一名拘谨的成年侍卫，两人站在明亮石柱廊中，远处可见埃及风格装饰。",
+      "actualPrompt": "Create one original cinematic photographic historical-comedy content-reference image. In a brightly lit ancient Roman palace colonnade, a fully clothed middle-aged adult ruler in a long white tunic, modest draped toga, purple shoulder cloth and small laurel wreath looks with theatrical exasperation at a nervous adult attendant wearing a knee-length red tunic, plain bronze breastplate and sandals. The attendant stands with empty hands clasped awkwardly. Cream stone columns, mosaic floor, a potted palm and restrained Egyptian-inspired decorative panels in the distant background. Warm Mediterranean studio daylight, cheerful but dignified 1960s British color-cinema texture, original fictional faces, clean medium-wide landscape 1.85:1 frame. No nudity, seductive pose, enslavement, combat, readable inscriptions, actor portraits, captions, logos, poster or collage. An AI content-reference concept based on a film synopsis, not an actual still or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/gb/movie/carry-on-cleo/umc.cmc.22jhrjlhzsl5m2gdvicfgsonh",
+          "basis": "STUDIOCANAL发行页确认1964年Gerald Thomas作品，古罗马与埃及宫廷的历史喜剧"
+        },
+        {
+          "url": "https://www.bfi.org.uk/film/abca6bf3-5e6e-580b-9bd8-89e7c2612be2/carry-on-cleo",
+          "basis": "BFI核对作品身份、1964年份与导演"
+        }
+      ],
+      "adaptationNote": "首条为沙漠长焦模板，无可核实首镜。根据官方发行简介的古罗马与埃及宫廷喜剧情节创作原创人物，完整穿衣，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1674807",
+      "title": "儍兵嬉春",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674807.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1674807.png",
+        "sha256": "3489d0e3979001e3eff3bd2348b2535d200ac63189116f207a37fa2b2963df02",
+        "bytes": 2709952,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0c4d4aad40f979975897a7c1a94234a185b6c9f7268e7cdf8e1d3d3df233a076",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "二十世纪初沙漠军营内，两名新加入法国外籍军团的成年英国男子穿朴素浅色军服，提着旧行李站在土墙拱门前，成年军士困惑地打量他们。",
+      "actualPrompt": "Create one original cinematic photographic desert-camp comedy content-reference scene around 1906. Two fully clothed ADULT British new recruits, a tall earnest man in his twenties and a shorter practical middle-aged companion, stand awkwardly inside the shaded archway of a simple French Foreign Legion desert fort, wearing modest pale-khaki tunics, trousers, boots and plain white kepi caps. Each carries a small battered suitcase. A fully clothed adult sergeant in a slightly darker plain tunic studies them with a puzzled raised eyebrow, hands resting at his sides. Sunlit sandy courtyard beyond, rough pale adobe walls, a water barrel and a neatly coiled rope, muted warm sand and cool shade, natural 1960s color-film grain, eye-level medium-wide 1.85:1 composition, gentle original comedy. Original fictional faces, no famous actors, ethnic caricatures, battle, weapons drawn, readable insignia, text, captions, logos, poster or collage. An AI content concept, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.acmi.net.au/works/92986--follow-that-camel/",
+          "basis": "ACMI确认1967年Gerald Thomas作品，1906年遭诬陷的Bertram West与随从到非洲加入外籍军团"
+        }
+      ],
+      "adaptationNote": "首条是通用亚热带火车模板；依据ACMI馆藏简介中1906年英国男子与随从加入外籍军团的情节构思，明确非首镜，避免民族刻板人物造型和战斗。"
+    },
+    {
+      "wid": "src-wd-q1674812",
+      "title": "烏龍城殲霸戰",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674812.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1674812.png",
+        "sha256": "dca1aea35fe1a46a8a349aa314bef7f6e07d53c88f1e0b65106533da278448db",
+        "bytes": 2791234,
+        "width": 1705,
+        "height": 923,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "26da6cf4522d43f33509843c02a852d64110e78e4d7efcc06e4c4eec615957a7",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "荒野西部木板街道，一名朴素背心和圆顶帽的成年英国水管工提着工具箱，困惑地看着胸前临时佩戴的星形徽章，身后几名成年镇民站在店廊。",
+      "actualPrompt": "Create one original cinematic photographic Western-comedy content-reference frame. An earnest fully clothed ADULT British plumber in his thirties stands on the timber boardwalk of a dusty old American frontier town. He wears a plain cream shirt, dark waistcoat, slightly ill-fitting brown jacket, simple bowler hat and worn trousers. He carries a small wooden toolbox containing a visible wrench in his left hand and looks down in comic bewilderment at a small plain five-point marshal badge pinned to his vest. Three fully clothed adult townspeople watch curiously from a wooden shop porch behind him. Warm dusty daylight, unmarked timber facades, a water trough, natural 1960s color-film grain, eye-level medium-wide 1.85:1 composition, original fictional faces. No guns drawn, confrontation, violence, readable shop signs, captions, logos, actor likenesses, poster or collage. An AI content concept, not an authentic movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.netflix.com/title/70271177",
+          "basis": "官方播放简介明确英国水管工在Stodge City被误当警长；场景是该情节的概念推断，非首镜"
+        }
+      ],
+      "adaptationNote": "首条是通用移轴术语，依据官方播放简介的水管工被误认警长情节作内容构思；资料年份有1965/1966发行差异，不改库中年份，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1691545",
+      "title": "義氣雄風",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1691545.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1691545.png",
+        "sha256": "bd90ff0d6b6403efc80f382ef75c8d01def8e0717559c5f2008b433c998f7f53",
+        "bytes": 2769466,
+        "width": 1931,
+        "height": 814,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "6a419e26919b2140fe1b0672b3e696e57ac57da4ca96580c6d9894f847bce05c",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "蒙大拿牧场黄昏，一老一少两名成年牛仔并肩骑马沿木围栏慢行，远处牛群与开阔山地，沉静而有旅途感。",
+      "actualPrompt": "Create one original cinematic photographic Western content-reference frame. At a Montana cattle ranch in the late nineteenth century, two fully clothed ADULT cowboys, one weathered man around fifty and one younger man in his late twenties, ride calm horses side by side at a slow walk along a long timber fence. They wear plain felt hats, faded wool or cotton shirts, dusty waistcoats, trousers and practical boots; the older man has a muted brown coat, the younger a blue-gray shirt. Small cattle silhouettes graze in distant open pasture beneath low rugged mountains. Warm late-afternoon sun and cool blue mountain shadows, expansive muted ochre grass, natural early-1970s color 35mm film texture, eye-level wide 2.35:1 composition, quiet companionship and uncertainty. Original fictional faces, no recognizable actors. No robbery, weapons drawn, confrontation, injuries, dead bodies, readable text, captions, logos, poster or collage. AI content concept based on a film synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/54172-WILD-ROVERS",
+          "basis": "AFI确认1971年Blake Edwards作品，蒙大拿Buckman牧场工作的Ross和Frank牛仔伙伴"
+        }
+      ],
+      "adaptationNote": "首条是通用红外巨云模板，依据AFI中蒙大拿牧场两名牛仔伙伴的内容构思，省略伤亡和抢劫，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1698632",
+      "title": "给总统的吻",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1698632.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1698632.png",
+        "sha256": "462e5fe180eed05a82bba695740b62b99e9a1027bd6b7df27a4c01a1cd859cfa",
+        "bytes": 2604357,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "980232ab42359978e2eda5c80202263a25e09d02039fe5d14d763611ecddebe9",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "六十年代白宫风格办公室，成年女总统穿端庄深色套装坐在书桌后审阅无字文件，穿西装的丈夫在旁扶着椅背，略显无所适从。",
+      "actualPrompt": "Create one original cinematic photographic political-domestic comedy content-reference scene set in the early 1960s. A fictional fully clothed middle-aged ADULT woman president in a modest tailored charcoal skirt suit and pale blouse sits behind a substantial wooden desk in a bright White House-style oval office, calmly reviewing blank papers. Beside the desk her fully clothed adult husband in a gray business suit, white shirt and narrow tie rests one hand on the back of a visitor chair, looking mildly unsure of what to do. They have distinct original fictional faces and warm restrained comic expressions. Tall curtains, an old desk telephone, simple shaded lamp and tasteful period furniture, soft window daylight, elegant monochrome 1960s 35mm photographic grain, medium-wide 1.85:1 landscape composition. No real politicians, recognizable actors, readable documents, seals, slogans, logos, captions, poster or collage. AI content concept, not an authentic movie still or a verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/18609-KISSES-FOR-MY-PRESIDENT",
+          "basis": "AFI确认1964年Curtis Bernhardt作品，虚构女总统Leslie McCloud与丈夫Thad的家庭及角色错位喜剧"
+        }
+      ],
+      "adaptationNote": "首条为通用70毫米器材模板；依据AFI的女总统与丈夫角色变化的喜剧情节构思，不使用真实政治人物，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1713546",
+      "title": "少年邦纳",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1713546.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1713546.png",
+        "sha256": "c32d1882fd2b960f1f78a3a8c6afc833c6348a320403562a90ea58f06f4ee087",
+        "bytes": 2901995,
+        "width": 1932,
+        "height": 814,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "7329a26e6240829a9c29535d98cfaf24e6e43bc9bb04b5345a8589bb4bdbcc8b",
+      "referenceLabel": "开场段落 AI 参考图（非原片帧）",
+      "scene": "黑白牛仔竞技场，成年骑手被公牛甩离鞍背的瞬间，宽阔沙地与远方围栏形成远景，表现开场回忆中的竞技失利；无受伤细节。",
+      "actualPrompt": "Create one original black-and-white cinematic rodeo memory reference frame. In a dusty American rodeo arena around 1970, a fully clothed ADULT professional cowboy in a plain felt hat, long-sleeved denim shirt, jeans, boots and leather riding chaps is briefly airborne just above and to the side of a powerful bucking bull, as in a normal sporting dismount. His body is balanced with arms spread, no injury or impact shown. The bull is healthy, its legs and muscular body anatomically coherent; no sharp implements. A low wooden fence and small distant spectator silhouettes define the broad arena. High-contrast monochrome 35mm grain, bright dry dust, a fleeting frozen memory quality, medium-distant wide 2.35:1 landscape composition with plenty of surrounding arena. Original fictional adult rider, no actor likeness. No wounds, blood, trampling, text, credits, logos, captions, poster or collage. AI interpretation of a documented opening-memory sequence, not an authentic movie frame or an exact first-frame reconstruction.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/54545-JUNIOR-BONNER",
+          "basis": "AFI HISTORY明确开场字幕段有黑白回忆，JR在竞技场被Sunshine公牛甩下；精确机位和第一帧未确认"
+        }
+      ],
+      "adaptationNote": "原首条为通用摄影模板；AFI明确记述开场字幕下含黑白回忆，JR被Sunshine公牛甩下。依这一开场段落创作原创骑手与构图，不声称准确复原第一帧，省略受伤细节。"
+    },
+    {
+      "wid": "src-wd-q19776613",
+      "title": "Scorpions - Forever And A Day（2015年德国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19776613.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d64ba9e2ed333590803bb20be2ed1496ddb30f19/originals/film-coverage-10141-20261127/src-wd-q19776613.png",
+        "sha256": "7cc0b80e5ef5457b90fa18b6b1e760977e6b4abf8aa439f4d40d97dac127cd4f",
+        "bytes": 2358443,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "2696b965b6080822257dc6b9450f9056a7e2ad7b53fb4b9e47a242193f1f7331",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "演出开始前的摇滚巡演后台，五名原创成年乐手从背面走向亮着蓝白灯的舞台入口，身旁普通器材箱与吉他形成纪录片旅途氛围。",
+      "actualPrompt": "Create one original cinematic documentary-style photographic content-reference frame of a veteran rock band's touring life. FIVE FULLY CLOTHED ADULT male musicians, middle-aged to older, are seen from behind walking together from a dim concert backstage corridor toward an open stage entrance glowing blue-white. They wear varied plain dark jackets, shirts and jeans; one carries a simple electric guitar by its neck, another holds a pair of drumsticks. Their faces are not visible and they are original fictional musicians, not recognizable band members. Black wheeled equipment cases, coiled cables and a practical work lamp line the corridor; distant audience lights shimmer beyond the doorway. Restrained blue and warm amber contrast, natural early-2010s documentary-camera texture, quiet camaraderie and anticipation, wide eye-level 1.85:1 composition, five distinct bodies with coherent anatomy. No readable case labels, band logos, text, captions, poster or collage. AI documentary-content concept, not a real film still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://dokfilm.de/produktionen/forever-and-a-day/",
+          "basis": "制片方确认2015年Katja von Garnier影片，跟随五名Scorpions乐手的告别巡演和后台日常"
+        }
+      ],
+      "adaptationNote": "首条模板不足以确认首镜。依据制片方DOKFILM对五名乐手告别巡演纪录片的介绍作内容构思，使用原创人物背影，不冒充乐队本人，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q19839849",
+      "title": "柏林孤影",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19839849.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d64ba9e2ed333590803bb20be2ed1496ddb30f19/originals/film-coverage-10141-20261127/src-wd-q19839849.png",
+        "sha256": "c5cd986f5d5caf09e33bf5c72d5ef557670486cc390c1803b83c83c72fcf221f",
+        "bytes": 2387038,
+        "width": 1927,
+        "height": 816,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "b0eff46cbdc277bdbecac833d31992de51f009c83a4586c838d0baf244046b20",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1940年柏林简陋公寓，年长成年夫妇并坐在木桌边，在暖台灯下整理匿名明信片，屋内朴素而安静，阴暗窗框形成外部压力。",
+      "actualPrompt": "Create one original cinematic photographic historical-drama content-reference image. In a modest working-class Berlin apartment in 1940, a fully clothed older ADULT married couple sits close together at a worn wooden kitchen table, quietly preparing anonymous postcards. The man wears a plain brown wool jacket and buttoned shirt, holding a simple pen over a blank card. The woman wears a modest dark cardigan and high-neck blouse, calmly sorting a small stack of blank cards with determined concern. Original fictional faces, no recognizable actors. A shaded amber desk lamp lights their hands; cold gray window light, chipped plaster, a plain cupboard and a quiet unadorned interior surround them. Muted brown-green palette, restrained 35mm photographic grain, intimate eye-level wide 2.35:1 composition, human courage and private solidarity. No legible slogans or writing, Nazi insignia, uniforms, weapons, violence, injuries, captions, logos, poster or collage. An AI content concept, not an actual film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://cornerstonefilm.com/film/alone-in-berlin/",
+          "basis": "国际发行方确认Vincent Perez作品，1940年柏林Quangel夫妇通过匿名明信片反抗纳粹统治"
+        },
+        {
+          "url": "https://www.berlinale.de/en/2016/programme/201610503.html",
+          "basis": "柏林电影节确认2016年作品身份、主创及明信片情节"
+        }
+      ],
+      "adaptationNote": "首条是通用摄影模板，无可信首镜细节；依据国际发行方的夫妇书写匿名明信片反抗战争情节构思，卡片不写可读文字，非首镜。"
+    },
+    {
       "wid": "src-wd-q21877685",
       "title": "侏羅紀世界：殞落國度",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q21877685.jpg",
@@ -2652,6 +2910,31 @@
         }
       ],
       "adaptationNote": "依首条描述保留隧道、车灯与孤立人物；人物穿完整外套，取消撞击、飞车、碎玻璃及受伤，以原创成年人替代特定演员，明确非首镜。"
+    },
+    {
+      "wid": "war-and-peace-2016",
+      "title": "战争与和平",
+      "preview": "film-ai/firstshot-coverage10141-20261127/war-and-peace-2016.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d64ba9e2ed333590803bb20be2ed1496ddb30f19/originals/film-coverage-10141-20261127/war-and-peace-2016.png",
+        "sha256": "197fb453f0f629479c7f387234bf1a1b7b057f7523fd323cb8486520900cfb55",
+        "bytes": 2265585,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "684ad081836ff574c9cc924ed7ed365472ac4835706a64004eba6d4a5a2c6f2d",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "十九世纪初俄罗斯沙龙，三位明确成年的原创年轻人穿端庄礼服分立于烛光大厅窗边，远处成年宾客与枝形灯形成暖色纵深，表现战争前的社交生活与命运交织。",
+      "actualPrompt": "Create one original cinematic photographic adapted period-drama reference scene in an elegant Russian salon around 1805. THREE FULLY CLOTHED ADULTS, all clearly older than twenty-one, stand in a natural triangle near tall windows: a thoughtful man with plain round spectacles in a dark formal tailcoat and white cravat, a reserved man in a simple dark-blue period officer's dress coat without readable insignia, and an adult woman in a modest high-neck ivory empire-waist gown with a pale shawl. All faces are original fictional people, not actors or portraits from an existing adaptation. Soft candlelight, chandeliers, polished wooden floor, muted gold wallpaper and distant fully clothed adult guests, rich amber and cool window-blue tones, refined modern period-drama photographic texture, wide eye-level 1.85:1 composition. No intimacy, nudity, battle, weapons, text, credits, logos, poster or collage. AI adapted content concept, not a genuine television frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.lookoutpoint.tv/projects/war-peace/",
+          "basis": "制片方确认2016年Tom Harper版与Pierre、Andrei、Natasha在拿破仑战争背景下的命运；沙龙具体构图为概念推断"
+        }
+      ],
+      "adaptationNote": "原首条若为通用器材模板，不据其编造首镜。按2016年Tom Harper版制片方简介创作；三名人物均改为明确21岁以上原创成年人，不复制演员面孔，非首镜。"
     }
   ]
 }
