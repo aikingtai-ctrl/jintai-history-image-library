@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 72,
+  "generated": 76,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2166,6 +2166,35 @@
       "adaptationNote": "已查看首条有效画面，保留强烈明暗、远景和中央擂台构图；生成原创人物与空间，不声称核实整片开场顺序。"
     },
     {
+      "wid": "src-wd-q1566343",
+      "title": "Wie füttert man einen Esel（1974年东德电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1566343.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/be044f613cbafcec4f06f8d03ddf3f43712b8408/originals/film-coverage-10141-20261127/src-wd-q1566343.png",
+        "sha256": "5c49599dcbf0c6b8ba48d6b63c7dbff2497f497a69c1848f235407bddbe1b1a2",
+        "bytes": 2747793,
+        "width": 1708,
+        "height": 921,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "e6473d68b607d6e050b74f132b9d2e98b9b64248f221aa58c0d04cd0e1fd3fe0",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1970年代欧洲公路停车区，一名成年长途卡车司机与一名成年女副驾驶站在旧式重卡旁商量路线，背景低山与普通路边设施，轻松生活喜剧氛围。",
+      "actualPrompt": "Create one original cinematic photographic 1970s Central European road-comedy content-reference frame. Beside a fully parked weathered cab-over heavy freight truck in a quiet roadside rest area, a FULLY CLOTHED ADULT male long-distance driver around forty in a plain worn jacket and a FULLY CLOTHED ADULT Hungarian female co-driver around thirty in practical denim work clothes stand together discussing a folded blank road map. Both are original fictional people, relaxed and slightly amused, no actor likenesses. Low green hills, an ordinary roadside shelter and a distant quiet road, gentle sunny afternoon light, faded ochre, dark red and green palette, authentic practical 1970s truck proportions and color-film grain. Eye-level medium-wide 1.85:1 cinematic photograph. No moving vehicle, accident, injury, readable map, brand badge, text, logos, captions, poster or collage. A synopsis-inspired AI content concept, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.filmportal.de/film/wie-fuettert-man-einen-esel_6844924b375741dab2a61e51acfc6973",
+          "basis": "DIF/DEFA支持的德国电影门户简介：司机Fred和Jana共同乘重卡旅行。"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=D84dwL7VRhs",
+          "basis": "DEFA官方预告描述确认Roland Oehme作品；1973制作与1974发行年份不同。"
+        }
+      ],
+      "adaptationNote": "首条仅为建筑环境模板。依据德国电影门户与DEFA官方介绍中的司机Fred和匈牙利副驾驶Jana的公路旅程构思，车辆停稳、取消事故；具体机位和停车点是推断，非首镜。"
+    },
+    {
       "wid": "src-wd-q1568884",
       "title": "新咆哮山莊",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1568884.jpg",
@@ -2189,6 +2218,35 @@
         }
       ],
       "adaptationNote": "首条只有建筑环境模板。依据ACMI对1992年Peter Kosminsky版的馆藏简介，成年Cathy与Heathcliff、约克郡荒原及阶级阻隔的内容作构思；站位与具体服装为推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q15859801",
+      "title": "Käthe Kollwitz",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q15859801.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/be044f613cbafcec4f06f8d03ddf3f43712b8408/originals/film-coverage-10141-20261127/src-wd-q15859801.png",
+        "sha256": "5d1fccc9669a91bb42082283e56c64a5005361619cc3fda8963bd4d2efd6efda",
+        "bytes": 2435957,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "07576d0d526826f1cd9013b8e92d956f9215926910293de083d2e58295cf894a",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "二十世纪早期柏林艺术工作室内，一位中年成年女性艺术家穿封闭工作服坐在木桌前，以炭笔描画纸面，窗边堆着绘画材料，克制沉静。",
+      "actualPrompt": "Create one original cinematic photographic artist-biography content-reference frame in an early-twentieth-century Berlin studio. ONE FULLY CLOTHED ADULT woman artist around fifty with neatly pinned dark hair sits at a worn wooden worktable, thoughtfully sketching with charcoal on a large sheet. Her face is an original fictional interpretation, not a recognizable actress. She wears a closed high-neck dark long-sleeved work dress with a plain apron. A tall side window, ordinary charcoal sticks, loose blank papers and a few indistinct original studies establish a humble working studio; the drawing is a simple unfinished abstract figure study, not a copy of an existing artwork. Soft gray daylight, warm worn wood, muted charcoal and earth colors, concentrated quiet mood, rich 1980s European period-film photographic texture, medium-wide eye-level 1.85:1 composition. No war action, illness, injuries, readable writing, political symbols, logos, captions, poster or collage. An AI content concept from an official film synopsis, not a genuine film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.umass.edu/defa/film/4111/",
+          "basis": "DEFA Film Library确认Ralf Kirsten传记片、已成名的珂勒惠支及其艺术创作与生活。"
+        },
+        {
+          "url": "https://www.filmportal.de/film/kaethe-kollwitz-bilder-eines-lebens_3b96649f9c9347f2bf8edc0bc7b95a49",
+          "basis": "德国电影门户确认1987年发行身份。"
+        }
+      ],
+      "adaptationNote": "首条只有建筑环境模板。依据DEFA Film Library对Ralf Kirsten艺术家传记片的介绍，以珂勒惠支创作工作为非首镜内容概念；构图、桌面与画作均为原创，未复制具体作品或演员面孔。1986制作、1987发行年份已区分。"
     },
     {
       "wid": "src-wd-q16028796",
@@ -2265,6 +2323,56 @@
         }
       ],
       "adaptationNote": "首条只有建筑环境模板。依据挪威电影委员会对2007年Asif Kapadia作品的官方简介，两名女子在北极荒野艰难生活；取无亲密、无冲突的营地环境构思，人物与雪橇摆位为推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1628598",
+      "title": "Martha（1967年丹麦电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1628598.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/be044f613cbafcec4f06f8d03ddf3f43712b8408/originals/film-coverage-10141-20261127/src-wd-q1628598.png",
+        "sha256": "fc3e53f876c693a35345815c316fb349fa140a00d15da39ba1134fc3008d59ab",
+        "bytes": 2665736,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "b8522eb9a27be1a8a2894689c8afcc2850a3698dabcb26ae9e2e0d87572f9bd3",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1960年代一艘老旧丹麦货轮的甲板上，三名成年船员围坐小桌享用普通午餐，锈蚀栏杆、救生圈和港口水面形成温暖幽默的海员生活场景。",
+      "actualPrompt": "Create one original cinematic photographic Danish maritime-comedy content-reference frame in the 1960s. On the weathered deck of an old small cargo steamship resting in a quiet harbor, THREE FULLY CLOTHED ADULT Danish crewmen around forty to sixty sit around a little wooden table enjoying an ordinary lunch from plain bowls and bread. One wears a simple faded work jacket, another a plain sweater and wool cap, the third a modest cook's apron; original fictional faces with relaxed gently comic expressions. Rust-streaked railings, coiled ropes, an unmarked lifebuoy and a squat funnel, calm harbor water and a low waterfront in the distance. Warm natural afternoon light, faded red, gray, cream and sea blue, friendly lived-in atmosphere, authentic 1960s color-film texture, eye-level medium-wide 1.85:1 photograph. No alcohol emphasis, readable ship name, commercial brands, text, logos, captions, poster or collage. An AI content concept from the official film synopsis, not an actual frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://nordiskfilmplus.com/dk/en/film/martha/237_929372c",
+          "basis": "Nordisk Film官方片页确认1967年Erik Balling作品、老旧货轮及船员自由生活。"
+        }
+      ],
+      "adaptationNote": "首条只有建筑环境模板。依据Nordisk Film官方简介，破旧货轮Martha和享有自由生活的船员构思日常场景；午餐桌、人数及构图为推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1643978",
+      "title": "New Year's Eve Punch（1960年东德电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1643978.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/be044f613cbafcec4f06f8d03ddf3f43712b8408/originals/film-coverage-10141-20261127/src-wd-q1643978.png",
+        "sha256": "5768df486a954c3924140d46d79823751e491dad5392c5e49bb23528b79c2efc",
+        "bytes": 2810603,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "a444bf5599abe23d12fd14806eb4d4eed0835cf435c99075e52a1f9b48c81c41",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1960年前后的东德工厂礼堂里，几名成年工友为新年晚会布置纸花和彩带，两名中年组织者在小舞台边商议节目，明亮的节庆喜剧气氛。",
+      "actualPrompt": "Create one original cinematic photographic colorful East German ensemble-comedy content-reference frame around 1960. Inside a modest factory recreation hall being prepared for a New Year's Eve party, SIX FULLY CLOTHED ADULT workers in ordinary shirts, cardigans, skirts or trousers arrange paper streamers and simple flowers. In the foreground two middle-aged male organizers in plain suits discuss the small empty stage with gently contrasting enthusiastic and practical expressions. No one performs yet. Wooden folding chairs, a simple curtain and festive handmade decorations, warm indoor tungsten lighting, cheerful but natural faded red, cream and green color palette, early-1960s color-film texture. Wide eye-level 1.85:1 photographic composition, original fictional faces, no recognizable actors. No readable slogans, political emblems, text, logos, captions, poster or collage. An AI content concept from an official synopsis, not an actual movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.umass.edu/defa/film/30688/",
+          "basis": "DEFA Film Library确认1960年Günter Reisch彩色喜剧、两支班组合作筹办公司新年晚会。"
+        }
+      ],
+      "adaptationNote": "首条仅环境模板。依据DEFA Film Library官方剧情中两支工厂班组合作筹办新年晚会的情节构思，具体礼堂和布置为推断；不声称首镜。"
     },
     {
       "wid": "src-wd-q1661151",
