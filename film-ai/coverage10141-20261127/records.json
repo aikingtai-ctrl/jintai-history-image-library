@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 35,
+  "generated": 43,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -1579,6 +1579,81 @@
       "adaptationNote": "按首条描述改编：泳装改为完整条纹连衣裙，人与狮保持远距离，取消逼近威胁及品牌文字；不声称真实广告帧或首镜。"
     },
     {
+      "wid": "src-4b6cb85cc45223de",
+      "title": "Faster, Pussycat! Kill! Kill!",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-4b6cb85cc45223de.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-4b6cb85cc45223de.png",
+        "sha256": "36e8c611a220c6299417394af6681eb6ff5185901e57be971f7b4fd1af8e1a96",
+        "bytes": 1656906,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "ec93e1c9fb486f6e3cf4ed6a9df67a73998a2f0aad3afdc47532ff9a99514178",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "黑底上两条竖直白色胶片光学声轨样式带，重复膨胀收缩的对称波纹沿竖向排列，带轻微银盐颗粒。",
+      "actualPrompt": "Create one original abstract black-and-white analog-cinema reference image, resembling a photographed fragment of an optical film soundtrack rather than a poster. A pure deep-black wide frame contains TWO narrow vertical luminous white-gray bands, one near the left third and one near the right third. Inside each band, repeating symmetrical bulb-like waveform lobes expand and contract rhythmically along the vertical direction, like organic variable-area optical sound traces. The bands have slightly soft irregular silver-gelatin edges, gentle old-film grain and subtle gray halation, with broad uninterrupted black negative space between them. Strict monochrome, wide landscape 1.85:1 composition. No people, text, numbers, labels, sprocket holes, symbols, logos, poster design or collage. Newly invented waveform rhythms; an AI visual reference, not an authentic movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/fasterpussycat001.jpg",
+          "basis": "已查看首条源画面，黑底两条竖直白色光学波纹带"
+        }
+      ],
+      "adaptationNote": "首条文字是通用镜像术语，所连fasterpussycat001实际为黑白光学声轨样式图形。按可见画面原创重构，不填入不存在的人物场景，不声称真实首镜。"
+    },
+    {
+      "wid": "src-5044dc167d598914",
+      "title": "Sugar",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-5044dc167d598914.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-5044dc167d598914.png",
+        "sha256": "39d3d45ba318d6b2bb9e0122f2e0545103e7241830d9bc55994b7347c4c9298f",
+        "bytes": 2156236,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "4dfedeb51722850cd12442927b0463d1d01de5bc6ce3b8d1642b7e9a0bbeca8f",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "金褐色云层覆盖的天空，低处太阳形成一团温暖白金光，粗颗粒与轻柔光晕，画面没有人物。",
+      "actualPrompt": "Create one original cinematic photographic landscape reference of an expansive late-afternoon sky. A bright white-gold sun sits low near the bottom center, half softened by thin warm haze. Above it, layered irregular clouds sweep diagonally across the upper frame in dark ochre, smoky brown and muted pale-gold tones, with a few soft luminous edges. Only sky and light, no landscape horizon, buildings or people. Tactile soft 35mm grain, restrained warm amber color grading, subtle optical halation around the sun, quiet contemplative mood, wide 1.85:1 composition. A new original cloud formation, no text, captions, logos, collage or poster. An AI visual content reference from a listed source-frame description, not a real movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/sugar001.jpg",
+          "basis": "已查看首条源画面，金褐色云层与低处阳光，无文字描述所称镜像人物"
+        }
+      ],
+      "adaptationNote": "首条文字仅为通用镜像术语，已查看所连sugar001画面，实际是金色太阳与云层。按源画面创作，未确认原片开场顺序，明确非首镜。"
+    },
+    {
+      "wid": "src-5054db2ff8a9b64d",
+      "title": "Magic Mike XXL",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-5054db2ff8a9b64d.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-5054db2ff8a9b64d.png",
+        "sha256": "7684285f810fb4f269f1f33648660f2d15dcaf8848c0442ae5895a40c5f0e7f3",
+        "bytes": 2292981,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0b2a12409db7a8f827811c727b4d3bacb8c6fa6860f573fbd98159a2cd0ed5a3",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "浅蓝纯色T恤的成年短发男子坐在户外车后座边，手臂搭在灰蓝座椅上，身后湿润草地与芦苇虚化，安静侧光。",
+      "actualPrompt": "Create one original cinematic photographic adapted reference portrait. A fully clothed adult man around thirty with short dark hair and an original fictional face sits sideways at the edge of an open vehicle's rear bench, wearing a plain light-blue crew-neck T-shirt with absolutely no design or lettering. His right arm rests naturally along the blue-gray upholstered seat back, a simple dark wristwatch at the wrist. He looks down thoughtfully to his left, quiet and serious. Soft-focus marsh grasses, pale sandy ground and slender green reeds fill the background under muted overcast daylight. Natural skin texture, subdued cool green and blue color, subtle 2010s 35mm-film grain, intimate eye-level medium close-up, wide 2.35:1 composition. No celebrity likeness, bare chest, sexual pose, text, clothing logo, captions, poster or collage. An adapted AI reference image, not a genuine movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/mmxxl001.jpg",
+          "basis": "已查看所连首条源画面，男子穿浅蓝T恤坐于户外，背景草地；原创人物和无字服装为改编"
+        }
+      ],
+      "adaptationNote": "已核对源图为穿T恤男子户外近景；用原创成年面孔、纯色无字T恤替代演员肖像与服装标识，非首镜。"
+    },
+    {
       "wid": "src-5fe7efd6415d2d39",
       "title": "U2 3D",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-5fe7efd6415d2d39.jpg",
@@ -1607,7 +1682,33 @@
       ],
       "adaptationNote": "旧卡片缺可核实原图，候选PNG采用2009年360巡演舞台，与本片Vertigo巡演内容不符，未发布该候选；现按影片官方内容重新创作，明确非首镜。原首条电影节宣传合影不作为影片开场依据。",
       "replacesExistingPreview": true,
-      "previousPreview": "film-ai/src-5fe7efd6415d2d39.jpg"
+      "previousPreview": "film-ai/src-5fe7efd6415d2d39.jpg",
+      "preserveCurrentSelection": "film-ai/quality-reviewed/src-5fe7efd6415d2d39.png"
+    },
+    {
+      "wid": "src-795cdc10ec10bf51",
+      "title": "Starship Troopers",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-795cdc10ec10bf51.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-795cdc10ec10bf51.png",
+        "sha256": "323f3c540b9391e6b2e0fe23feba82ecd22e251011f9ee5045a392c20a7a46d6",
+        "bytes": 2598182,
+        "width": 1705,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "73b16c5e65085493c084c1ce9487e14fc9c60030b040856b8b43dfdbeb7fcc51",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "明亮玻璃住宅内，原创成年男子穿白衬衫黑领结和背带面对三折镜整理领口，身后成年女性穿浅绿外套微笑，窗外山坡花园。",
+      "actualPrompt": "Create one original cinematic photographic adapted reference scene inside a bright modern glass-walled family house. An ORIGINAL ADULT man in his twenties wears a crisp white dress shirt, black bow tie, black suspenders and dark trousers. He stands in front of a three-panel hinged dressing mirror, calmly adjusting the front of his collar with both hands; the central and angled side panels reflect him coherently from slightly different angles. An adult middle-aged woman in a modest pale-green jacket stands behind him smiling warmly. Large sunlit windows reveal a green hillside garden, a pale terrace and distant low mountains. Natural soft daylight, warm-neutral 1990s color-film texture, readable spatial reflections, medium-wide 1.85:1 landscape composition. Original fictional faces, no recognizable film actors. No military emblems, weapons, text, captions, logos, poster or collage. AI adapted visual reference, not an authentic movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/starshiptroopers011.jpg",
+          "basis": "已目视核对首条源画面是白衬衫黑领结男子在三折镜前与身后绿衣女性；未确认整片镜头顺序"
+        }
+      ],
+      "adaptationNote": "核对所连源图为住宅内整理礼服的镜像场景，并非文字所述几何建筑外景。用明确成年原创人物代替演员，保留镜面重复与自然日光，非首镜。"
     },
     {
       "wid": "src-wd-q109510942",
@@ -2297,6 +2398,110 @@
         }
       ],
       "adaptationNote": "首条为错误的日本沙粒微距模板。根据ACMI馆藏简介的内地卧底与香港行动及家庭牵挂作内容概念；窗边读信为推断构图，明确非首镜，未采用儿童打斗。"
+    },
+    {
+      "wid": "src-wd-q926382",
+      "title": "大地的女孩",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q926382.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q926382.png",
+        "sha256": "07841f9660657f3bd805d69856b86d3599657578d885622a79db8e39e3782235",
+        "bytes": 2681200,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "6fe460d474d55838b23ac202ee52474ff5fa5e75759a9f84fe661dd674e191bd",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1941年英国乡间车站，三名穿朴素劳动服的成年女性提着小行李站在月台，老农场主在旁迎候，背后蒸汽火车与绿色乡野。",
+      "actualPrompt": "Create one original cinematic photographic content-reference image. In rural Dorset, England, 1941, three fully clothed ADULT women in their twenties arrive at a small countryside railway platform carrying modest worn suitcases. They wear practical Women's Land Army-style clothes: olive and brown trousers or work breeches, buttoned blouses, wool cardigans, sturdy boots, one plain headscarf. An older fully clothed male farmer in a tweed cap stands a few paces away ready to welcome them. A stationary dark steam train and a little wooden station shelter frame green hedgerows and rolling fields beyond. Soft cool morning sunlight, natural subdued greens and warm earth tones, 1990s period-drama 35mm photographic texture, eye-level medium-wide landscape 1.85:1 composition, quiet anticipation and friendship. Distinct original fictional faces, not actor portraits. No readable signs, labels, captions, logos, poster or collage. AI content concept based on a production synopsis, not an authentic movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.film4productions.com/productions/1998/land-girls",
+          "basis": "制片方确认三名土地军女性到乡间车站，由农场主接站；1941年背景另据British Council片页核对"
+        },
+        {
+          "url": "https://filmsandfestivals.britishcouncil.org/projects/land-girls",
+          "basis": "英国文化协会确认1998年David Leland作品、1941年Dorset背景"
+        }
+      ],
+      "adaptationNote": "首条是通用舒夫坦合成术语，没有可核实首镜细节；按制片方Film4剧情简介创作到站情景，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q926839",
+      "title": "粗魯的覺醒",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q926839.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q926839.png",
+        "sha256": "f232226c54059b7713f74baa73c07af5aa94a910488121f30621a4a204758891",
+        "bytes": 2710586,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9dbedc399a5d33e1f1c686c7d5dff640446dd699dd78ee38b84e9fd61c11fa93",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "两名从丛林公社回来的成年长发男子提着旧帆布包，站在八十年代纽约街头仰望玻璃楼宇，服装与都市节奏形成轻喜剧反差。",
+      "actualPrompt": "Create one original cinematic photographic comedy-drama content-reference frame set in New York City in 1989. Two fully clothed adult men in their forties, with long slightly untidy hair, faded patterned cotton shirts, worn denim trousers and simple canvas shoulder bags, stand on a busy city sidewalk looking upward in amused astonishment at gleaming modern office towers. One wears a loose brown vest, the other a sun-faded olive jacket. Neat adult office workers in period suits pass in soft focus; a yellow taxi and glass storefronts appear behind them without legible signage. Gentle fish-out-of-water humor, natural afternoon daylight, warm late-1980s color-film grain, eye-level medium-wide 1.85:1 composition, original fictional faces. No drugs, police conflict, violence, recognizable actors, readable text, brand marks, captions, logos, poster or collage. An AI content concept from a film synopsis, not a genuine still or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/58265-RUDE-AWAKENING",
+          "basis": "AFI确认1989年Aaron Russo/David Greenwalt作品，两名1969年离开美国的人二十年后返回纽约并惊讶于城市变化"
+        }
+      ],
+      "adaptationNote": "首条为通用伦勃朗光肖像模板，改据AFI简介中两名旧嬉皮士二十年后回纽约的情节构思；不声称真实首镜。"
+    },
+    {
+      "wid": "src-wd-q930936",
+      "title": "御前演出",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q930936.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q930936.png",
+        "sha256": "eae8500b012dd623e90ad622fcdbfd604422277fb9b981977d31a47ec42cbd88",
+        "bytes": 2208952,
+        "width": 1920,
+        "height": 819,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "e082fe29d81995f14a86ffde9edd73acbb692975e9f35429c6d754982d8f30b8",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "莫斯科摇滚演唱会后台边缘，穿黑色短袖T恤的成年鼓手坐在架子鼓旁，望向远处蓝色舞台灯，其他乐手在背景准备演出。",
+      "actualPrompt": "Create one original cinematic photographic content-reference scene before a Moscow rock concert in the late 2000s. A fully clothed sturdy adult male drummer in his forties, short practical hair and an original fictional face, sits beside a realistic drum kit at the side of a large concert stage. He wears a plain black short-sleeved T-shirt and dark jeans, holding two drumsticks loosely, looking thoughtfully toward blue and amber stage lights in the distance. Other fully clothed adult musicians prepare cables and instruments in soft focus. Black road cases, cymbal stands, a little clean stage haze, cool blue rim lighting and warm practical backstage lamps, tactile early-digital concert photography, wide eye-level 2.35:1 composition. Calm anticipation, no assault, hostages, weapons, injuries, blood, readable road-case markings, actor likenesses, text, logos, captions, poster or collage. An AI content concept, not a real film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://ce.amc.com/films/command-performance",
+          "basis": "官方电视播放方确认2009年Dolph Lundgren作品，莫斯科慈善演唱会与重金属暖场乐队鼓手的情节"
+        }
+      ],
+      "adaptationNote": "首条是通用大画幅烟火光模板。按官方播放方简介中的莫斯科演出与鼓手身份构思平静演出前情境，省略袭击、劫持和伤害，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q932693",
+      "title": "愛與親愛的",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q932693.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q932693.png",
+        "sha256": "39dcbdac1873f3ff72dd64403f753193cc74dfe3b395fb2382e2135f75784fbb",
+        "bytes": 2484059,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9e364beb2cb12eecac5e5c87a9b1beb9ece26f3668f8be34fc088c28f0065b14",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "纽约公寓的浅灰窗边，成年女性穿深蓝开衫独坐在木椅上，手边一杯茶，窗外砖楼与柔光，表现重新面对家庭生活的沉静情绪。",
+      "actualPrompt": "Create one original cinematic photographic domestic-drama content-reference image. A fully clothed adult woman in her early thirties with an original fictional face and simply tied-back brown hair sits quietly on a wooden chair beside a tall window in a modest New York apartment. She wears a plain navy cardigan over a high-neck gray blouse and dark trousers. Her relaxed hands rest on her lap; an untouched ceramic cup of tea sits on a small table. Soft overcast window light gently illuminates her thoughtful, tired but composed expression. Out-of-focus brick apartment facades beyond the glass, pale-gray walls, restrained warm wood and muted blue colors, intimate natural 2000s independent-film photographic grain, eye-level medium-wide 1.85:1 frame. No child, infant, distressing imagery, sexual content, recognizable actors, legible text, labels, captions, logos, poster or collage. An AI content concept inferred from an official family-drama synopsis, not an authentic film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.amcglobalmedia.com/2010/12/28/ifc-films-acquires-rights-to-don-roos-the-other-woman-from-incentive-filmed-entertainment/",
+          "basis": "发行方IFC收购公告确认Don Roos作品及新家庭、悲伤与重新生活的主题；窗边独坐为内容概念推断"
+        }
+      ],
+      "adaptationNote": "首条为通用几何建筑模板；核对为Don Roos的The Other Woman（原名Love and Other Impossible Pursuits），不是同名2014年喜剧。按官方发行简介的家庭与悲伤主题作原创成人独处情境，明确非首镜。"
     },
     {
       "wid": "the-cure-lullaby-1989",

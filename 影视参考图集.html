@@ -484,7 +484,7 @@ table.bench{width:100%;border-collapse:collapse;font-size:17.5px}table.bench th,
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=6a1c204d7a99c042"></script>
+<script src="film-ai/manifest.js?v=22c1291a43249010"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
 <script src="film-ai/shots-manifest.js?v=fdb65f61f138e109"></script>
 <script src="film-ai/work-aliases.js?v=ae48248623f4c450"></script>
@@ -1681,7 +1681,7 @@ function getFilmAiSrc(wid){
 function filmGroupWorks(w){if(!w)return[];const key=(window.FILM_WORK_ALIASES||{})[w.wid]||w.wid,canonical=WORK_BY_WID.get(key)||w;
  const members=[canonical,...((window.FILM_WORK_ALIAS_MEMBERS||{})[key]||[]).map(wid=>WORK_BY_WID.get(wid)).filter(Boolean)],seen=new Set();
  return members.filter(member=>{if(seen.has(member.i))return false;seen.add(member.i);return true;});}
-function filmGroupPhotoEntries(w){let photos=[];for(const member of filmGroupWorks(w)){const candidate=workPhotoEntries(member);if(candidate.length>photos.length)photos=candidate;}return photos;}
+function filmGroupPhotoEntries(w){let photos=[];for(const member of filmGroupWorks(w)){const candidate=workPhotoEntries(member),selected=(window.FILM_AI_IMAGES||{})[member.wid];if((window.FILM_AI_FIRST_SHOT_GOAL_WIDS||{})[member.wid]&&candidate[0]?.src&&selected&&candidate[0].src===resolveFilmAiAsset(selected)&&window.filmNativeOriginalForPreview?.(candidate[0].src))return candidate;if(candidate.length>photos.length)photos=candidate;}return photos;}
 function uniqueFilmWorks(ws){const found=new Map(),aliases=window.FILM_WORK_ALIASES||{};for(const w of ws){const key=aliases[w.wid]||w.wid;if(!found.has(key))found.set(key,WORK_BY_WID.get(key)||w);}return[...found.values()];}
 let FILM_CANONICAL_WORKS_CACHE={source:null,aliases:null,works:[]};
 function canonicalFilmWorks(){if(FILM_CANONICAL_WORKS_CACHE.source!==WORKS||FILM_CANONICAL_WORKS_CACHE.aliases!==window.FILM_WORK_ALIASES){FILM_CANONICAL_WORKS_CACHE={source:WORKS,aliases:window.FILM_WORK_ALIASES,works:uniqueFilmWorks(WORKS)};}return FILM_CANONICAL_WORKS_CACHE.works;}
