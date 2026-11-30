@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "batch": "four",
+  "generator": "built-in image_gen",
+  "assetCommit": "863ac9b915a174e65ee2c20d638da0c5812be557",
+  "works": [
+    {
+      "wid": "src-19b99208205e0a04",
+      "title": "Bolero",
+      "source": "https://old.multfest.ru/film.php?fest=39&group=697&id=2613&prog=400",
+      "prompt": "Original 16:9 hand-drawn animation concept for Ivan Maximov's 1992 short: newly designed whimsical long-tailed creatures move rhythmically through repeating stone archways, visualizing Ravel's musical repetition. Do not copy specific film character design or frame; no text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-19b99208205e0a04.png",
+      "bytes": 3125160,
+      "sha256": "4cc042c064c6840fdba475f6b208e58b3695321a219f7226a5155b0d01635817",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/863ac9b915a174e65ee2c20d638da0c5812be557/film-ai/quality-reviewed/safe-20261130/src-19b99208205e0a04.png"
+    },
+    {
+      "wid": "src-1cda09ccc55be5fb",
+      "title": "Pervys Mai V Moskve",
+      "source": "https://cinemafirst.ru/1-e-maya-1947-g/",
+      "prompt": "Original 16:9 concept for a 1947 Moscow May Day documentary: street-level procession of workers in period coats carrying plain red flags across a broad square, early Agfacolor-like palette. No identifiable leaders, slogans, archival-frame claim, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-1cda09ccc55be5fb.png",
+      "bytes": 2560460,
+      "sha256": "fa51ca7a53fca94bc569b84def14301b7bce3917fcd4b0926a5bd6f483ea5b20",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/863ac9b915a174e65ee2c20d638da0c5812be557/film-ai/quality-reviewed/safe-20261130/src-1cda09ccc55be5fb.png"
+    },
+    {
+      "wid": "src-74702501c8b53da6",
+      "title": "漂亮朋友",
+      "source": "https://www.scff.sg/project/%E6%BC%82%E4%BA%AE%E6%9C%8B%E5%8F%8B-bel-ami/",
+      "prompt": "Original 16:9 concept for 耿军's 2024 film: two fictional fully clothed middle-aged men walk together past a market and frozen river in a small Northeast Chinese town, tentative closeness, mostly black-and-white winter look with warm accent. No actor likeness, sexual content, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-74702501c8b53da6.png",
+      "bytes": 2318836,
+      "sha256": "20e65b77068bfaf754d7bc740de05a06b98fab98ea9fa4307fedb32df09786a2",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/863ac9b915a174e65ee2c20d638da0c5812be557/film-ai/quality-reviewed/safe-20261130/src-74702501c8b53da6.png"
+    },
+    {
+      "wid": "src-87297081f3560a0d",
+      "title": "爱的天地",
+      "source": "https://license.movie.com.tw/movie/detail?id=36",
+      "prompt": "Original 16:9 concept for the 1973 Taiwanese film: fictional adult woman teaches music at an upright piano in a modest rural orphanage classroom while fully clothed children sing, warm 1970s color-film texture. No illness depiction, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-87297081f3560a0d.png",
+      "bytes": 2545225,
+      "sha256": "fa880d8699b81487162f83cff52fec9edea93356c24753eb92c1310c14128367",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/863ac9b915a174e65ee2c20d638da0c5812be557/film-ai/quality-reviewed/safe-20261130/src-87297081f3560a0d.png"
+    }
+  ]
+}
