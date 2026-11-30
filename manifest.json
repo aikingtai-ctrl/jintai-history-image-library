@@ -2,7 +2,7 @@
   "schema": 1,
   "era": "宋辽金西夏",
   "target": 11163,
-  "revision": "1764-e717270c3a2f",
+  "revision": "1772-56b35c82f6ab",
   "images": {
     "HF-20261015-0063": {
       "title": "【历史名人】宋太祖（赵匡胤）（北宋·北宋开国皇帝（艺祖太祖皇帝））",
@@ -14115,6 +14115,70 @@
       "width": 1774,
       "height": 887,
       "sha256": "e717270c3a2f260d930811ac5af87f248ae56453c75c27735cc8e1236fbd2448"
+    },
+    "HL-LIAO-SC-0050": {
+      "title": "辽代捺钵春水·夜景",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0050.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0050.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "c52fa8f14f7a10ad33ca73e5a8b0b9a32c48ff31dbf3be5a2ad6ab8e0954ec7a"
+    },
+    "HL-LIAO-SC-0051": {
+      "title": "辽代捺钵春水·雨雾天",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0051.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0051.png",
+      "width": 1891,
+      "height": 831,
+      "sha256": "705e5c55d4387e91a807d3182299858beb668eff2e5a75a360ce847f1614b1e5"
+    },
+    "HL-LIAO-SC-0052": {
+      "title": "辽代捺钵春水·冬雪",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0052.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0052.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "3460f10254884d595415b36e38bd98f2c234ffa8ffa32bdb63afcec6bbda5db0"
+    },
+    "HL-LIAO-SC-0053": {
+      "title": "辽代捺钵春水·黄昏",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0053.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0053.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "4d550b15b4411bd509a90688c362019a9f2c2281278ec14f4892a79b42fac3bd"
+    },
+    "HL-LIAO-SC-0054": {
+      "title": "辽代头下州市集·夜景",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0054.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0054.png",
+      "width": 2117,
+      "height": 743,
+      "sha256": "c53d7e81e58dcd11c7d41b8826cd0d696e5100d82d3e2b692314d4237e694864"
+    },
+    "HL-LIAO-SC-0055": {
+      "title": "辽代头下州市集·雨雾天",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0055.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0055.png",
+      "width": 1855,
+      "height": 848,
+      "sha256": "3a6b7f0e2cc074f2be3cc2974acdf85c43ce06abed26183f95132cbad140bd3a"
+    },
+    "HL-LIAO-SC-0056": {
+      "title": "辽代头下州市集·冬雪",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0056.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0056.png",
+      "width": 2118,
+      "height": 742,
+      "sha256": "7dc1481213176a85636def72131003b71d1048ff9e75642c5a2f44a4f6f82518"
+    },
+    "HL-LIAO-SC-0057": {
+      "title": "辽代头下州市集·黄昏",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-LIAO-SC-0057.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-LIAO-SC-0057.png",
+      "width": 2119,
+      "height": 742,
+      "sha256": "56b35c82f6abdaa65a13e54bdf9593bec1116d09c7e3d08a199b72efcf79fb7c"
     }
   }
 }
