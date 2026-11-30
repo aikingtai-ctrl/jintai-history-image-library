@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T11:45:10.241130+08:00",
+  "updated_at": "2026-11-30T09:46:46.963031+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -5868,6 +5868,209 @@
       "sha256": "783fd1c4896781fae41f0d2503534c6b86f252193b23ac9da3b1ffa6e2112c69",
       "reason": "遮阳游船上人群无可辨两名儿童或逃难事实，可能只是旅游船，不可冒充难民旅途。",
       "evidence": "第五十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-937c01d5b1954e28",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-937c01d5b1954e28.webp",
+      "sha256": "5cb90646955370953a5b80e33c34f4dc7e856687c31ad6ffe1145d033939e1b0",
+      "reason": "写实圣诞村与成人角色同该短片的剪纸动画媒介和人物造型冲突。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-93814da46b143f9c",
+      "src": "film-ai/src-93814da46b143f9c.jpg",
+      "sha256": "fcfceded25a3294eb8c1b342f5419557f21ab6ecdabc213caef2476a92dc4641",
+      "reason": "黑白旧式车内男女画面与 AFI 登记的 1994 彩色影片制式冲突。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-939506bd3e59eff3",
+      "src": "film-ai/src-939506bd3e59eff3.jpg",
+      "sha256": "9443ef56fe15a8a10059cc83604023829015a331195c56608e0a3eb3c50ca5f4",
+      "reason": "校园走廊中的青年可与学校背景相容，但画面没有轮滑、Mitchell 或 Augie 可复核标识。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-939e58e6e7fca112",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-939e58e6e7fca112.webp",
+      "sha256": "c365459a8dd916255620dca9410c0ff28d07d8bb2445db49140cfb4cf5edaaac",
+      "reason": "画面是持吉他穿越零售店，未见乐队演出或橡皮擦工厂，不能核为该片情节。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-939e58e6e7fca112",
+      "src": "film-ai/src-939e58e6e7fca112.jpg",
+      "sha256": "2b57738c2f9a7475de2b8bc4b0089d72f7e98c940ed3ccb678f73c64984385e5",
+      "reason": "棕色西装、领结的中年男子在复古会客室交谈，缺少摇滚乐队与工厂锚点，呈另一题材画面。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-93df26c4eae383fa",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-93df26c4eae383fa.webp",
+      "sha256": "93539dda7a934276ce433e2db62a185f426d8902ad09237076c80e6645edab47",
+      "reason": "背影男子驾车只给出通用行程，未见 Peter 寻女或精神状态的可核动作。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-93df26c4eae383fa",
+      "src": "film-ai/src-93df26c4eae383fa.jpg",
+      "sha256": "8785203d29d54a1307836f1f545ee07cfbe2b22c545ddaef9e5b89a74eb47565",
+      "reason": "成年女子在窗边的画面不能与 Peter 的幼女、他本人或寻女关系对应。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-93ee3566b84fb272",
+      "src": "film-ai/src-93ee3566b84fb272.jpg",
+      "sha256": "debff00556d59df0f45d0356cbe30ce0042f8c0e5068288fa7111db4e40b0453",
+      "reason": "夜间酒吧/俱乐部成人群像无唱片店、店员或片内人物关系标识。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-93f6e9e990d07645",
+      "src": "film-ai/src-93f6e9e990d07645.jpg",
+      "sha256": "9a20e93637124d3c5da9515671923310cca3b386327a38bef8e6039ca46525d2",
+      "reason": "单独女子置身海滨餐饮空间，缺 Johnny 或美人鱼表演锚点。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-94435ee522e59bd2",
+      "src": "film-ai/src-94435ee522e59bd2.jpg",
+      "sha256": "900a7d8849138fdca809709712141969d69d539df55eebdb7a981749ae0c81ee",
+      "reason": "单独好莱坞标志只是地点图，没有乐队人物或另一可辨剧情动作。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-945b42fb08649fa5",
+      "src": "film-ai/src-945b42fb08649fa5.jpg",
+      "sha256": "3ba2485da0a3177e09723a52298c92d2bd355e74dc5f936aa80a42e1833c121d",
+      "reason": "两名制服男子合影没有猜拳动作；资料馆片目没有支持这些人物的身份。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-94ab959cf76cfc23",
+      "src": "film-ai/src-94ab959cf76cfc23.jpg",
+      "sha256": "15919c241c6f4e0bac147d24569a832c847c849adf581d36b601f12978186819",
+      "reason": "画面仅有 LAMERICA 字样，属于片名字卡，不是第二个叙事画面。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-956cf887a6098512",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-956cf887a6098512.webp",
+      "sha256": "0732dbc8ccda733f96233ff4fcdb7d5bb0f35a5bfbfb58089d48f640140a5f66",
+      "reason": "女子走向停车场的通用悬疑画面没有持枪、特工、黑帮或 CD-ROM 线索。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-956cf887a6098512",
+      "src": "film-ai/src-956cf887a6098512.jpg",
+      "sha256": "03fec3917b14bb5a8b06c4a649b97f92915c422a8fd8fa94140c0fcbc3ff7c7e",
+      "reason": "雪山远足者与都市犯罪追查情节无关，明显串题材。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-95c980f12591880c",
+      "src": "film-ai/src-95c980f12591880c.jpg",
+      "sha256": "f7b89a22a0dbdfebed2846772310c4e07ae01d51c20bc17f59fade996766462e",
+      "reason": "只有粗野主义建筑外观，虽与拍摄地点可能相符，却缺试验者或行动。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-95d578ed559c1727",
+      "src": "film-ai/src-95d578ed559c1727.jpg",
+      "sha256": "0807aaf8a69617809c7fd6e23d8ac013ad5c39312025c778627903d4514bac42",
+      "reason": "单件雕像陈列缺可核文物编号/馆藏来源；纪录片不能把虚构雕像称为真实返还文物。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-964c5d90566cfd3d",
+      "src": "film-ai/src-964c5d90566cfd3d.jpg",
+      "sha256": "e338cdb7679a4ce3d23d27e58b8a6c71d226ee9f18a73231d05584e6f0559099",
+      "reason": "黑白女性集会可能与女工情节相容，但没有女佣或音乐教师家庭的可核联系。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9657a3a0ccee5bf5",
+      "src": "film-ai/src-9657a3a0ccee5bf5.jpg",
+      "sha256": "5c919a4e5191375d18b526b3fd671158042972e08ab09c15e951431be265fcf3",
+      "reason": "空旷村邮局只是通用地点，无异能儿童或故事动作。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-96630eb45c1d14b0",
+      "src": "film-ai/src-96630eb45c1d14b0.jpg",
+      "sha256": "dcb7cdc531e1ca1d3f0987a15c5264b0a8f7cf7d02f7894e95503a3cebf6c024",
+      "reason": "单独青年坐车只可与演员年龄相容，未见写歌、咖啡馆或片内关系。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-96a80b8bb16346cb",
+      "src": "film-ai/src-96a80b8bb16346cb.jpg",
+      "sha256": "3bd5a5bbc28e406b2a1b657ef497bbada25b8fe3839194f163c2273ba556f5f3",
+      "reason": "现代妆发的单人面部特写没有 Nicole 的 1971 年代、舞者或追杀关系锚点，呈另一作品肖像。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-96aedf4cd3d12ffd",
+      "src": "film-ai/src-96aedf4cd3d12ffd.jpg",
+      "sha256": "584fe96e76fb91ad17ac6bf578a192d12ba1e2a2dda489e754740487203b2d8f",
+      "reason": "室外男女悲伤画面缺可核的主角、Roma 身份或迁移行动。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-96f0ae879065aa17",
+      "src": "film-ai/src-96f0ae879065aa17.jpg",
+      "sha256": "ccac58031aa19f257b36f3f302af6ee9a28b0e740654b7ae536aaa95f39fb910",
+      "reason": "黑色宽檐帽、披风及红围巾剪影更贴近《The Shadow》人物造型；紫色人像投影也没有 Bond、Scaramanga 或金枪，疑似跨片错配。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-974663db834cb47a",
+      "src": "film-ai/src-974663db834cb47a.jpg",
+      "sha256": "bf26223297d3628fe5ada3f3fa288e4d0ba64c6b092d71fadfbfa990d95c9590",
+      "reason": "现代年轻男女在街边自拍与 1993 北京老年戏班题材、人物年代明显不符。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-976b79bcf2f427f0",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-976b79bcf2f427f0.webp",
+      "sha256": "42678d9c03b7aa7556c7ea5a1de804f46e9fdfa57e98609db825a70c4a280580",
+      "reason": "海港火光和两名观察者可联想城市灾变，但怪兽、特定设施或角色均未出现。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-976b79bcf2f427f0",
+      "src": "film-ai/src-976b79bcf2f427f0.jpg",
+      "sha256": "e34fe4d2e30f34b69be6bd8993369acecd840870eda8fbd695451a59421d72ff",
+      "reason": "控制室工作人员缺哥斯拉/戴斯特洛伊亚或明确行动线索，无法确认电影身份。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-97922655b27f8d0c",
+      "src": "film-ai/src-97922655b27f8d0c.jpg",
+      "sha256": "498796b65f1f6ee9269e5c0029f71ab9ef387ad8b6e02c8d2c606126624d133c",
+      "reason": "雾夜桥上两人无实验室、Prokop 或炸药线索，可能只是别片黑白悬疑画面。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-97cdea8917e0e209",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-97cdea8917e0e209.webp",
+      "sha256": "48b95ca37003fd50a5b847e41c1487bfc2c1daddedfc26dbc2bb7ac7f1a5caee",
+      "reason": "复古纽约雨夜空街有时代气氛，却无义侠、反派或能力动作。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-97cdea8917e0e209",
+      "src": "film-ai/src-97cdea8917e0e209.jpg",
+      "sha256": "fe53e31851795b76ccdd8b561a8a735bd057da1cfe9557a104f86892ec77f496",
+      "reason": "黑白旧式女星卧榻特写与 AFI 登记的 1994 彩色义侠冒险片制式和核心人物冲突。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-97d4891c2fc463fb",
+      "src": "film-ai/src-97d4891c2fc463fb.jpg",
+      "sha256": "db7264c17af611d5dc273eacaee386b98e70d758ad32786a9fb5092a89d5aa50",
+      "reason": "黑白女子与男孩室内对话同 1995 彩色影片制式冲突，且不呈足球/球队。",
+      "evidence": "第六十批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
