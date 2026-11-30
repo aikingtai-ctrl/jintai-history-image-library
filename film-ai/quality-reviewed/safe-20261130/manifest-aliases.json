@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "decision": "same-film aliases share canonical admitted image; no new film image",
+  "aliases": [
+    {
+      "wid": "src-387a9dd39db8e741",
+      "canonical": "src-11de89dfb097c522",
+      "title": "Dune: Part Two",
+      "src": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/film-ai/shots/WORKCONCEPT-20261117-src-11de89dfb097c522.webp",
+      "bytes": 111846,
+      "sha256": "18484a7ef0350227dea41400d2c7a4369706131e1f86208b8c9a6cf43116c8f1"
+    },
+    {
+      "wid": "src-454167dc5a68bdc3",
+      "canonical": "red-sorghum-1987",
+      "title": "Red Sorghum",
+      "src": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/film-ai/shots/YS-20261103-CW112-red-sorghum-1987-105.webp",
+      "bytes": 297258,
+      "sha256": "2e6b085ec6602beff65f5421052013b1a26a72e94d45a099e34cfaffc8db55fc"
+    }
+  ]
+}
