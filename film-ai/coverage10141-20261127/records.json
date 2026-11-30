@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 54,
+  "generated": 57,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2447,6 +2447,56 @@
       "adaptationNote": "首条模板不足以确认首镜。依据制片方DOKFILM对五名乐手告别巡演纪录片的介绍作内容构思，使用原创人物背影，不冒充乐队本人，明确非首镜。"
     },
     {
+      "wid": "src-wd-q19810823",
+      "title": "非一般床邊故事",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19810823.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5c006574409f76de109255056daf7bbe5c399aec/originals/film-coverage-10141-20261127/src-wd-q19810823.png",
+        "sha256": "6927cc63a40811a9c52f6692ea5115104774cbf30d470b8a4d1beba2498b3321",
+        "bytes": 3144234,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "913a23bc1fbb271cb8f6759a30fce7e24e849348813e634036777989f50883c4",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "法国乡间古老庄园外的石墙与湿润小路，两名明确成年的原创人物分别站在画面两侧，穿朴素高领长袖历史服装，保持距离，带有离别与逃离的沉静氛围。",
+      "actualPrompt": "Create one original cinematic photographic adapted period-drama environment reference. Outside an old stone manor in rural Normandy, France, TWO FULLY CLOTHED ADULT fictional travelers, a woman and a man both clearly around thirty, stand far apart on opposite sides of a damp gravel path. The woman wears a modest high-neck long-sleeved dark wool dress and a plain traveling cloak, holding a small cloth bag. The man wears a buttoned period coat, linen shirt, long trousers and boots, holding a modest suitcase. They look independently toward the open countryside rather than at one another. Weathered manor walls, iron gate, soft mist and wet green trees, restrained gray-blue and ochre tones, gentle overcast natural light, lyrical modern French period-film texture, wide eye-level 1.85:1 composition. Original adult faces, no recognizable actors. No romance, intimate contact, sexual content, minors, nudity, pursuit violence, injuries, readable text, captions, logos, poster or collage. Clearly an adapted AI environment-and-journey concept, not a genuine film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.festival-cannes.com/f/marguerite-julien/",
+          "basis": "戛纳官方确认2015年Valérie Donzelli作品及Tourlaville庄园家庭、遭追逐而逃离的情节；本图只取环境与旅途主题"
+        }
+      ],
+      "adaptationNote": "首条为通用摄影模板。核对为2015年Valérie Donzelli的Marguerite & Julien；根据戛纳官方简介中的庄园与逃离情节作非亲密的环境内容改编，全部人物成年、取消性和亲密关系描绘，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q19826654",
+      "title": "时空急转弯3",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19826654.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5c006574409f76de109255056daf7bbe5c399aec/originals/film-coverage-10141-20261127/src-wd-q19826654.png",
+        "sha256": "b9c4f252d0aeb5265d8dd597d7e6d1418b728481fe48ccb676c1bfb733ca6b28",
+        "bytes": 2781658,
+        "width": 1922,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "85a2e6b5448eeac063eeb94e44983b9b1693f3bf48250d7ed2b49166416b4a52",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "法国大革命时期石砌街道，两名穿中世纪旧衣甲的原创成年旅人困惑地站在十八世纪行人之间，远处马车与城堡墙体现时间错位。",
+      "actualPrompt": "Create one original cinematic photographic time-travel comedy content-reference image. Two fully clothed original ADULT medieval travelers stand bewildered on a French cobblestone street during the late eighteenth-century Revolution era: a tall older man wearing a modest weathered cloth surcoat over simple mail sleeves, and his stocky middle-aged companion in a rough brown belted tunic, long trousers and boots. Their hands are empty. Around them a few fully clothed adult townspeople in ordinary eighteenth-century coats, waistcoats, long skirts and plain hats glance curiously at their out-of-time clothes. A stationary wooden carriage, stone archway and distant chateau wall establish the setting. Soft overcast daylight, rich but natural brown, gray and faded blue color, lightly comic confusion, modern French period-film photographic texture, wide eye-level 2.35:1 composition. No actor likenesses, fighting, executions, punishment equipment, weapons drawn, readable slogans, text, logos, captions, poster or collage. AI content concept from an official synopsis, not an actual frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.gaumont.com/fr/film/les-visiteurs-la-revolution",
+          "basis": "高蒙确认2016年Jean-Marie Poiré作品，中世纪Godefroy与仆人被送到法国大革命时期"
+        }
+      ],
+      "adaptationNote": "首条为通用器材模板。依据高蒙官方简介中中世纪主仆被送到法国大革命时期的情节创作，取消刑罚与暴力，原创人物、明确非首镜。"
+    },
+    {
       "wid": "src-wd-q19839849",
       "title": "柏林孤影",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19839849.jpg",
@@ -2474,6 +2524,31 @@
         }
       ],
       "adaptationNote": "首条是通用摄影模板，无可信首镜细节；依据国际发行方的夫妇书写匿名明信片反抗战争情节构思，卡片不写可读文字，非首镜。"
+    },
+    {
+      "wid": "src-wd-q19881707",
+      "title": "全民戰爭",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19881707.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5c006574409f76de109255056daf7bbe5c399aec/originals/film-coverage-10141-20261127/src-wd-q19881707.png",
+        "sha256": "6473e7672f40d6914919be8e3299407b7ae69f1d42718b624e5577b46d15a073",
+        "bytes": 2575195,
+        "width": 1926,
+        "height": 817,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "5466bf1f57c3ab506a30322bc942206554d77eac9e3a179d8bae74664680bf91",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "新墨西哥明亮干燥的街头，两名成年便衣警员靠在普通旧轿车旁互相侧望，一高一矮的体态与不拘礼节的站姿构成黑色喜剧氛围。",
+      "actualPrompt": "Create one original cinematic photographic dark-comedy content-reference frame on a dry New Mexico city street in the mid-2010s. Two fully clothed ADULT plainclothes detectives, one tall and lanky and one shorter and stockier, lean casually on opposite sides of a plain older dark sedan, exchanging skeptical sideways glances. They wear rumpled dark suits, loosened ties and ordinary leather shoes, with no readable badges. Low stucco buildings, dusty curb, a distant mountain ridge and bright washed midday sky, subdued tan, slate-blue and dark charcoal colors, slight ironic tension, natural modern film-camera texture, eye-level medium-wide 2.35:1 composition. Original fictional faces and body language, no recognizable actors. No intimidation, weapons, drugs, injuries, violence, readable signs, car logos, text, captions, poster or collage. An AI content concept based on a film synopsis, not a real movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://filmsandfestivals.britishcouncil.org/projects/war-on-everyone",
+          "basis": "英国文化协会确认2016年John Michael McDonagh作品，新墨西哥两名警员的黑色喜剧"
+        }
+      ],
+      "adaptationNote": "首条为通用摄影模板，无首镜依据。按英国文化协会片页关于新墨西哥两名腐败警员的简介作内容构思，不呈现敲诈、伤害或真实演员面孔，明确非首镜。"
     },
     {
       "wid": "src-wd-q21877685",
