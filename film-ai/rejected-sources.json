@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T00:22:24.461040+08:00",
+  "updated_at": "2026-12-01T03:32:49.827939+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -6932,6 +6932,272 @@
       "sha256": "114f92ee204bd660708a38b95ad894a44605cfecd2cc304dc7b0b5099f223e58",
       "reason": "现代办公店铺里两名中年男性交谈既无河边青年，也明显脱离八十年代原片情境。",
       "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9667e2cac6aef43",
+      "src": "film-ai/src-a9667e2cac6aef43.jpg",
+      "sha256": "cb72c90c0f403e3de6d46315210509a48f9d6232f0da677fe78110a3ec736619",
+      "reason": "浴室侵犯画面虽可能呼应剧情，但来源只核主角职业，无法定位这一敏感场次及人物；暂不准入。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a98c71d45b83215d",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a98c71d45b83215d.webp",
+      "sha256": "3a7ba4ab828193e2cf38d4dc0c419362384359e446646c501125271285527ee6",
+      "reason": "家庭餐桌有父子与成年女子，但人物关系与丧妻、两个儿子的片目情节不能核定。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a98c71d45b83215d",
+      "src": "film-ai/src-a98c71d45b83215d.jpg",
+      "sha256": "6abee1fc124ddb2764f7391ba9a8960be5e1e0eea41263e3fca7b2b6a87d1e30",
+      "reason": "儿童正面肖像缺父亲电视主持、丧亲或兄弟情节锚点。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9928c80f6e19bbc",
+      "src": "film-ai/src-a9928c80f6e19bbc.jpg",
+      "sha256": "a5eb9b6632e40bccf20b21ccc5ead1390ac719a0bed18490b58740adb527164a",
+      "reason": "男子在旧车旁的乡间画面未能定位 David/Susan、豹或骨骼情节。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9a4a73bdacdbaff",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a9a4a73bdacdbaff.webp",
+      "sha256": "de614c7cd164d4952e2efeefa9fe4a53dc299d830da3d98526481867d7a0cc8f",
+      "reason": "办公室中男女分站确有企业冲突氛围，但无可辨 Tom/Meredith 或晋升、指控事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9a4a73bdacdbaff",
+      "src": "film-ai/src-a9a4a73bdacdbaff.jpg",
+      "sha256": "e564ed0ed2522ee1db1375108f637143199a0da84fda43666dddc22e1df7a354",
+      "reason": "黑白高管持文件肖像不能核定人物身份或具体职场事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9bfb2646f33fcf5",
+      "src": "film-ai/src-a9bfb2646f33fcf5.jpg",
+      "sha256": "39de54fe7ee9af3895076f2d1b12d98e4ed8777180aaf2c0d1358bbcc94e64a9",
+      "reason": "单人驾车特写缺赌城、母女关系及可核具体事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9c3637a12fdaf20",
+      "src": "film-ai/src-a9c3637a12fdaf20.jpg",
+      "sha256": "958d8dc967d978672d8d86bc0cbdcf3e6a0ac5164ef54d38c4bf0d83de66576b",
+      "reason": "母子黑白近景无法核定 Jude 与孩子的身份及具体事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9e5c6e6026d89e0",
+      "src": "film-ai/src-a9e5c6e6026d89e0.jpg",
+      "sha256": "6d0a021ac38d97ae342cef04852e29a8a5fc60d89d8292fb4eb3a87a3378de16",
+      "reason": "珠饰黑发女子与牛仔的对话不能确认为 Roslyn，且缺野马情节。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9e67657ce2ada94",
+      "src": "film-ai/src-a9e67657ce2ada94.jpg",
+      "sha256": "0bf06673644bd2d1af1025f5294c6e97449a268500cdd15b2ca7b175354ac97f",
+      "reason": "黑白电话和麦克风女子缺案情或人物身份，且片方资料未证该场。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a9f59b4751892548",
+      "src": "film-ai/src-a9f59b4751892548.jpg",
+      "sha256": "9f6e1c92a8c248c957598969edcf1386895259f8c7a777d9a0819a5eb53a7f75",
+      "reason": "另一张仍是斗笠女子在同类稻田拾篮，缺战事、迁徙或第二段独立叙事。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aa6eb000c6f1f0ae",
+      "src": "film-ai/src-aa6eb000c6f1f0ae.jpg",
+      "sha256": "1a2d620f93234084ca947a1ec73146ce51a26c45ba5839cf8d228b3ca6755e3c",
+      "reason": "近乎全黑的恐怖眼睛特写无人物、时代或革命新闻线，明显串片。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aaa9267d1717e6c7",
+      "src": "film-ai/quality-reviewed/src-aaa9267d1717e6c7.png",
+      "sha256": "ba16fa95b514700fb3e6a00f71c297eb692aafee749496069a2efb929fdaa505",
+      "reason": "华人家庭室内画面可能合年代，但没有片方剧情和人物关系依据。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aaa9267d1717e6c7",
+      "src": "film-ai/src-aaa9267d1717e6c7.jpg",
+      "sha256": "70168d61cabd7e4224b52e63e63c420b4bd1bb2fa0420b5b93f6d57e6e802e31",
+      "reason": "现代婚礼人物拼贴与 1972 年影片年代不合，也非单一剧情画面。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ab4ac7632107f6a6",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-the-glorias-2020-gpt.webp",
+      "sha256": "b162e6f8f6e3cb3666b32ffdfe7b7c4843a50aeb30d8a5ce2114247881e367d8",
+      "reason": "两名女性在室内整理物品，不足以确认为 Gloria 或杂志创办情节。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ab4ac7632107f6a6",
+      "src": "film-ai/src-ab4ac7632107f6a6.jpg",
+      "sha256": "205f2e842920a7158c5a371b5bdabe77475247fa701a91b8d050b09dd6ee1ed8",
+      "reason": "两位成熟女性谈笑可似行动者，但无可辨人物身份或平权活动场次。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ab8ef4a398ebdc34",
+      "src": "film-ai/src-ab8ef4a398ebdc34.jpg",
+      "sha256": "b8e6b422132a9d3e4711d36e877a3844d25ca772a4a695c0deb03b966ba550bf",
+      "reason": "厨房冰箱前的男女日常动作无皮质酮、危险或父子冲突锚点。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-abc48ab8b018e7a5",
+      "src": "film-ai/src-abc48ab8b018e7a5-v2.jpg",
+      "sha256": "6ea3b5bfdb404da451bfc08b707495a6ae1d06d0ee380804e4e5929a445e8e20",
+      "reason": "霓虹抽象笔触非人物行动或影片场面；不能作第二剧照。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ac40d5774287f321",
+      "src": "film-ai/src-ac40d5774287f321.jpg",
+      "sha256": "52dc4ab318a4b1449ed6e64725b7e590292c3b6680fa782c6516375c200ebcb2",
+      "reason": "雨水倒影仅呼应片名，没有灵媒、丈夫、绑架或通灵会锚点。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ac8cf0bf185bf43f",
+      "src": "film-ai/decks/film-src-ac8cf0bf185bf43f.webp",
+      "sha256": "82e36e50ea03a8f41807e85de06da4fcfac54247b7246f7e6017bfb8c8cb9558",
+      "reason": "树上弓和森林小镇只是泛 Robin Hood 布景，缺可辨角色或事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ac8cf0bf185bf43f",
+      "src": "film-ai/src-ac8cf0bf185bf43f.jpg",
+      "sha256": "ce194101356548140d9970e133114dfab5ea9332cee64e1e111c67825bee6117",
+      "reason": "狐狸与熊同游水里虽符合角色动物形态，但迪士尼页不能核这场水中行动；不把它当原片镜头。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aca3d24c497feeb4",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-aca3d24c497feeb4.webp",
+      "sha256": "b1344946d3a6652025c9e0643a2840b3865a4596726f18f9342e8b4a80b32062",
+      "reason": "原始 SHA 与已准入 `1900-1976` 图 1 完全一致；此来源 ID 为同片别名，不能重复发布。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aca3d24c497feeb4",
+      "src": "film-ai/src-aca3d24c497feeb4.jpg",
+      "sha256": "6515a4f5c4d2c2a45bc9b46bbef5818514a0df4a1e7b00a8e11809dace4e6237",
+      "reason": "黑白男子农庄近照未核人物；即使后续确认，也须先并入 canonical 片目而非新建来源 ID。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-acc8f07d3f0277bd",
+      "src": "film-ai/src-acc8f07d3f0277bd.jpg",
+      "sha256": "50e199f244cb1f7ade2c08e832c3b8af85ac43fd0d9469c5ee78b47214c38782",
+      "reason": "红毯前男演员正面人像为宣传活动照，不是影片剧情场。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ada04eac53f35061",
+      "src": "film-ai/shots/YS-20261103-CN96-src-ada04eac53f35061-093.webp",
+      "sha256": "bfe2ef788cd3d364580b1ff8c232d3717dd12b1ff397433e8c0f53a2dd3cb2b6",
+      "reason": "露天婚宴背景出现巴黎埃菲尔铁塔，与俄国矿村地点冲突。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ada04eac53f35061",
+      "src": "film-ai/src-ada04eac53f35061.jpg",
+      "sha256": "bffca4b7dcbfd803fb9644fac6fc7e808e97ad7476c8301ce52b0043f98be238",
+      "reason": "新人合影背景仍是埃菲尔铁塔，是巴黎旅游婚纱照而非矿村剧情。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-adff09a0eeb57947",
+      "src": "film-ai/src-adff09a0eeb57947.jpg",
+      "sha256": "2c116e3a2ca3af71a0457f708869f501416c19c8bbc9327ce24ed04b8ea0132d",
+      "reason": "东亚女子孤立面部特写与片方主角、英国公路叙事都无关联，疑串片。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ae062aee0a88adf0",
+      "src": "film-ai/src-ae062aee0a88adf0.jpg",
+      "sha256": "dbd4857c850509638742011eb664b1eb7353d9b5eee36a91ca10f130725a59c4",
+      "reason": "警察与阳台男子相对可属殖民地小镇，但无可核人物关系或另一事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ae184f5d15d66aca",
+      "src": "film-ai/src-ae184f5d15d66aca.jpg",
+      "sha256": "c1160e148f4a63907178956149c7114b357a21c4fe2ee709d0dfd658390d22ab",
+      "reason": "青年在门口与女性说话不能锚定侍酒、父亲或烧烤经营事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ae9e2137c6b740bf",
+      "src": "film-ai/src-ae9e2137c6b740bf.jpg",
+      "sha256": "48737c466f6eb3f28b34f30f655ba1bbbbcdea3087c8e5657b8d52cb69dbd523",
+      "reason": "孤立金门大桥风景缺两位主角及独立爱情事件。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aeabd31308d48f19",
+      "src": "film-ai/decks/film-src-aeabd31308d48f19.webp",
+      "sha256": "d28d44babc576872d0b28ad5c8177fa5113972f2527ede096c558d934ac2d3ab",
+      "reason": "黑白加红色滤影中的实体铁笼或契合片名，但无法核为短片场面，亦与馆藏彩色口径不稳。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aeabd31308d48f19",
+      "src": "film-ai/src-aeabd31308d48f19.jpg",
+      "sha256": "2c897778a9d1670893bd77652e5b839ef289533a6eeb4a8f20a732b54d483c0b",
+      "reason": "绿色眼部窥视画面缺可核片中人物和实验影像段落。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aeb933ce38ec12ef",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-aeb933ce38ec12ef.webp",
+      "sha256": "9f62cda55e37646fe248f18d98b0cb600d62dda5677b6bd64c084b759399d0a9",
+      "reason": "雨夜餐厅里男女背影可似重逢，但不能确认 Michael/Rachel 或抢劫线。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aeb933ce38ec12ef",
+      "src": "film-ai/src-aeb933ce38ec12ef.jpg",
+      "sha256": "bba457cf327f7a6732186cd1f48326e309d01d50101374bcaf9de3a3099076f9",
+      "reason": "家庭餐桌群像不能核人物关系、装甲车任务或特定场次。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aecb052cc3acf780",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-aecb052cc3acf780.webp",
+      "sha256": "a1a9b6647ba84e45f2dad37bb8749bbc4480140e15293e40c45ac37701f5b996",
+      "reason": "老人教女孩读写可似片题，但无法确认为真实 Cao Thị Hậu 及孙辈，不能冒充纪录片实拍。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aecb052cc3acf780",
+      "src": "film-ai/src-aecb052cc3acf780.jpg",
+      "sha256": "45754b784885cc45a3758373824ce2b62356b196c0b387c50205d0bb72b19aeb",
+      "reason": "三位老妇洞口交谈无可核真实人物身份和影片场次，不能冒充纪录片实拍。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-aee43e4f31f61bbd",
+      "src": "film-ai/src-aee43e4f31f61bbd.jpg",
+      "sha256": "5e2d4c79894303e997b1d9eb2bd9fb2db0283f13b4e95d4f3ef36d87c2fb9bee",
+      "reason": "码头演说群众虽有旧伦敦氛围，却无 Mackie、Polly 或可核情节。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-af1c0b97485b6322",
+      "src": "film-ai/src-af1c0b97485b6322.jpg",
+      "sha256": "62e5a4f73e6b7f4ae162191492faa9d8cc952ddf89414f5b745b103babae548a",
+      "reason": "男女床畔阅读虽可能是家庭戏，但无女神认定或可核独立剧情。",
+      "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
