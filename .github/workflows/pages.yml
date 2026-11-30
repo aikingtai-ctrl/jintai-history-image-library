@@ -197,9 +197,9 @@ jobs:
               for image_id, item in browser_images.items()
           ), "Browser original source mismatch"
           assert "regenerated-manifest.js" not in idx_html and "JINTAI_REGENERATED_IMAGES" not in idx_html, "Unaccepted Qwen inventory linked"
-          assert "function histPreview(id){return window.JINTAI_AI_IMAGES?.[id]||" in idx_html, "Saved JPEG homepage preview priority missing"
-          assert "function histThumb(id){return window.JINTAI_AI_IMAGES?.[id]||" in idx_html, "Saved JPEG homepage thumbnail priority missing"
-          assert "function histOriginalInfo(id){if(window.JINTAI_AI_IMAGES?.[id])return null;" in idx_html, "Saved JPEG homepage original guard missing"
+          assert "function histPreview(id){return histOriginalInfo(id)?.preview||window.JINTAI_AI_IMAGES?.[id]||" in idx_html, "Verified original homepage preview priority missing"
+          assert "function histThumb(id){const info=histOriginalInfo(id);return info?.thumb||info?.preview||window.JINTAI_AI_IMAGES?.[id]||" in idx_html, "Verified original homepage thumbnail priority missing"
+          assert "function histOriginalInfo(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;" in idx_html, "Original metadata hold guard missing"
           for rel in ("history-batch.html", "history-batch-1001-2000.html"):
               assert "function gpt(r){return r.metadata_hold||window.JINTAI_AI_IMAGES?.[r.id]?null:window.JINTAI_GPT_IMAGES?.[r.id];}" in history_pages[rel], f"Saved JPEG batch priority or metadata hold missing in {rel}"
               assert "function previewSrc(r){return gpt(r)?.preview||histImgSrc(r.thumbnail);}" in history_pages[rel], f"Batch preview missing in {rel}"
