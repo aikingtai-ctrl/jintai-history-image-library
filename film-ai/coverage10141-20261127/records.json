@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 35,
+  "generated": 39,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -1579,6 +1579,81 @@
       "adaptationNote": "按首条描述改编：泳装改为完整条纹连衣裙，人与狮保持远距离，取消逼近威胁及品牌文字；不声称真实广告帧或首镜。"
     },
     {
+      "wid": "src-4b6cb85cc45223de",
+      "title": "Faster, Pussycat! Kill! Kill!",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-4b6cb85cc45223de.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-4b6cb85cc45223de.png",
+        "sha256": "36e8c611a220c6299417394af6681eb6ff5185901e57be971f7b4fd1af8e1a96",
+        "bytes": 1656906,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "ec93e1c9fb486f6e3cf4ed6a9df67a73998a2f0aad3afdc47532ff9a99514178",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "黑底上两条竖直白色胶片光学声轨样式带，重复膨胀收缩的对称波纹沿竖向排列，带轻微银盐颗粒。",
+      "actualPrompt": "Create one original abstract black-and-white analog-cinema reference image, resembling a photographed fragment of an optical film soundtrack rather than a poster. A pure deep-black wide frame contains TWO narrow vertical luminous white-gray bands, one near the left third and one near the right third. Inside each band, repeating symmetrical bulb-like waveform lobes expand and contract rhythmically along the vertical direction, like organic variable-area optical sound traces. The bands have slightly soft irregular silver-gelatin edges, gentle old-film grain and subtle gray halation, with broad uninterrupted black negative space between them. Strict monochrome, wide landscape 1.85:1 composition. No people, text, numbers, labels, sprocket holes, symbols, logos, poster design or collage. Newly invented waveform rhythms; an AI visual reference, not an authentic movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/fasterpussycat001.jpg",
+          "basis": "已查看首条源画面，黑底两条竖直白色光学波纹带"
+        }
+      ],
+      "adaptationNote": "首条文字是通用镜像术语，所连fasterpussycat001实际为黑白光学声轨样式图形。按可见画面原创重构，不填入不存在的人物场景，不声称真实首镜。"
+    },
+    {
+      "wid": "src-5044dc167d598914",
+      "title": "Sugar",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-5044dc167d598914.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-5044dc167d598914.png",
+        "sha256": "39d3d45ba318d6b2bb9e0122f2e0545103e7241830d9bc55994b7347c4c9298f",
+        "bytes": 2156236,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "4dfedeb51722850cd12442927b0463d1d01de5bc6ce3b8d1642b7e9a0bbeca8f",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "金褐色云层覆盖的天空，低处太阳形成一团温暖白金光，粗颗粒与轻柔光晕，画面没有人物。",
+      "actualPrompt": "Create one original cinematic photographic landscape reference of an expansive late-afternoon sky. A bright white-gold sun sits low near the bottom center, half softened by thin warm haze. Above it, layered irregular clouds sweep diagonally across the upper frame in dark ochre, smoky brown and muted pale-gold tones, with a few soft luminous edges. Only sky and light, no landscape horizon, buildings or people. Tactile soft 35mm grain, restrained warm amber color grading, subtle optical halation around the sun, quiet contemplative mood, wide 1.85:1 composition. A new original cloud formation, no text, captions, logos, collage or poster. An AI visual content reference from a listed source-frame description, not a real movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/sugar001.jpg",
+          "basis": "已查看首条源画面，金褐色云层与低处阳光，无文字描述所称镜像人物"
+        }
+      ],
+      "adaptationNote": "首条文字仅为通用镜像术语，已查看所连sugar001画面，实际是金色太阳与云层。按源画面创作，未确认原片开场顺序，明确非首镜。"
+    },
+    {
+      "wid": "src-5054db2ff8a9b64d",
+      "title": "Magic Mike XXL",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-5054db2ff8a9b64d.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-5054db2ff8a9b64d.png",
+        "sha256": "7684285f810fb4f269f1f33648660f2d15dcaf8848c0442ae5895a40c5f0e7f3",
+        "bytes": 2292981,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0b2a12409db7a8f827811c727b4d3bacb8c6fa6860f573fbd98159a2cd0ed5a3",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "浅蓝纯色T恤的成年短发男子坐在户外车后座边，手臂搭在灰蓝座椅上，身后湿润草地与芦苇虚化，安静侧光。",
+      "actualPrompt": "Create one original cinematic photographic adapted reference portrait. A fully clothed adult man around thirty with short dark hair and an original fictional face sits sideways at the edge of an open vehicle's rear bench, wearing a plain light-blue crew-neck T-shirt with absolutely no design or lettering. His right arm rests naturally along the blue-gray upholstered seat back, a simple dark wristwatch at the wrist. He looks down thoughtfully to his left, quiet and serious. Soft-focus marsh grasses, pale sandy ground and slender green reeds fill the background under muted overcast daylight. Natural skin texture, subdued cool green and blue color, subtle 2010s 35mm-film grain, intimate eye-level medium close-up, wide 2.35:1 composition. No celebrity likeness, bare chest, sexual pose, text, clothing logo, captions, poster or collage. An adapted AI reference image, not a genuine movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/mmxxl001.jpg",
+          "basis": "已查看所连首条源画面，男子穿浅蓝T恤坐于户外，背景草地；原创人物和无字服装为改编"
+        }
+      ],
+      "adaptationNote": "已核对源图为穿T恤男子户外近景；用原创成年面孔、纯色无字T恤替代演员肖像与服装标识，非首镜。"
+    },
+    {
       "wid": "src-5fe7efd6415d2d39",
       "title": "U2 3D",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-5fe7efd6415d2d39.jpg",
@@ -1607,7 +1682,33 @@
       ],
       "adaptationNote": "旧卡片缺可核实原图，候选PNG采用2009年360巡演舞台，与本片Vertigo巡演内容不符，未发布该候选；现按影片官方内容重新创作，明确非首镜。原首条电影节宣传合影不作为影片开场依据。",
       "replacesExistingPreview": true,
-      "previousPreview": "film-ai/src-5fe7efd6415d2d39.jpg"
+      "previousPreview": "film-ai/src-5fe7efd6415d2d39.jpg",
+      "preserveCurrentSelection": "film-ai/quality-reviewed/src-5fe7efd6415d2d39.png"
+    },
+    {
+      "wid": "src-795cdc10ec10bf51",
+      "title": "Starship Troopers",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-795cdc10ec10bf51.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8c93f3482dfb8a823ad0316c75678b68bc8a66a7/originals/film-coverage-10141-20261127/src-795cdc10ec10bf51.png",
+        "sha256": "323f3c540b9391e6b2e0fe23feba82ecd22e251011f9ee5045a392c20a7a46d6",
+        "bytes": 2598182,
+        "width": 1705,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "73b16c5e65085493c084c1ce9487e14fc9c60030b040856b8b43dfdbeb7fcc51",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "明亮玻璃住宅内，原创成年男子穿白衬衫黑领结和背带面对三折镜整理领口，身后成年女性穿浅绿外套微笑，窗外山坡花园。",
+      "actualPrompt": "Create one original cinematic photographic adapted reference scene inside a bright modern glass-walled family house. An ORIGINAL ADULT man in his twenties wears a crisp white dress shirt, black bow tie, black suspenders and dark trousers. He stands in front of a three-panel hinged dressing mirror, calmly adjusting the front of his collar with both hands; the central and angled side panels reflect him coherently from slightly different angles. An adult middle-aged woman in a modest pale-green jacket stands behind him smiling warmly. Large sunlit windows reveal a green hillside garden, a pale terrace and distant low mountains. Natural soft daylight, warm-neutral 1990s color-film texture, readable spatial reflections, medium-wide 1.85:1 landscape composition. Original fictional faces, no recognizable film actors. No military emblems, weapons, text, captions, logos, poster or collage. AI adapted visual reference, not an authentic movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thumb/starshiptroopers011.jpg",
+          "basis": "已目视核对首条源画面是白衬衫黑领结男子在三折镜前与身后绿衣女性；未确认整片镜头顺序"
+        }
+      ],
+      "adaptationNote": "核对所连源图为住宅内整理礼服的镜像场景，并非文字所述几何建筑外景。用明确成年原创人物代替演员，保留镜面重复与自然日光，非首镜。"
     },
     {
       "wid": "src-wd-q109510942",
