@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 43,
+  "generated": 47,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2216,6 +2216,110 @@
         }
       ],
       "adaptationNote": "按该作品首条可核对画面描述生成；未证实为影片开场首镜，因此明确标注非首镜。未沿用通用设备风格模板。"
+    },
+    {
+      "wid": "src-wd-q1662410",
+      "title": "你在战争中做了什么，爸爸？",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1662410.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1662410.png",
+        "sha256": "8f01a8520f82b4b848cc0fd96a5e8c8d0509f6afcaac103a1900f77973992d5f",
+        "bytes": 2680094,
+        "width": 1926,
+        "height": 817,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "1034f43c534f83525e326349c8b72bb150241faeeba1fe47eddb87247802d2be",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "二战西西里村庄广场，穿朴素军服的成年美军军官与意大利军官站在石拱门下交谈，身后村民为节庆悬挂彩旗、摆放长桌。",
+      "actualPrompt": "Create one original cinematic photographic content-reference frame of a lighthearted wartime comedy set in a small Sicilian village during World War II. Two fully clothed ADULT officers, one American in olive field uniform and one Italian in plain gray-green uniform, stand under a weathered stone arch speaking with slightly puzzled but friendly expressions. Their hands are empty and relaxed. Behind them adult villagers prepare a peaceful square with a long wooden table, simple unmarked earthenware jugs and colorful pennant bunting, sunlit stucco houses and old shutters. Late-afternoon Mediterranean light, warm dusty ochre and muted olive colors, 1960s color-film grain, natural eye-level wide 2.35:1 photographic composition, gentle comic tension. Original fictional faces, no famous actors, no battle, drunkenness, injuries, weapons aimed at anyone, extremist symbols, legible text, captions, logos, poster or collage. AI content concept, not an authentic film frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/19557-WHAT-DID-YOU-DO-IN-THE-WAR-DADDY?cxt=filmography",
+          "basis": "AFI确认1966年Blake Edwards作品，西西里村庄意军愿意在足球赛和年度节庆之后投降"
+        }
+      ],
+      "adaptationNote": "首条是通用空间确立术语，无具体首镜依据。根据AFI的村庄投降与保留节庆情节构思，明确非首镜，省略战斗、醉酒和性情节。"
+    },
+    {
+      "wid": "src-wd-q1674804",
+      "title": "猛鬼嬉春",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674804.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1674804.png",
+        "sha256": "50a7c0aec1c81c50076f071869f2d01cb5a8e6f17c18093151d739929030deba",
+        "bytes": 2597479,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "dfee471c2ecc45ce076a1ec4d26e64e27c96303677a716a465b006e0aad2573d",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "维多利亚时代的夜间古宅门厅，两名穿深色外套的原创成年侦探提灯观察一尊完整穿衣的普通商店假人，阴影夸张而带喜剧感。",
+      "actualPrompt": "Create one original cinematic photographic comic-gothic content-reference scene set in a Victorian English mansion at night. Two fully clothed original ADULT male detectives in dark wool coats, waistcoats and bowler hats stand in a dusty entrance hall, sharing baffled expressions while examining an ordinary wooden shop mannequin dressed modestly in a long high-neck Victorian dress. One detective holds a small lantern at chest height; the other holds a closed notebook. The mannequin is clearly a normal inanimate display prop, no human transformation. Ornate stairs, faded wallpaper, an umbrella stand, exaggerated long shadows, cool moonlight and warm lantern light, playful theatrical 1960s British color-film texture, eye-level medium-wide 1.85:1 composition. No kidnapping, restrained people, nudity, injuries, violence, actor likenesses, readable text, lettering, logos, poster or collage. An AI content concept, not a real movie still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.bfiplayerclassics.com/studiocanal-films/videos/carry-on-screaming",
+          "basis": "BFI发行页确认侦探调查古宅与假人谜团的喜剧恐怖情节；门厅调查为概念推断"
+        }
+      ],
+      "adaptationNote": "首条为终章留白模板，无首镜依据。依据BFI发行简介的侦探、古宅和商店假人线索作内容构思，取消绑架与人体变化过程，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1674806",
+      "title": "艳后嬉春",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674806.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1674806.png",
+        "sha256": "6a714f380cf0b95560de0874899a99b71215bc0be2e77212998d488a3c88d0c4",
+        "bytes": 2864026,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "27247b3e27c8da5d3160e9bf10255d2f90eeea6f4755436fb16b7e928cb9c15c",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "古罗马宫廷喜剧概念，穿完整白色长袍与紫披巾的成年统治者，面对一名拘谨的成年侍卫，两人站在明亮石柱廊中，远处可见埃及风格装饰。",
+      "actualPrompt": "Create one original cinematic photographic historical-comedy content-reference image. In a brightly lit ancient Roman palace colonnade, a fully clothed middle-aged adult ruler in a long white tunic, modest draped toga, purple shoulder cloth and small laurel wreath looks with theatrical exasperation at a nervous adult attendant wearing a knee-length red tunic, plain bronze breastplate and sandals. The attendant stands with empty hands clasped awkwardly. Cream stone columns, mosaic floor, a potted palm and restrained Egyptian-inspired decorative panels in the distant background. Warm Mediterranean studio daylight, cheerful but dignified 1960s British color-cinema texture, original fictional faces, clean medium-wide landscape 1.85:1 frame. No nudity, seductive pose, enslavement, combat, readable inscriptions, actor portraits, captions, logos, poster or collage. An AI content-reference concept based on a film synopsis, not an actual still or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/gb/movie/carry-on-cleo/umc.cmc.22jhrjlhzsl5m2gdvicfgsonh",
+          "basis": "STUDIOCANAL发行页确认1964年Gerald Thomas作品，古罗马与埃及宫廷的历史喜剧"
+        },
+        {
+          "url": "https://www.bfi.org.uk/film/abca6bf3-5e6e-580b-9bd8-89e7c2612be2/carry-on-cleo",
+          "basis": "BFI核对作品身份、1964年份与导演"
+        }
+      ],
+      "adaptationNote": "首条为沙漠长焦模板，无可核实首镜。根据官方发行简介的古罗马与埃及宫廷喜剧情节创作原创人物，完整穿衣，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1674812",
+      "title": "烏龍城殲霸戰",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674812.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d389525bfffaf2077aab3fb4e0ae2c2f9c829809/originals/film-coverage-10141-20261127/src-wd-q1674812.png",
+        "sha256": "dca1aea35fe1a46a8a349aa314bef7f6e07d53c88f1e0b65106533da278448db",
+        "bytes": 2791234,
+        "width": 1705,
+        "height": 923,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "26da6cf4522d43f33509843c02a852d64110e78e4d7efcc06e4c4eec615957a7",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "荒野西部木板街道，一名朴素背心和圆顶帽的成年英国水管工提着工具箱，困惑地看着胸前临时佩戴的星形徽章，身后几名成年镇民站在店廊。",
+      "actualPrompt": "Create one original cinematic photographic Western-comedy content-reference frame. An earnest fully clothed ADULT British plumber in his thirties stands on the timber boardwalk of a dusty old American frontier town. He wears a plain cream shirt, dark waistcoat, slightly ill-fitting brown jacket, simple bowler hat and worn trousers. He carries a small wooden toolbox containing a visible wrench in his left hand and looks down in comic bewilderment at a small plain five-point marshal badge pinned to his vest. Three fully clothed adult townspeople watch curiously from a wooden shop porch behind him. Warm dusty daylight, unmarked timber facades, a water trough, natural 1960s color-film grain, eye-level medium-wide 1.85:1 composition, original fictional faces. No guns drawn, confrontation, violence, readable shop signs, captions, logos, actor likenesses, poster or collage. An AI content concept, not an authentic movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.netflix.com/title/70271177",
+          "basis": "官方播放简介明确英国水管工在Stodge City被误当警长；场景是该情节的概念推断，非首镜"
+        }
+      ],
+      "adaptationNote": "首条是通用移轴术语，依据官方播放简介的水管工被误认警长情节作内容构思；资料年份有1965/1966发行差异，不改库中年份，明确非首镜。"
     },
     {
       "wid": "src-wd-q21877685",
