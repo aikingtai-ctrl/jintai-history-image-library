@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T15:55:20.204640+08:00",
+  "updated_at": "2026-11-30T19:40:07.914696+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -6484,6 +6484,223 @@
       "sha256": "52b2e5f993349d071c6b4c6e8f3b5a68c55f88a07eb65a9765bcb2276beb5df2",
       "reason": "现代彩色竖版双人握手与下方空黄色字卡是宣传/拼贴，不是 1978 年剧情场景。",
       "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a0a704346698ba59",
+      "src": "film-ai/src-a0a704346698ba59.jpg",
+      "sha256": "e16e6895405467e45bea6bd4c8438e581940bf85f16910f461cf50debaa91097",
+      "reason": "另一张仍是便利店柜台同一叙事地点，虽然构图不同，作为第二张缺独立场景。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a0c1f70bcff6433e",
+      "src": "film-ai/src-a0c1f70bcff6433e.jpg",
+      "sha256": "bcded333c4182b5ede66648c5cfd99b3b00a680e88775199b7910a8f78238eb9",
+      "reason": "四名现代东亚女性棚拍合影与原片时代、人物身份和片内场景不合。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a0c86f3a59757cd5",
+      "src": "film-ai/src-a0c86f3a59757cd5.jpg",
+      "sha256": "5a8e338fd01207e015299ab172671c4496c48b8df1b70f3d7924376de7fe86e6",
+      "reason": "蓝色多屏电脑房虽呼应游戏，但显示器与灯光更像后期年代，人物/场次无法核。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a0ca792b4826c3a4",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-a0ca792b4826c3a4.webp",
+      "sha256": "1cd34ae6f86937690a8f9ea8c1889f08869b968366b74bc537fba47e68cd833b",
+      "reason": "与已准入 all-the-kings-men-1949 第 1 图的 SHA-256/OID 完全相同，严禁重复开片卡。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a0ca792b4826c3a4",
+      "src": "film-ai/src-a0ca792b4826c3a4.jpg",
+      "sha256": "a4537fec40fdbfab84fdc622940891209e5498325d134a36380ae2a41d401f26",
+      "reason": "黑白政治人物群像可能同片，但必须先归并到既有 canonical 影片并核对其现有两图；不另开本来源 ID 窗口。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a110ba24bd88152a",
+      "src": "film-ai/src-a110ba24bd88152a.jpg",
+      "sha256": "55b9af1ca89bb98ede5f73abff24d787143373a473b587cbe60fa2d67adc4adf",
+      "reason": "黑白单人贵妇肖像既不符合本片彩色影像，也无剑客情节锚点。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a138bb406c62c26b",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a138bb406c62c26b.webp",
+      "sha256": "4964930e11e071ef26cfe2a8a6f782204c9cfbad822ed6a146364d40f868cff9",
+      "reason": "机场夜间追捕画面仅有类型氛围，未核到本片人物、地点或被追目标。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a138bb406c62c26b",
+      "src": "film-ai/src-a138bb406c62c26b.jpg",
+      "sha256": "7aa402f455c0cef7d761a83c454bc24b180d4a6cf891d141cda9f0843959c513",
+      "reason": "黑白图册含 De Niro 的 1988 版《Midnight Run》影像，不是 1994 年 McDonald 主演续集的剧情画面。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a15851699ce386bc",
+      "src": "film-ai/src-a15851699ce386bc.jpg",
+      "sha256": "10d789e55cb6eacc0919990e95c903492e64aa3425c392ddcd4e986b53ccfa20",
+      "reason": "金发少女与人群可能涉及被催眠同伴，但缺两兄弟或可辨关键事件，暂不认作独立片场。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a1938a4794b286d0",
+      "src": "film-ai/src-a1938a4794b286d0.jpg",
+      "sha256": "febc7ead7e72221417cc486fed400b1fe0480fae71adf948dc9a98ca8ac675e3",
+      "reason": "大幅 MOVING 字样与人物插画是海报/宣传设计，不是第二个剧情场景。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a1c1c479c3e8aeea",
+      "src": "film-ai/src-a1c1c479c3e8aeea.jpg",
+      "sha256": "92ca8f41bc97e93bfc1dbe86c7862ffd4630736bf1d39eced2e806ca38703573",
+      "reason": "双人防护服黑白肖像可为人物概念，但原片为彩色，具体人物与独立场次未核。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a26abd05f9613dd5",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a26abd05f9613dd5.webp",
+      "sha256": "8bc4e85ff6430a41b52d18a381029bb2f57a44bdb4aa5b73abd6ef5c89e9a347",
+      "reason": "两名男子在雨后香港街道行走，可对应双主角但没有黑帮事件或可确认的角色身份。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a26abd05f9613dd5",
+      "src": "film-ai/src-a26abd05f9613dd5.jpg",
+      "sha256": "c569a047db7ed04a7598b172ae48a6acc998cbe4b714897c8b5aefbdb2634aa9",
+      "reason": "敞篷车回望男子像梁朝伟，但不能仅凭人脸认定为本片角色或此场戏。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a26ce80d86d48dd0",
+      "src": "film-ai/src-a26ce80d86d48dd0.jpg",
+      "sha256": "54771ac522eb4854f08ad8f412a768fdcc83fbc14c8f629593587ae13c4f49ab",
+      "reason": "单独保姆肖像没有 Manny/Molly 或可认事件，亦未核演员身份。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a2aa207403102f6f",
+      "src": "film-ai/src-a2aa207403102f6f.jpg",
+      "sha256": "08bdcfa51bdfafc6e76cb748481b45f7d36292c815b666d52290b4c40434b980",
+      "reason": "宽幅数字监控屏与现代视频墙技术显著偏离 1993 年彩片设备，人物身份亦不明。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a2c6c6dad9a108a0",
+      "src": "film-ai/src-a2c6c6dad9a108a0.jpg",
+      "sha256": "31613a34086664d1c620741accaff7ef612be2a9525f564ae3801ae9f511fd71",
+      "reason": "三名黑白士兵肖像虽时代合适，但无法识别 Kaji 或本片具体情节。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3590bf328498114",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a3590bf328498114.webp",
+      "sha256": "e6c5759f911119d2f28fb33694b8ae40b643be9fe51dfe5bbb5067bf3097e26f",
+      "reason": "目前只有二手剧情摘要；通用未来扫描设施不能独立证明对应本片，等待一手片材或片方梗概。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3590bf328498114",
+      "src": "film-ai/src-a3590bf328498114.jpg",
+      "sha256": "4aa602bdfa23ae5202e3fc805de473167be57d20bfe2af323b796f95875afb43",
+      "reason": "中世纪海岸女性与 2015 年近未来脑移植设定断裂，明显串片。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a39319efe5e2a5b2",
+      "src": "film-ai/decks/film-src-a39319efe5e2a5b2.webp",
+      "sha256": "77744d194df533b000a3ab3e1fb3b7e564f5cd1459634337a5ed3d55ee60f2b4",
+      "reason": "临水木屋只含通用乡村景观，无法确认 Jennifer 的房屋或独立剧情。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a39319efe5e2a5b2",
+      "src": "film-ai/src-a39319efe5e2a5b2.jpg",
+      "sha256": "792099161f6975c6dfe970a498130511e3c516fb1e851bc4bf62795ce2ad11f1",
+      "reason": "现代风格女性楼梯肖像无 1978 年原版可辨情节，且呈不相干性化宣传构图。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a395672e33f043e2",
+      "src": "film-ai/src-a395672e33f043e2.jpg",
+      "sha256": "4734d717946cbc3466e2dc7dd95bb7aecc542cc0af95e77981124bf0a09ed18d",
+      "reason": "白衣女子林中单独施火法术缺青蛇、法海与片中事件锚点，可能混用通用仙侠视觉。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3a963908d639721",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a3a963908d639721.webp",
+      "sha256": "0ac51e097874c9318ba82e870d04bb4ab9ccd207e283c5e943b1fec391a0c7b7",
+      "reason": "临河女子休息可为跑者，但没有健身训练、手语或硬币线索，不能确认是 Jillian。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3a963908d639721",
+      "src": "film-ai/src-a3a963908d639721.jpg",
+      "sha256": "a62ae0aa9bd2849d51603a94e58a13f96b6b7351a897ed775c454fd964560f91",
+      "reason": "普通床上女子特写没有本片独有的聋人/硬币/追捕元素，无法作为第二剧照。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3b2b74d845aa98f",
+      "src": "film-ai/src-a3b2b74d845aa98f.jpg",
+      "sha256": "a3e131a147f1691381928d1d4a4c1c0e12694694722ba697221c03a41c614e4e",
+      "reason": "母婴互助圈看似主题相关，片方梗概未列该集体场次，缺本片专属锚点。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3cf1e5c73e10996",
+      "src": "film-ai/src-a3cf1e5c73e10996.jpg",
+      "sha256": "152c8d7709dc90d21ff7b6d0da4a0ccbebab87c1994d5773b1c0c02551e39a57",
+      "reason": "现代景深男性棚拍头像既无犯罪情节也无 1983 年片风/身份依据。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a3e507ad50be8151",
+      "src": "film-ai/src-a3e507ad50be8151.jpg",
+      "sha256": "1027da5e2a0ea21deba4713eee97bb988e8a2cb20ef881fa9f0c7771f6aa83a9",
+      "reason": "远海帆船既无健身房、光盘、情报人员，也未见片方剧情关联。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a42774054b101927",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-a42774054b101927.webp",
+      "sha256": "d7e6bf13da08e416b0f0cf191777cd9acc0ac055e96c3619903da4ecfbd4a8a0",
+      "reason": "池边青年与法国郊区题材可能接近，但无法确认人物、地点或片内事件。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a42774054b101927",
+      "src": "film-ai/src-a42774054b101927.jpg",
+      "sha256": "f0954a86f14765493d34ab8629f351f41cccc01f232d9d0eab8b778d82cc75d2",
+      "reason": "白底女性时尚棚拍人像不具剧情环境或身份，不能作为影片剧照。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a471448fe6636aaf",
+      "src": "film-ai/src-a471448fe6636aaf.jpg",
+      "sha256": "17a24f92d99f6a55c9fe3d5d93bb4decc48f0fdf7ad23b54f0f9b0e8c8b702ac",
+      "reason": "竖版拼贴人脸和城市景色是宣传拼贴/不明他片，非一个连续剧情场面。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a48b842e32a2affe",
+      "src": "film-ai/src-a48b842e32a2affe.jpg",
+      "sha256": "316929a34d246b99d3b3d8cfcec3b4d70ed4e0f9e6342a3bed11c0012b01192e",
+      "reason": "巨幅《PROBLEM CHILD 3》片名 Logo 与人物拼贴是海报/片名字卡，不是第二剧情场景。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a496e1f19119a585",
+      "src": "film-ai/src-a496e1f19119a585.jpg",
+      "sha256": "5f5835231b63603b5159384f98c7f0a1a65579e51d34e4f128e90ef399cdd635",
+      "reason": "树下黄色老车可为逃亡车辆，但车型/事件无从核，缺本片专属视觉锚点。",
+      "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
