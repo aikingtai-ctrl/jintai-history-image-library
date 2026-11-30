@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "batch": "three",
+  "generator": "built-in image_gen",
+  "assetCommit": "75f411e3bfaf55435711ebdb05d28a3ea0d1b1cb",
+  "works": [
+    {
+      "wid": "src-3717e4d3575dfc50",
+      "title": "缇萦",
+      "source": "https://www.goldenhorse.org.tw/awards/nw/?ins=8&sc=8&search_regist_year=1971&serach_type=flim",
+      "prompt": "Original 16:9 concept for the 1971 historical film: fictional young woman in plain Han dynasty robes at the foot of broad palace steps petitioning for her father; ordered architecture, period color-film texture, no actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-3717e4d3575dfc50.png",
+      "bytes": 2685169,
+      "sha256": "32d0d555e96b0f44cf8d1bee9cb0586e12f0c00698f8e6fb43b6c23e75e2cbd7",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/75f411e3bfaf55435711ebdb05d28a3ea0d1b1cb/film-ai/quality-reviewed/safe-20261130/src-3717e4d3575dfc50.png"
+    },
+    {
+      "wid": "src-43fc2aaf16c32c4b",
+      "title": "Nostalghia",
+      "source": "https://kinolorber.com/film/nostalghia",
+      "prompt": "Original 16:9 concept for Tarkovsky's 1983 film: fictional Russian poet visiting Italy under old stone bathhouse arcade, looking over misty water and cypress hills with a small notebook; contemplative analog film color, no exact frame, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-43fc2aaf16c32c4b.png",
+      "bytes": 2314526,
+      "sha256": "5bebf86ad244891d1c8a454df2415f381e24e74ea651796fc4ae9f4dd27f5417",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/75f411e3bfaf55435711ebdb05d28a3ea0d1b1cb/film-ai/quality-reviewed/safe-20261130/src-43fc2aaf16c32c4b.png"
+    },
+    {
+      "wid": "src-514071651549125c",
+      "title": "A Bay of Blood",
+      "source": "https://www.moma.org/calendar/events/7954",
+      "prompt": "Original 16:9 concept for Mario Bava's 1971 film: secluded Italian lakeside estate at dusk, dark wheelchair visible inside the countess's lit window, two fully clothed fictional heirs approach along damp path; giallo lighting, no violence, gore, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-514071651549125c.png",
+      "bytes": 2240181,
+      "sha256": "a4bf8d9fe16e1238b1896f680e78c2fd2676bce95c7ee69ce55e42980b001099",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/75f411e3bfaf55435711ebdb05d28a3ea0d1b1cb/film-ai/quality-reviewed/safe-20261130/src-514071651549125c.png"
+    },
+    {
+      "wid": "src-7efaa8791305f4c3",
+      "title": "Fatal Instinct",
+      "source": "https://catalog.afi.com/Film/59520-FATAL-INSTINCT",
+      "prompt": "Original 16:9 comic-noir concept for the 1993 parody: fictional lawyer puzzled by dramatic case folders in a 1990s American office, fully clothed woman in trench coat by frosted door; gently comic tone, no suggestive content, violence, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-7efaa8791305f4c3.png",
+      "bytes": 2329560,
+      "sha256": "8e41e81dc1af9bb89afa600e7c2f0f1d5bf5ac767b953dcb8ffb8167b77548b9",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/75f411e3bfaf55435711ebdb05d28a3ea0d1b1cb/film-ai/quality-reviewed/safe-20261130/src-7efaa8791305f4c3.png"
+    }
+  ]
+}
