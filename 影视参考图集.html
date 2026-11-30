@@ -1871,6 +1871,7 @@ function openShotVisualLightbox(r){
  });
  dlg.addEventListener('click',e=>{if(e.target===dlg)closeLbModal();});
  document.addEventListener('click',e=>{
+  if(e.target.closest('.film-card [data-film-open]'))return;
   const zoomTarget=e.target.closest('[data-zoom-wid],.film-ai-preview:not(.empty),.thumb,.mini,#dVisZoom');
   if(!zoomTarget)return;
   const card=zoomTarget.closest('.wc,.dbody,.fp,.dkhead');
