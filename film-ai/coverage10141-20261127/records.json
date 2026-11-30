@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 90,
+  "generated": 98,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2742,6 +2742,31 @@
       "adaptationNote": "首条是通用红外巨云模板，依据AFI中蒙大拿牧场两名牛仔伙伴的内容构思，省略伤亡和抢劫，明确非首镜。"
     },
     {
+      "wid": "src-wd-q16963464",
+      "title": "逃犯",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q16963464.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q16963464.png",
+        "sha256": "de5422d5cb677665cf2cbeeab1c6ef37984a70763ac1efd5bb4a41ec9cd7e5a4",
+        "bytes": 2757233,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "ba50e3a95b96af2f6dd9efc604e80662b16bff9d7d2b5c990f1ecbf65045a2b5",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "黑白西部小镇警长办公室前，两名成年警员站在木门廊上望向空旷街道，低矮建筑和扬尘营造追查逃犯的凝重氛围。",
+      "actualPrompt": "Create one original BLACK-AND-WHITE cinematic Western content-reference photograph. Two fully clothed ADULT frontier lawmen, an older sheriff in a plain dark waistcoat and a younger deputy in a modest buttoned shirt and long trousers, stand on the wooden porch of a small sheriff's office looking down an empty dusty frontier street. Simple unlettered metal badges, empty relaxed hands, weathered timber buildings and distant dry hills. Clear afternoon side light, deep readable monochrome shadows, authentic early-1960s low-budget Western film grain, eye-level medium-wide 1.85:1 composition. Original fictional faces, no recognizable actors. No guns, violence, animals harmed, readable signs, text, logos, captions, poster or collage. An AI film-content concept based on the AFI synopsis of Gun Street (1961), not a real frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/18696-GUN-STREET",
+          "basis": "AFI确认1961年Edward L. Cahn黑白西部片、警长与副手追查逃犯的剧情。"
+        }
+      ],
+      "adaptationNote": "首条只有双人构图模板。AFI确认本片Gun Street（1961）、警长Charles Morton与副手追查逃犯；门廊和具体站位为内容构思，不是首镜。"
+    },
+    {
       "wid": "src-wd-q1698632",
       "title": "给总统的吻",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1698632.jpg",
@@ -2767,6 +2792,56 @@
       "adaptationNote": "首条为通用70毫米器材模板；依据AFI的女总统与丈夫角色变化的喜剧情节构思，不使用真实政治人物，明确非首镜。"
     },
     {
+      "wid": "src-wd-q17031799",
+      "title": "孤注一擲",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q17031799.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q17031799.png",
+        "sha256": "857bdeb2cbabeadd441359b9e7e04b652d3a4c88d5d4a9afe321c4855886646f",
+        "bytes": 2467558,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "a027b74fa6e589daf5798bc463653025359f1ed27f9647f2dbbff67a525d1c1f",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "黑白美国港口码头，年轻成年记者手拿笔记本与年长成年船长站在停靠渔船旁交谈，湿润木桩、缆绳和仓库形成水岸犯罪片环境。",
+      "actualPrompt": "Create one original BLACK-AND-WHITE cinematic waterfront-crime-drama content-reference photograph set in an American harbor around 1961. A fully clothed ADULT young male reporter in a plain raincoat holds a small closed notebook while speaking quietly with an older ADULT fishing-boat captain in a worn wool coat and cap. They stand on a damp wooden pier beside a safely moored modest fishing boat. Rope coils, weathered pilings, calm dark harbor water and old plain warehouses, soft cloudy daylight and subtle wet reflections, restrained noir atmosphere with realistic early-1960s film grain. Eye-level medium-wide 1.85:1 composition, original fictional faces. No smuggling action, weapons, violence, readable boat names, writing, logos, captions, poster or collage. An AI content concept based on the correct AFI film synopsis, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Catalog/moviedetails/23825",
+          "basis": "AFI确认1961年Edward L. Cahn作品，记者Skip Hanlon、船长Milo Fowler及水岸走私主线。"
+        }
+      ],
+      "adaptationNote": "首条是沙漠长焦器材模板。AFI核对本片Secret of Deep Harbor（1961）及记者、船长与水岸走私剧情；不画沙漠，以无犯罪动作的码头对话作内容构思，具体机位非首镜。"
+    },
+    {
+      "wid": "src-wd-q17060776",
+      "title": "飛來橫禍",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q17060776.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q17060776.png",
+        "sha256": "d76c00115e97675115a73cf01d3cd993c2cbf368aac67af973fb004b83acadcd",
+        "bytes": 2621646,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "a3ec7b5c0d26de95c118b7e2971974813de23c2f0b52eb83946c86232efbf929",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1960年前后的英国小镇咖啡馆内，穿普通美国空军制服的成年军士坐在窗边等候，空椅、茶杯与雨天街道表现一次错过的约会。",
+      "actualPrompt": "Create one original BLACK-AND-WHITE cinematic British mystery-drama content-reference photograph set around 1960. ONE fully clothed ADULT American air-force sergeant in an ordinary period service jacket and trousers sits alone at a small window table in a quiet English town cafe. His plain uniform has no legible insignia or writing. An empty chair opposite, an ordinary teacup, simple curtains and a rain-damp small-town street outside suggest a missed appointment. He looks thoughtfully toward the door, original fictional face. Soft gray window light mixed with a modest shaded cafe lamp, deep readable shadows, authentic early-1960s British B-movie photographic grain, medium-wide eye-level 1.85:1 composition. No crime scene, victims, weapons, romance contact, readable signs, text, logos, captions, poster or collage. A film-catalogue-inspired AI content concept, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://mubi.com/en/us/films/the-impersonator",
+          "basis": "MUBI片目简介确认空军军士、英国小镇女教师及咖啡馆错过约会；不是具体首镜记录。"
+        }
+      ],
+      "adaptationNote": "首条只有实景光源模板。MUBI片目确认1961年Alfred Shaughnessy作品、附近美国空军基地军士与女教师在咖啡馆错过约会的剧情；一人等待的机位为内容推断，非首镜。"
+    },
+    {
       "wid": "src-wd-q1713546",
       "title": "少年邦纳",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1713546.jpg",
@@ -2790,6 +2865,35 @@
         }
       ],
       "adaptationNote": "原首条为通用摄影模板；AFI明确记述开场字幕下含黑白回忆，JR被Sunshine公牛甩下。依这一开场段落创作原创骑手与构图，不声称准确复原第一帧，省略受伤细节。"
+    },
+    {
+      "wid": "src-wd-q1720976",
+      "title": "雷神太子",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1720976.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q1720976.png",
+        "sha256": "8077199559ba4cd82bb44fa1ac22f650c2b1e656b796100147999651bb565eb5",
+        "bytes": 3118499,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "6b40519d842eb96e3678d38992a1434b27e60dcb0a6ed8ae9ac31191d2fdc2d2",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "古希腊神话式石砌宫殿台阶，一名明确成年的青年泰坦穿完整短袖长摆束腰衣和披风，停步眺望远处城墙与海岸，带有轻快史诗冒险气氛。",
+      "actualPrompt": "Create one original cinematic photographic Italian mythological-adventure content-reference frame. On broad weathered stone palace steps in an imagined ancient Greek coastal city, ONE fully clothed ADULT young male Titan hero around twenty-five pauses and looks toward distant stone city walls and the blue sea. He wears a complete opaque short-sleeved knee-length belted linen tunic, a modest dark traveling cloak and practical sandals; chest and torso fully covered. Original fictional face, athletic but unexaggerated posture, empty hands. Pale stone columns, warm coastal sunlight, vivid but natural ochre, sea blue and muted red, lightly playful 1960s sword-and-sandal film color and grain, wide eye-level 2.35:1 composition. No existing actor likeness, nudity, battle, weapons, readable inscriptions, text, logos, captions, poster or collage. An AI content concept for the 1962 film My Son, the Hero / Arrivano i Titani, not a real frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.raiplay.it/raiplay/programmi/arrivanoititani",
+          "basis": "Rai官方片页：1962年影片，Giove派Crios率泰坦前往Creta对付Cadmo。"
+        },
+        {
+          "url": "https://www.archiviodelcinemaitaliano.it/index.php/scheda.html?codice=AG+881",
+          "basis": "ANICA电影档案确认1962年Arrivano i Titani作品身份。"
+        }
+      ],
+      "adaptationNote": "首条只有沙粒微距摄影模板。Rai官方确认1962年Arrivano i Titani、Giove派Crios等泰坦前往Creta的故事，ANICA核导演Duccio Tessari；宫殿、机位和完整衣着为内容构思，非首镜。"
     },
     {
       "wid": "src-wd-q19587336",
@@ -2819,6 +2923,81 @@
         }
       ],
       "adaptationNote": "首条只有建筑环境大远景模板，无具体首镜画面。根据环球与传奇官方简介中的古代长城和守军构思无战斗环境；人物、服装、站位为内容推断。"
+    },
+    {
+      "wid": "src-wd-q1961758",
+      "title": "明月照溝渠",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1961758.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q1961758.png",
+        "sha256": "5a40d4b5ab794e031c7d6717319b4942b39512abde5a746791f39c6fc60b5b1f",
+        "bytes": 2322618,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "fbee33babc8bb7a242c41e14deeecd237fee924ee13ea821544be214b125cd4c",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "法国港口夜色中的湿润狭巷，一位成年码头工人穿深色旧夹克独自站在路灯下，远处起重机和码头仓库映在水洼中，色彩浓郁而孤独。",
+      "actualPrompt": "Create one original cinematic photographic French port-noir content-reference frame. At night in a narrow rain-damp port district lane, ONE fully clothed ADULT dockworker around forty in a worn dark work jacket, a plain shirt and long trousers stands alone under a warm streetlamp, looking toward the distant harbor. His face is an original fictional design. Tall shadowy warehouses, distant dock cranes and moored-ship silhouettes, shallow puddles reflecting deep cobalt blue, emerald and warm amber light, rich stylized yet realistic 1980s French color-film texture, solitary contemplative mood, wide eye-level 2.35:1 composition. No recognizable actor, violence, assault, death, pursuit, readable neon or signs, text, logos, captions, poster or collage. An AI environment-and-character content concept from the correct film synopsis, not a genuine frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/fr/movie/la-lune-dans-le-caniveau/umc.cmc.788w8swlsrmk9mx4hgk61y1mi",
+          "basis": "Gaumont授权发行页确认1983年Jean-Jacques Beineix作品及Gérard、港口人物环境。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。根据Gaumont授权片页关于Gérard及港口酒馆人物的剧情构思港区环境，取消性暴力、死亡和复仇动作；具体灯光与巷道为推断，非首镜。"
+    },
+    {
+      "wid": "src-wd-q1977126",
+      "title": "挑战未来3：残酷猎杀",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1977126.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q1977126.png",
+        "sha256": "d27c8a4a183d61409f8bf26ca1ee482e1a5b796af81a5b3ec2e42a022d1d5bfd",
+        "bytes": 2727649,
+        "width": 1672,
+        "height": 941,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "56ca0a9058fe71bf52d566ab4797394a295a8fb1d7327f1611e063559933fb68",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "荒凉科幻环境中，一名肌肉结实的成年女性战士穿完整封闭战术工作衣，站在废旧工业检查站前望向远处，微弱蓝光设备提示未来科技。",
+      "actualPrompt": "Create one original cinematic photographic adapted 1990s science-fiction content-reference frame. A strong muscular FULLY CLOTHED ADULT female warrior around thirty stands at an abandoned industrial checkpoint in a desolate near-future landscape, studying distant empty structures. She wears a complete opaque high-neck long-sleeved dark tactical work suit, loose practical trousers and heavy boots, no exposed torso. Her original fictional face has short practical hair and a focused calm expression, not a recognizable performer. A plain metal scanner pedestal glows faint blue beside weathered concrete, dry ground and a pale cloudy sky, muted earth and steel blue palette, grounded practical-effects 1990s B-movie texture, wide eye-level 1.78:1 photograph. Empty hands, no combat, pursuit, bodily harm, nudity, readable screens, text, logos, captions, poster or collage. An adapted fully clothed AI content concept for Nemesis 3, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://mvdshop.com/products/nemesis-2-nemesis-3-nemesis-4-triple-feature-blu-ray",
+          "basis": "发行方确认1996年Albert Pyun系列第三部别名Time Lapse，Alex、2077年中央指挥部与DNA追查情节。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据MVD发行方关于Nemesis 3 Time Lapse的Alex被未来中央指挥部追查的简介构思，人物原创、完整穿衣、不表现追杀；具体检查站为推断，明确非首镜及服装改编。"
+    },
+    {
+      "wid": "src-wd-q1977130",
+      "title": "挑战未来4：死亡天使",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1977130.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q1977130.png",
+        "sha256": "b5cce279fe4dc3d6408ce370172121e3913fa83918e32597406cffc404ce9cf1",
+        "bytes": 2696660,
+        "width": 1860,
+        "height": 846,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "c899d8b69e809ff114a9d063e73b35c559f7e1e9f374f7fe996683d35858ea09",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "未来城市一处混凝土通道，一名强壮成年女性穿完整长袖外套与长裤，背靠柱子冷静观察空街，冷色管线和远处霓光体现机械化都市。",
+      "actualPrompt": "Create one original cinematic photographic adapted 1990s cyberpunk-thriller content-reference frame. ONE strong muscular FULLY CLOTHED ADULT woman around thirty leans lightly beside a concrete pillar in a quiet futuristic city underpass, calmly observing an empty street beyond. She wears a complete opaque high-neck long-sleeved dark utility jacket, loose long trousers and sturdy boots, all torso and legs covered, original fictional face with short practical dark hair. Exposed orderly industrial pipes, dim blue-gray overhead lights and distant abstract unlettered magenta neon reflections on damp pavement, restrained tension, realistic practical city set, 1990s low-budget science-fiction film grain, wide eye-level 2.20:1 photograph. Hands empty. No recognizable actors, battle, assassination, weapons, injuries, sexualized clothing, nudity, readable signs, text, logos, captions, poster or collage. An adapted fully clothed AI content concept for Nemesis 4 Death Angel, not a real frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://mvdshop.com/products/nemesis-2-nemesis-3-nemesis-4-triple-feature-blu-ray",
+          "basis": "MVD发行方确认Albert Pyun第四部、Alex Sinclair在未来城市遭多方追踪的剧情；非首镜场景。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据MVD官方发行简介Nemesis 4中强化人Alex在未来城市被追逐的情节作无暴力环境改编；原人物裸露形象改为完整衣装，具体通道为推断，明确改编及非首镜。"
     },
     {
       "wid": "src-wd-q19776613",
@@ -2952,6 +3131,35 @@
         }
       ],
       "adaptationNote": "首条是通用摄影模板，无可信首镜细节；依据国际发行方的夫妇书写匿名明信片反抗战争情节构思，卡片不写可读文字，非首镜。"
+    },
+    {
+      "wid": "src-wd-q19865703",
+      "title": "追兇",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19865703.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/5117cea86fe0fc165b6c6fb2d1b83f21989d77f5/originals/film-coverage-10141-20261127/src-wd-q19865703.png",
+        "sha256": "b85f0142ad010a8f7c099ed42db32224828d2a7cb55793897774b98a32d05d0f",
+        "bytes": 2274016,
+        "width": 1705,
+        "height": 923,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "59e2cf908a7867143dc75dacf78753165304eee063e465fc3acd27a6ccd2624a",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "当代华盛顿普通中学校园外，一男一女两名即将升大学的学生穿完整日常衣着，拿着普通笔记本站在砖砌校门旁交谈，带有追问真相的认真神情。",
+      "actualPrompt": "Create one original cinematic photographic contemporary school-mystery content-reference frame. Outside an ordinary brick high school in Washington DC in the mid-2010s, two fully clothed high-school seniors, a boy and a girl about seventeen or eighteen, stand several feet apart near the main entrance discussing an ordinary small notebook. The boy wears a plain dark hoodie under a casual jacket and long jeans; the girl wears a modest long-sleeved green jacket and long trousers. Their original fictional faces look thoughtful and serious, with natural ordinary student posture, no romantic contact. A quiet brick facade, sparse autumn leaves, an empty bicycle rack and soft cloudy daylight, muted rust, green and blue palette, realistic understated independent-film texture, eye-level medium-wide 1.85:1 photograph. No recognizable actors, crime scene, victim, injury, weapons, drugs, readable notes or school signs, text, logos, captions, poster or collage. An AI content concept based on the official November Criminals synopsis, not an actual frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.sonypictures.com/movies/novembercriminals",
+          "basis": "Sony官方片页确认两名即将升大学的朋友调查同学遇害，版权2016。"
+        },
+        {
+          "url": "https://film.ri.gov/FilmOfficeEvents/NovemberCriminals.html",
+          "basis": "州电影办公室确认华盛顿背景、导演Sacha Gervasi及高中毕业年级主人公。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。Sony官方及罗德岛电影办公室确认本片是Sacha Gervasi的November Criminals，两名升大学前学生调查同学遇害；只创作校园日常讨论，无犯罪或伤害画面。片库2016与2017发行不同，身份已核，具体机位为推断、非首镜。"
     },
     {
       "wid": "src-wd-q19881205",
