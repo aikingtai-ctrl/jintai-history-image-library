@@ -2,7 +2,7 @@
   "schema": 1,
   "era": "宋辽金西夏",
   "target": 11163,
-  "revision": "1772-56b35c82f6ab",
+  "revision": "1780-1d65aa38e2df",
   "images": {
     "HF-20261015-0063": {
       "title": "【历史名人】宋太祖（赵匡胤）（北宋·北宋开国皇帝（艺祖太祖皇帝））",
@@ -14179,6 +14179,70 @@
       "width": 2119,
       "height": 742,
       "sha256": "56b35c82f6abdaa65a13e54bdf9593bec1116d09c7e3d08a199b72efcf79fb7c"
+    },
+    "HL-JINGUO-SC-0060": {
+      "title": "金代冶铁作坊·夜景",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0060.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0060.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "272097a7d60268522b62d1844d35729a5d953ca2c0fbf69ac050f6c34ae5b7ee"
+    },
+    "HL-JINGUO-SC-0061": {
+      "title": "金代冶铁作坊·雨雾天",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0061.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0061.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "63bbdea33dbc66a0178de3a96d7cf803fa53e8dc427948a6a576ca67265a0044"
+    },
+    "HL-JINGUO-SC-0062": {
+      "title": "金代冶铁作坊·冬雪",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0062.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0062.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "054ba908cb18e074b782323f69774043b1d4690d81c7063a074f805c28b0988d"
+    },
+    "HL-JINGUO-SC-0063": {
+      "title": "金代冶铁作坊·黄昏",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0063.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0063.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "d0f97b8d4165ee04dd7f46428ff21c3d67ccb7e4b427dac39f6a4e48e29c71a4"
+    },
+    "HL-JINGUO-SC-0064": {
+      "title": "金代中都太学讲习·夜景",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0064.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0064.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "8590cf31d74ec83dc78bfcbcd12a1d4a0d46b86d4c313a53e733c478647ea582"
+    },
+    "HL-JINGUO-SC-0065": {
+      "title": "金代中都太学讲习·雨雾天",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0065.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0065.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "83e0470e6b743e20bea79b94f80fd7998c7179b5dde9a4685e0a6c5781ae9580"
+    },
+    "HL-JINGUO-SC-0066": {
+      "title": "金代中都太学讲习·冬雪",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0066.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0066.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "c1b005656af8bd52a99b9d108da0f84a0666e8bd52c9d2e1098d3bcfba240753"
+    },
+    "HL-JINGUO-SC-0067": {
+      "title": "金代中都太学讲习·黄昏",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-JINGUO-SC-0067.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-JINGUO-SC-0067.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "1d65aa38e2df522e2405bd4102f7ce55d473896f575520a61f33bfe734ce9980"
     }
   }
 }
