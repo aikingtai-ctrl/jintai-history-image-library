@@ -15,7 +15,7 @@ function setZoom(s,reset=false){scale=Math.max(1,Math.min(4,Number(s)||1));if(sc
 const IS_GH_HIST=/github\.io$/i.test(location.hostname||''),HIST_RAW='https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/';
 function histImgSrc(p){return(!p||/^https?:/i.test(p))?p||'':(IS_GH_HIST?HIST_RAW+p:p);}
 window.addEventListener('error',function(ev){const el=ev&&ev.target;if(!el||el.tagName!=='IMG'||!el.src||el.dataset.jtHistFb)return;const m=el.src.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/);if(m){el.dataset.jtHistFb='1';el.src='https://testingcf.jsdelivr.net/gh/'+m[1]+'/'+m[2]+'@'+m[3]+'/'+m[4];}},true);
-function gpt(r){return r.metadata_hold?null:window.JINTAI_GPT_IMAGES?.[r.id];}
+function gpt(r){return r.metadata_hold||window.JINTAI_AI_IMAGES?.[r.id]?null:window.JINTAI_GPT_IMAGES?.[r.id];}
 function previewSrc(r){return gpt(r)?.preview||histImgSrc(r.thumbnail);}
 function imageQualityLabel(w,h,info){return info&&w===info.width&&h===info.height?'GPT Image PNG':info?'GPT Image 预览':'原有 JPEG';}
 let gptTunnelPromise,gptTunnelFetchedAt=0;
@@ -56,7 +56,7 @@ async function show(r){
   q('downloadPng').hidden=true;
   q('savedJpg').hidden=!(info&&oldJpg);if(!q('savedJpg').hidden)q('savedJpg').href=oldJpg;
   q('prompt').textContent=(r.metadata_hold?'【冻结原提示词：含待纠正史实，仅供核对】\n':r.correction_note?'【冻结原提示词：与已发布图片的史实校正不同，仅供核对】\n':'')+r.prompt;
-  q('adaptation').textContent=r.metadata_hold?'史实待校正 · GPT Image 暂缓生成。此图仅为旧 JPEG 存档预览。'+r.correction_note+' 依据：'+(r.correction_sources||[]).join('；'):info?'GPT Image '+(info.method_note||(info.method==='reference_edit'?'依据原有小图重绘':'依据文字提示词新生成'))+'；此图是 AI 生成版，历史细节仍需核验。'+(info.source_deviation_note?' 画面差异：'+info.source_deviation_note:''):'当前保存版本为 JPEG；卡片和放大页显示同一张图。GPT Image 尚待生成和验收。';
+  q('adaptation').textContent=r.metadata_hold?'史实待校正 · GPT Image 暂缓生成。此图仅为旧 JPEG 存档预览。'+r.correction_note+' 依据：'+(r.correction_sources||[]).join('；'):info?'GPT Image '+(info.method_note||(info.method==='reference_edit'?'依据原有小图重绘':'依据文字提示词新生成'))+'；此图是 AI 生成版，历史细节仍需核验。'+(info.source_deviation_note?' 画面差异：'+info.source_deviation_note:''):'当前默认展示已保存的 JPEG；卡片和放大页显示同一张图。';
   if(!q('detail').open)q('detail').showModal();
   if(!info)return;
   try{
