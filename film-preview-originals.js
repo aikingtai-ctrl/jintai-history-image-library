@@ -15,6 +15,8 @@
   window.filmNativeOriginalForPreview = original;
   window.filmNativeOriginalHref = href;
   window.addEventListener('click', event => {
+    // Film gallery heroes open their five-image lightbox through the page handler.
+    if (event.target.closest?.('.film-card [data-film-open]')) return;
     const target = event.target.closest?.('[data-zoom-wid],.film-ai-preview:not(.empty),.thumb,.mini,.vis,.dk-cover,.qcell');
     if (!target) return;
     const card = target.closest('.wc,.dbody,.fp,.dkhead');
