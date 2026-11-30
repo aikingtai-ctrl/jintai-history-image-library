@@ -485,9 +485,9 @@ table.bench{width:100%;border-collapse:collapse;font-size:17.5px}table.bench th,
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=6972baf70543a43f"></script>
+<script src="film-ai/manifest.js?v=b2cf2550645d6469"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
-<script src="film-ai/shots-manifest.js?v=387eaada1717c1db"></script>
+<script src="film-ai/shots-manifest.js?v=fdceeb7f65fdcf27"></script>
 <script src="film-ai/work-aliases.js?v=44c9c9ea97d36c75"></script>
 <script src="source-correction-film-asier.js?v=20261128-fb238a11"></script>
 <script>
@@ -876,6 +876,7 @@ function filmCardSummary(w,fallback,hero){
  let summary=String(w.look||fallback||'');
  if(w.wid==='src-937c01d5b1954e28')summary='1995 年《The Spirit of Christmas》（Jesus vs. Santa）是《South Park》的早期剪纸风格动画短片。本站代表图只作为画面参考；是否原片帧及素材授权未核定。';
  if(w.wid==='src-939e58e6e7fca112')summary='1994 年《Hail Caesar》讲述摇滚乐队主唱在橡皮擦厂工作、梦想登上舞台。本站展示 5 张不同的 GPT Image 原创概念画面，非原片帧。';
+ if(w.wid==='src-93df26c4eae383fa')summary='1994 年《Clean, Shaven》讲述一名父亲离开收治机构后寻找女儿。本站展示 5 张不同的 GPT Image 原创概念画面，非原片帧。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
  return hero?.kind==='AI 概念参考图'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()

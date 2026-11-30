@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T14:01:28.410497+08:00",
+  "updated_at": "2026-11-30T15:55:20.204640+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -6260,6 +6260,230 @@
       "sha256": "3eeae216f157de907662f2aee33aba4d2ed9982736bb1176f2582a6f16f80e5b",
       "reason": "单人中年女星肖像未证实为片内人物或原帧，缺芭蕾场景锚点。",
       "evidence": "第六十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9d743b96a31c0b1f",
+      "src": "film-ai/quality-reviewed/src-9d743b96a31c0b1f.png",
+      "sha256": "7d45a295b1f9630701ce7de0c0bae3f4aa8be73ffdffd13c445ab90fd89b4134",
+      "reason": "黑白移民家庭只呼应片名，未找到原片人物/情节锚点。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9d743b96a31c0b1f",
+      "src": "film-ai/src-9d743b96a31c0b1f.jpg",
+      "sha256": "b9b5ad14c46626e5317d890b4312b15d2e2c46a104f5b91578a10510afca3243",
+      "reason": "现代彩色电视主持画面与 1949 年影片的时代、媒介不符。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9d9d0fa31b6e8e01",
+      "src": "film-ai/src-9d9d0fa31b6e8e01.jpg",
+      "sha256": "4a707a827d08cd155513541b1047189d92f230c2fe6f70d72bd7b482de82f597",
+      "reason": "黑白拍摄现场可见摄制器材和工作人员，不是片内场景。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9dc1756b08be512d",
+      "src": "film-ai/src-9dc1756b08be512d.jpg",
+      "sha256": "428e04ced8dbdb94cdd2245a2a8b98439f5d7d9e3d77495a4ac11e3c1068db31",
+      "reason": "现代播客分屏和手机播放控件，明显串入现代节目。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9de87ec505bca6e5",
+      "src": "film-ai/quality-reviewed/src-9de87ec505bca6e5.png",
+      "sha256": "30181c091da437c9f0d396983ca6d1a35c560162a4830ff95714205cafa74e3b",
+      "reason": "现代办公室访谈只能说明纪录片形式，无法确认受访者或本片镜头。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9de87ec505bca6e5",
+      "src": "film-ai/src-9de87ec505bca6e5.jpg",
+      "sha256": "15cfe794cbb5f7c04322a8b1afa2c3d2c25b6ae9b682e829416078a8a78c4f4e",
+      "reason": "摄像机与摄制者占据画面，属于拍摄现场图，不宜当第二剧照。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e2c121e95b5316c",
+      "src": "film-ai/src-9e2c121e95b5316c.jpg",
+      "sha256": "8b834399135c458954ac6e04f6732584a844e5841563bbd825c6d58755e146dd",
+      "reason": "另一张为黑白旧式黑帮三人对峙，时代/演员群像与 1993 年彩片不符。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e3b2fbebb72199b",
+      "src": "film-ai/src-9e3b2fbebb72199b.jpg",
+      "sha256": "0205bbcd7c3bddef6e537b81485b8e193047b11fcb0ec291b9ef29055a66cce8",
+      "reason": "希腊文“ΤΕΛΟΣ”是片尾结束字卡，不是第二剧情场景。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e4383d76cbfe042",
+      "src": "film-ai/quality-reviewed/src-9e4383d76cbfe042.png",
+      "sha256": "2a59bc168bc0a220ac58cf9436093f0487d8e381b1f89c00e89f1cfce566d302",
+      "reason": "钢琴与夜景仅依据片名和音乐信息推想，缺剧情锚点。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e4383d76cbfe042",
+      "src": "film-ai/src-9e4383d76cbfe042.jpg",
+      "sha256": "7f753b19a46273da537e0c7f1ba3d053301a1a47929a96c2017e6aa5ec51163e",
+      "reason": "现代彩色女性棚拍肖像与 1935 年黑白短片不符。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e48554a0b3140e7",
+      "src": "film-ai/src-9e48554a0b3140e7.jpg",
+      "sha256": "2cd46a835d118c2e7190203e40504d6f7fbc42af21a641fb1e2719ee0c6f54bb",
+      "reason": "古装海岸女子与现代心理惊悚设定完全不符；与本批另一串片图共享海岸女子母题。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e542df56be5dbc2",
+      "src": "film-ai/src-9e542df56be5dbc2.jpg",
+      "sha256": "951ec0b1b7d5ea5a19a4ffc2aeb9d06a3d4fbcef4fa30273c2641cbb617ef7c0",
+      "reason": "黑白三人棚拍肖像虽同为变装题材，缺车辆、角色或剧情锚点；身份未证。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e7b5c56648dce85",
+      "src": "film-ai/src-9e7b5c56648dce85.jpg",
+      "sha256": "9ccb862e2666d70ea4be79181ca8b68936aa08d88f0eb124989a39fca35882b9",
+      "reason": "单张 Larry King 访谈画面可能来自广播节目，无法证明进入本片或取得素材权利。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e8241037cb66f21",
+      "src": "film-ai/src-9e8241037cb66f21.jpg",
+      "sha256": "3b69cf2a4857b252272717678de0e3ec0c71e32a76366634c86a442346ddedf0",
+      "reason": "独立军官肖像缺涉案人物与事件标识，不能凭制服认片。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e83b106a5ebcf9e",
+      "src": "film-ai/src-9e83b106a5ebcf9e.jpg",
+      "sha256": "b3a3b162defb83bb13944d6a1305ac59861409c64a1d7cd1fb2516025324a1b9",
+      "reason": "青年在现代机械工作台修模型，未能识别 Full Moon 官方所列木偶或剧情。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e84423f05d6a1ea",
+      "src": "film-ai/src-9e84423f05d6a1ea.jpg",
+      "sha256": "137b1cf9a322bc117045d6ff54e14e6292c564bf392a796d98547659566e469b",
+      "reason": "三个人携三只狗的郊游合影把猫变成狗，也颠倒了宠物独自返家的主线。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9e8f862b882c7723",
+      "src": "film-ai/src-9e8f862b882c7723.jpg",
+      "sha256": "fae07c71c0b1dd45c372c924dc13f08213cf0ecca39cfbbf8a7d42d167d1d5c2",
+      "reason": "单独女子站在室内缺城市、店员或攀楼情节，身份不明。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9ea9101d8238c4fb",
+      "src": "film-ai/src-9ea9101d8238c4fb.jpg",
+      "sha256": "5c546ae9a45f7e29f6a39fd961fd8285c08a228a1ac3ea44f8774e153dd39d8d",
+      "reason": "暖色乡村窗边母子图与蒙古冬季大城线索相悖，人物身份无从核。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9f0cf23b91d9adf3",
+      "src": "film-ai/src-9f0cf23b91d9adf3.jpg",
+      "sha256": "1d6c31cd645f0a81d46e015f1b3080177f56353e09f0d8ef2cd9389f981257ac",
+      "reason": "画面可见摄像机与导演手势，是拍摄现场/宣传照而非剧情。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9f36f8229bf43aa8",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-9f36f8229bf43aa8.webp",
+      "sha256": "f3f0c5d07b5077bc72dd2156269b767c2c156b615590fa523e73018b3d9c2977",
+      "reason": "男子与两名儿童的雨街家庭画面缺爆炸、准军事行动及可识别角色线索。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9f36f8229bf43aa8",
+      "src": "film-ai/src-9f36f8229bf43aa8.jpg",
+      "sha256": "3cb3c0929f38faed94058eb30034286e3c81e032e443f5d07184cbe79cc348e7",
+      "reason": "孤立伸手特写没有任何本片可辨情节/人物。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9f4d7d86faa8d8f1",
+      "src": "film-ai/src-9f4d7d86faa8d8f1.jpg",
+      "sha256": "fc95b3a4dda18ec8f09e6bf4e3d08726354416ac2772034e4d5b6c9c1463a6ec",
+      "reason": "黑白超级英雄棚拍人像无剧情场景，角色服装和身份不明。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9f8cb182dc13e41d",
+      "src": "film-ai/src-9f8cb182dc13e41d.jpg",
+      "sha256": "438b7f3c5d03b6746d575ac74886e15a51b562fa7c1d5bbc4f443335c37ec6e0",
+      "reason": "黑白旧片情侣躺在钞票堆上，时代和角色与 1993 年影片不符。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9fa4a9f4e6eed430",
+      "src": "film-ai/src-9fa4a9f4e6eed430.jpg",
+      "sha256": "a7ea601c5801d5fb2b13ddb38ee5b2ae9dae068c88d165cbefa4be5a058655c6",
+      "reason": "古装海岸女子与 1993 年现代惊悚故事无关，且呼应本批另一张串片母题。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9fb044771e8feab9",
+      "src": "film-ai/src-9fb044771e8feab9.jpg",
+      "sha256": "2ca511c8ba98c2245e94655292eef7ac5654e2b023418226db1e7f7e762ac6c6",
+      "reason": "俯拍粉衣女子读书，未能确认人物是 Cameron 或源片装置。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-9fcc3a8bc3a5d652",
+      "src": "film-ai/src-9fcc3a8bc3a5d652.jpg",
+      "sha256": "6d2bb42111b7f22dc4e11ac758d62d677c20faf1745bfffb24614a46f08c9e06",
+      "reason": "海上落日与远处十字架像宗教风景海报，偏离城市兜售主线且无角色。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a020ac57d979c523",
+      "src": "film-ai/src-a020ac57d979c523.jpg",
+      "sha256": "8cbb878a38bfc66fea6f5af584b4d385edc4f068c7bcf8137e1e82ca589adbf5",
+      "reason": "夜间楼梯追逐属通用惊悚画面，缺银行/人物专属标识。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a022c6804f2cd15d",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a022c6804f2cd15d.webp",
+      "sha256": "ae676849504528195f9840f9660503b8ecc4168d5ebe0191efc894a977f4431f",
+      "reason": "独坐书桌与摄像机只具泛心理惊悚气氛，不能指认 Dennis 或片内形式。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a022c6804f2cd15d",
+      "src": "film-ai/src-a022c6804f2cd15d.jpg",
+      "sha256": "599e83637af95bd3b3ca8b711eb1f39de6b1215fa20c1818bc73bbc9e81c8023",
+      "reason": "两名男子室内对话与影片主题过于宽泛，无法核对角色或事件。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a076e416615ecf87",
+      "src": "film-ai/src-a076e416615ecf87.jpg",
+      "sha256": "fe6c5de9689422b6c3f96ecc69ac78dcfb261d33ad7ce7b576efed9eafb8afbc",
+      "reason": "牛角黑甲奇幻武士不具 Arthur/Merlin/Mordred 的可靠人物锚点，易串入其他奇幻片。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a078573d0eec6028",
+      "src": "film-ai/src-a078573d0eec6028.jpg",
+      "sha256": "382dad36bccd01130ed33c69602f197ecf26d14d2adbe3d760f9a955d778d880",
+      "reason": "两名白衣古罗马式男子跪海崖，服装和人物关系偏离影片设定。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a083a889ca7448ce",
+      "src": "film-ai/src-a083a889ca7448ce.jpg",
+      "sha256": "52b2e5f993349d071c6b4c6e8f3b5a68c55f88a07eb65a9765bcb2276beb5df2",
+      "reason": "现代彩色竖版双人握手与下方空黄色字卡是宣传/拼贴，不是 1978 年剧情场景。",
+      "evidence": "第六十二批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
