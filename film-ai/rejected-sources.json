@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T19:40:07.914696+08:00",
+  "updated_at": "2026-12-01T00:22:24.461040+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -6701,6 +6701,237 @@
       "sha256": "5f5835231b63603b5159384f98c7f0a1a65579e51d34e4f128e90ef399cdd635",
       "reason": "树下黄色老车可为逃亡车辆，但车型/事件无从核，缺本片专属视觉锚点。",
       "evidence": "第六十三批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a4ab70367a748973",
+      "src": "film-ai/src-a4ab70367a748973.jpg",
+      "sha256": "d8430506eef707e74a707d0957b6efedbb44525c7b80c0909c9bc693b4bfb972",
+      "reason": "两名男子酒吧对饮可为同伴，但无岛屿/任务或可核人物身份。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a4e7c25b48123e87",
+      "src": "film-ai/decks/film-src-a4e7c25b48123e87.webp",
+      "sha256": "1e0b178263fa294df8393b7d0c2a369fe738f6aff6f93204733e5df431ece6c9",
+      "reason": "码头男子和纽约夜景只是通用悬疑氛围，不能确认警探或连环凶案线。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a4e7c25b48123e87",
+      "src": "film-ai/src-a4e7c25b48123e87.jpg",
+      "sha256": "bb82ed9ae4cd8067e6c46111bf549af5b33f6141daeb50fa493fb11e5587b199",
+      "reason": "现代越野车旁女性受害者图缺 1982 年影片的人物/案件依据，且现代车辆和造型不合片期。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a519be8f5e5807d6",
+      "src": "film-ai/src-a519be8f5e5807d6.jpg",
+      "sha256": "6fb080cc61d28f9dd8bab236bb075a7b6e156975b56355b1aef0cc903cdf8903",
+      "reason": "黑白科幻人群围绕大型能量圆盘，与片中电脑、电网和家庭惊悚线不符，疑串片。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a53fecd051541885",
+      "src": "film-ai/src-a53fecd051541885.jpg",
+      "sha256": "70fe434eaf7803351f24f256ab73d780caf9d812cdc624c0cb5ed5647d8a8a64",
+      "reason": "黑白传统办公室对话虽属制片公司题材，但无法辨认为 Buddy/Guy 或独立情节。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a542924d668525e5",
+      "src": "film-ai/src-a542924d668525e5.jpg",
+      "sha256": "4df7f728edcb065bd7beb53f20ee57b349300255a2b79a1733d0e8a048abb062",
+      "reason": "带片名和角色拼贴的竖版印刷海报不是独立剧情画面。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a58e282b865c9605",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a58e282b865c9605.webp",
+      "sha256": "a5bb3df27d78f7f659fac6ebd88f31b4059dda3dcd614cf014e46367aa749d4f",
+      "reason": "挂金链的空舞台麦克风只呼应标题/演出形式，未定位到录像的独立曲目画面。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a58e282b865c9605",
+      "src": "film-ai/src-a58e282b865c9605.jpg",
+      "sha256": "efa48ecff093b82d63e49bd8e324c46ee73316227c6b7901feb997e5ae985a9f",
+      "reason": "双人面部特写不能核定为 Prince 与 Mayte，也缺特定歌曲或叙事节点。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a5b4234f937ddbf3",
+      "src": "film-ai/src-a5b4234f937ddbf3.jpg",
+      "sha256": "bd0436b284747f5b709773fb1c14b5a4e78bec32247c666a69e4c2cb19adc3f2",
+      "reason": "单人办公室近照缺 FBI、律所事务或其他可核剧情信息，不作为第二景。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a69a491610593122",
+      "src": "film-ai/src-a69a491610593122.jpg",
+      "sha256": "3220c1d15d3393eae3cf613aa23b62b52a4b17a72c534f4a7e320533c65fec91",
+      "reason": "FBI 多头像通缉纸不是发行梗概中的可认情节，也无法核纸上人物，暂不接入。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a6c63c28d171be83",
+      "src": "film-ai/src-a6c63c28d171be83.jpg",
+      "sha256": "ad9d8b093529410d72e7dfe24afe65f6c57a70c1924f71cd9bae15d1af53de1d",
+      "reason": "警署中的单人警官可能是 Anderson，但仅凭肤色/制服不可确认角色与独立事件。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a75e3d449c4abd3c",
+      "src": "film-ai/src-a75e3d449c4abd3c.jpg",
+      "sha256": "0453968204ffb2a398ec58fac24d26a45de9b16ff5d46423a4176b392b0012cb",
+      "reason": "镜前女子虽有惊悚氛围，缺杀手、针钉眼睛或另一可核情节点。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a775918a1b95e979",
+      "src": "film-ai/src-a775918a1b95e979.jpg",
+      "sha256": "8a91856682a3c2a6a15c9eac739e94f8a90d32fdc55894f83de27bd603faa5d8",
+      "reason": "黑白空旷沙丘只有极小人影，缺可辨三名主角与独立行动事件。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a7822b291a2f92fb",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a7822b291a2f92fb.webp",
+      "sha256": "167f46b7f42b20286c2235b35df0c312df1f592ade0dd145f5bb05cff7648d07",
+      "reason": "三种室内/舞厅画面拼接成一幅，并非单一连续场面；无分段作品归属。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a7822b291a2f92fb",
+      "src": "film-ai/src-a7822b291a2f92fb.jpg",
+      "sha256": "c588605a85ffc24690d0eef8dcd23169efe83f673668f3e0bc64fd35255ba847",
+      "reason": "带 Boys Life 字样的人像封面是宣传包装，不是第二场剧情画面。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a79be8682f4e6c09",
+      "src": "film-ai/src-a79be8682f4e6c09.jpg",
+      "sha256": "32554bc73d56b6611df3fbe6ed6a2d1295767eac2929ffcf0d7cc5d5956c4f90",
+      "reason": "染血人物隔着雪窗特写虽可能是 Tyler，但与监狱雪境语义重复且缺独立事件。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a79fe9e4b9af6f1c",
+      "src": "film-ai/src-a79fe9e4b9af6f1c.jpg",
+      "sha256": "a04493813c9aa79a2b00441d5aa0c79c3eb9efc5ddfc92b3dd9243c230dcd0f0",
+      "reason": "老年男子单独黑白肖像不能证明是 102 岁 Roderick Femm 或另一具体场次。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a7b0f90c7ddae4b1",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a7b0f90c7ddae4b1.webp",
+      "sha256": "49948db13fdfb01396cf8f1d9edefa3702077d4a9df6af10b9759588916e9e10",
+      "reason": "厨房握手图既无 Junior Asparagus/葡萄一家，也无荒岛故事锚点。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a7b0f90c7ddae4b1",
+      "src": "film-ai/src-a7b0f90c7ddae4b1.jpg",
+      "sha256": "b52cb6769b48cb55510cc42a10db39226fc3e50a4c6cc56556f4b0a521c3ec6a",
+      "reason": "Bob Tomato 厨房通用主持图不属于可识别的葡萄或荒岛独立剧情场。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a7ef44b8adf62b55",
+      "src": "film-ai/decks/film-src-a7ef44b8adf62b55.webp",
+      "sha256": "ad8e17f8bac2f02072c4c464edf4a34d6845f5d472380bd137ef3debcb3cb57c",
+      "reason": "无人阳台桌椅是通用度假景观，不能锚定 Laurent 或家人。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a7ef44b8adf62b55",
+      "src": "film-ai/src-a7ef44b8adf62b55.jpg",
+      "sha256": "b673e71cacd9b432490da6d3285f649dc55c592345717286146859c832c9799c",
+      "reason": "教堂祈祷青年图缺本片可核角色与事件；不可将 Malle 另一部修道院电影移植至此。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a81e05b02622056b",
+      "src": "film-ai/shots/YS-20261028-src-a81e05b02622056b-01.webp",
+      "sha256": "62fdd59cc7f4af5c9b6303c7d2a3715064845cae364f9e363db1c8f7efea4cb1",
+      "reason": "空走廊彩窗可表 1930 年代宅邸气氛，但无 Manli/Sansan 或可核事件。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a81e05b02622056b",
+      "src": "film-ai/src-a81e05b02622056b.jpg",
+      "sha256": "b449de187e4fc0888a53b65be2148985e78377b95ecf0d6fe884d485170a5670",
+      "reason": "含 MATRIMONY 片名的黑白拼贴为海报/宣传图，不是剧情场面。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a8290978f6a08bc8",
+      "src": "film-ai/src-a8290978f6a08bc8.jpg",
+      "sha256": "125a53c7807369ee3bca00d8774a8590fe8f6ebb441e7404a1d85a45b3a82bed",
+      "reason": "黑白三男子交谈可为黑帮/律师，但角色和场次不能从片方梗概确认。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a8554c4bf8f3018a",
+      "src": "film-ai/src-a8554c4bf8f3018a.jpg",
+      "sha256": "07bae0a16c829379bf554e1f5ff7f721c4c2f0a78855481e2354ef919f4f07fb",
+      "reason": "另一张仍是同一雪地掩体中的步枪瞄准近景，虽构图不同但无独立叙事场。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a87cb0b583f0d8c7",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a87cb0b583f0d8c7.webp",
+      "sha256": "657d85b49521bbc6e3dbc727d4f9e4c30e1133cd1ff80bd88bd44ed3b2fd4eef",
+      "reason": "夜间车库两名男子对峙缺日本帮派或 Shuji 可辨信息，仅有通用黑帮氛围。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a87cb0b583f0d8c7",
+      "src": "film-ai/src-a87cb0b583f0d8c7.jpg",
+      "sha256": "3ba2a46a2b65a1788a3115e0a2c0e34a2e00c68e750f4a14011cd56d21f14910",
+      "reason": "两名男子在办公室谈话同样无法确认卧底、Shuji 或独立帮派事件。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a89bd6738768f1ed",
+      "src": "film-ai/src-a89bd6738768f1ed.jpg",
+      "sha256": "a1df1773bda0ed34b075077b3055084050c88cccd253b02decd2b8d5e4aa9c81",
+      "reason": "黑白三人街头交谈无法识别 Jake/Joanne 或可核作品演出场次。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a8fc9226dd04e6d2",
+      "src": "film-ai/src-a8fc9226dd04e6d2.jpg",
+      "sha256": "b77e3eb1a04b6c93befa75fea6f5569dc520bfedceae7729cd4019062731a189",
+      "reason": "人物对话符合测量员与村民线，但黑白画面左上疑似现代片场灯具，且无测量动作；需核清后再决定第二景。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a90e32dc621502c8",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-a90e32dc621502c8.webp",
+      "sha256": "54447d003373cecaf2a688c62c4dcd395c34012e27c3ae9b5b4611e452ee40ba",
+      "reason": "带摄制组的摇滚人群仅具有访谈形式，不能辨认乐队成员或 Nona。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a90e32dc621502c8",
+      "src": "film-ai/src-a90e32dc621502c8.jpg",
+      "sha256": "bcc52ac18bc30c47594afa9a341056aa4e516a1144949dbaeb7f39ef9bf4d235",
+      "reason": "小丑合影更像舞台幕后花絮，未在官方片材中定位具体场次。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a93b0bc4bcf0ef19",
+      "src": "film-ai/src-a93b0bc4bcf0ef19.jpg",
+      "sha256": "7750f366ac22fd9a4188f9bfed70754ef2f17b71b6c90b2ef10db80d37e86526",
+      "reason": "黑白情侣棚拍肖像没有治疗情境或片中事件，不能作为第二景。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-a961372b4ebcf38f",
+      "src": "film-ai/src-a961372b4ebcf38f.jpg",
+      "sha256": "114f92ee204bd660708a38b95ad894a44605cfecd2cc304dc7b0b5099f223e58",
+      "reason": "现代办公店铺里两名中年男性交谈既无河边青年，也明显脱离八十年代原片情境。",
+      "evidence": "第六十四批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
