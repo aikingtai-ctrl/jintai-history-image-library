@@ -881,7 +881,7 @@ function filmCardSummary(w,fallback,hero){
  if(w.wid==='src-9f36f8229bf43aa8')summary='1995 年《Nothing Personal》以 1970 年代初贝尔法斯特动荡和停火谈判为背景。本站展示 5 张不同的 GPT Image 原创概念画面，非原片帧。';
  if(w.wid==='src-a3a963908d639721')summary='1993 年《Hear No Evil》讲述波特兰一名失聪运动教练卷入失窃硬币与警方调查。本站展示 5 张不同的 GPT Image 原创概念画面，非原片帧。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
- return hero?.kind==='AI 概念参考图'
+ return hero?.kind!=='原片截帧'&&hero?.kind!=='真实截帧'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()
   :summary;
 }
