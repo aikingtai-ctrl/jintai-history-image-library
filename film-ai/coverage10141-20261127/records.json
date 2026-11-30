@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 98,
+  "generated": 106,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -1841,6 +1841,81 @@
       "adaptationNote": "首条只有环境模板。依据发行方简介的巴黎公寓、74岁母亲与儿子之间家庭对话作日常环境内容构思；不呈现任何自伤行为、工具或方法，不宣称真实人物肖像或首镜。"
     },
     {
+      "wid": "src-wd-q118959388",
+      "title": "Breaking Social（2023年瑞典电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q118959388.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q118959388.png",
+        "sha256": "1bd87bb7fca295d4646ca362f0e9db726846b6a72ec654297a8b3781cfdf83e1",
+        "bytes": 2279875,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "874801b4728a5258e5d6edbecc0ec330c9e9af01c4ff53131cd22ca0a7571c1a",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "现代城市社区活动室中，几名来自不同背景的成年劳动者围坐圆桌交流，一侧高窗外能看到远处金融楼宇，朴素室内与繁华建筑对照，体现社会公平讨论。",
+      "actualPrompt": "Create one original cinematic photographic social-documentary content-reference frame. In a modest contemporary city community room, SIX fully clothed ADULT workers of varied ages and backgrounds sit around a plain round table having an attentive respectful discussion. They wear ordinary practical jackets, sweaters and work shirts, original fictional faces, no identifiable documentary interviewees. A few simple mugs and blank papers, plain mismatched chairs, a tall side window through which distant glass financial-office towers are visible. Soft natural daylight, restrained warm wood and cool gray city colors, humane observational mood and subtle contrast between everyday community life and distant wealth, realistic contemporary documentary photographic texture, eye-level medium-wide 1.85:1 composition. No real political figures, party symbols, slogans, protest violence, readable writing, text, logos, captions, poster or collage. An AI thematic content concept inspired by the film Breaking Social, not an authentic documentary frame, specific reported event or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.breakingsocialfilm.com/",
+          "basis": "制片方WG Film官网确认Fredrik Gertten纪录片主题为全球不公、腐败及基层声音。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据WG Film影片官网关于不公、腐败、基层声音和社会契约的主题作原创概念，不复刻真实受访者或任何事件，具体活动室和人物均为推断，非首镜。"
+    },
+    {
+      "wid": "src-wd-q1192705",
+      "title": "L'africain",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1192705.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q1192705.png",
+        "sha256": "957a1feec4d7741883c67ea6b319479a92bfba36d92c7e6d44286f51d906350e",
+        "bytes": 2769237,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "69ccd9e425f03229d495d41840a5e67f60da457f1afa8bc8f5084ce21342547f",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1980年代中非湖岸一艘简朴旧船屋甲板，成年法国男女相对站着交谈，男人穿旧衬衣、女人穿旅行外套与长裤，背景是平静湖面和绿色岸线。",
+      "actualPrompt": "Create one original cinematic photographic French adventure-comedy content-reference frame set by a lake in Central Africa in the early 1980s. On the deck of a modest weathered houseboat, TWO fully clothed ADULT French travelers in their forties stand facing each other in a mildly awkward reunion: a stocky bearded man in a worn pale long-sleeved work shirt and long trousers, and a woman in a practical light traveling jacket over a modest blouse and long trousers, carrying a small ordinary bag. Original fictional faces, no recognizable actors. Calm lake water, a lush green shoreline, a small vegetable planter and ordinary ropes on the houseboat, soft humid afternoon sunlight, natural green, tan and faded blue palette, gently comic human tension, authentic 1980s color-film texture, medium-wide eye-level 1.85:1 photograph. No hunting, ivory, weapons, dangerous animals, readable boat names, text, logos, captions, poster or collage. An AI content concept from the director's film synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.philippedebroca.fr/lafricain/",
+          "basis": "导演官网确认1983年影片、Victor的湖上船屋生活与前妻Charlotte重逢的内容。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据导演Philippe de Broca官网对1983年L'Africain的剧情介绍，Victor住船屋并与来选址度假村的Charlotte重逢；甲板机位和原创服装为推断，不表现偷猎，非首镜。"
+    },
+    {
+      "wid": "src-wd-q1193571",
+      "title": "The Friend（2008年瑞士电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1193571.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q1193571.png",
+        "sha256": "97ae8fcebec83f3aa554264bfdf55e82c99529307769a9f285b6ea49fb23a209",
+        "bytes": 2409454,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "57cfa07ea21eaca148428ed5f01f8d4ddbc7fbc6858505cdf1bb10d44ae9e3a7",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "当代瑞士朴素家庭客厅里，一位腼腆的成年青年坐在两位年长成年家人对面，双手捧着普通茶杯，窗光与家庭照片形成被接纳又隐瞒真相的复杂气氛。",
+      "actualPrompt": "Create one original cinematic photographic Swiss intimate family-drama content-reference frame around 2008. A shy fully clothed ADULT young man in his early twenties wearing a plain gray sweater and jeans sits on a simple armchair across from two older ADULT family members, a man and a woman in their fifties in modest ordinary home clothes. He carefully holds a plain teacup, listening with a tentative expression, while the older pair show quiet warmth. Original fictional faces, no recognizable performers. A modest Swiss apartment living room, soft window curtains, worn wood furniture and indistinct small framed family photographs with no identifiable faces, subdued cream, gray and warm brown colors, natural cloudy daylight, restrained emotional ambiguity, realistic independent-film texture, eye-level medium-wide 1.85:1 photograph. No death scene, injuries, distress, intimate contact, readable writing, text, logos, captions, poster or collage. An AI content concept from the official Swiss film synopsis, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.swissfilms.ch/en/movie/der-freund/fb1b20d6e79c4c32b8509a97e39c8e39",
+          "basis": "Swiss Films官方确认Micha Lewinsky的2008年作品及Emil被Larissa家人接纳、隐瞒过去的剧情。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。Swiss Films确认2008年Micha Lewinsky作品，Emil因被误认成已故Larissa男友而被其家人接纳；取安静家庭交往作内容构思，不表现死亡或造假操作，具体客厅构图为推断，非首镜。"
+    },
+    {
       "wid": "src-wd-q1366508",
       "title": "看得見看不見",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1366508.jpg",
@@ -3025,6 +3100,56 @@
       "adaptationNote": "首条模板不足以确认首镜。依据制片方DOKFILM对五名乐手告别巡演纪录片的介绍作内容构思，使用原创人物背影，不冒充乐队本人，明确非首镜。"
     },
     {
+      "wid": "src-wd-q19787641",
+      "title": "Winnetous Sohn（2015年德国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19787641.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q19787641.png",
+        "sha256": "71155ae512b3ee997748d2f808437893490e7c4818e1cca95c28b43972fdce64",
+        "bytes": 2518818,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "314abd8d218d5bbd39f568796bba4c4143a3e7a4dd723e5bc78cc33cc3b4779a",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "德国夏季露天剧场旁，戴眼镜的十岁金发男孩和同龄伙伴穿普通T恤长裤，一起拿着纸页排练，木制舞台和树木体现儿童表演梦想。",
+      "actualPrompt": "Create one original cinematic photographic German family-film content-reference frame. Near a simple outdoor rehearsal stage in leafy Germany on a summer afternoon around 2015, two ordinary ten-year-old boys practice lines together while holding plain paper pages. One is a stocky fair-haired boy wearing simple eyeglasses, a plain red T-shirt and long jeans; his friend wears a plain blue T-shirt and long trousers. Both have original fictional child faces, natural earnest friendly expressions, fully clothed in ordinary contemporary clothes. Weathered stage boards, a few empty benches and green trees establish the setting, soft warm daylight, natural green, red and wood colors, wholesome hopeful mood, realistic European family-film photographic texture, eye-level medium-wide 1.85:1 composition. No recognizable child actors, costumes, headdresses, face paint, weapons, bullying, distress, readable pages, text, logos, captions, poster or collage. An AI rehearsal-content concept from an official film-catalogue synopsis, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.filmportal.de/film/winnetous-sohn_b6c35de5f76b422b905b0194ca535e68",
+          "basis": "德国电影门户核对2015年André Erkau影片、戴眼镜的十岁Max及Morten帮助其准备试镜的剧情。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据DIF/发行方提供的filmportal剧情，十岁Max在朋友Morten帮助下准备Karl-May-Festspiele试镜；选择穿普通衣服的准备阶段，不复刻演员面孔或戏服，具体机位为推断，非首镜。"
+    },
+    {
+      "wid": "src-wd-q19798796",
+      "title": "The Choice（2015年意大利电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19798796.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q19798796.png",
+        "sha256": "d9e9dfbbe3739168ecd39aa41ef4d4f17c2d76dc723be2aab3fa43813159dffe",
+        "bytes": 2029580,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "bb85748b077ccc008c28d6e2503b8e5cc07b30326580fa124c134c8db323dfef",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "当代意大利公寓的安静起居室，成年夫妻隔着小桌相对坐着，彼此认真倾听，柔和窗光、朴素杯子和家居陈设表现两人之间艰难而亲密的选择。",
+      "actualPrompt": "Create one original cinematic photographic Italian intimate domestic-drama content-reference frame around 2015. A fully clothed ADULT married couple in their late thirties sit facing each other across a small table in a modest contemporary Italian apartment living room. The woman wears a plain long-sleeved dark green blouse and long trousers, the man an ordinary pale buttoned shirt and dark trousers. Their original fictional faces show careful listening and emotional restraint, hands relaxed beside two plain cups. Soft curtains, worn wooden furniture and gentle late-afternoon window light, muted cream, warm brown and gray-green palette, thoughtful humane mood, realistic modern Italian film texture, medium-wide eye-level 1.85:1 photograph. No actor likenesses, medical procedure, pregnancy imagery, assault, tears of distress, readable papers, text, logos, captions, poster or collage. An AI content concept for Michele Placido's La scelta (2015), not the unrelated American film, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://filmitalia.org/en/film/115/74017/",
+          "basis": "Cinecittà/Filmitalia官方片目确认2015年Michele Placido影片、Laura与Giorgio夫妇面对重大人生选择。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。Filmitalia确认Michele Placido的2015年La scelta、Laura与Giorgio夫妇及生育抉择剧情；不误连美国同名片，不表现侵害，具体对话机位为内容构思，非首镜。"
+    },
+    {
       "wid": "src-wd-q19810823",
       "title": "非一般床邊故事",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19810823.jpg",
@@ -3162,6 +3287,35 @@
       "adaptationNote": "首条只有环境模板。Sony官方及罗德岛电影办公室确认本片是Sacha Gervasi的November Criminals，两名升大学前学生调查同学遇害；只创作校园日常讨论，无犯罪或伤害画面。片库2016与2017发行不同，身份已核，具体机位为推断、非首镜。"
     },
     {
+      "wid": "src-wd-q19880557",
+      "title": "怒火追兇",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19880557.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q19880557.png",
+        "sha256": "1bda11b1567cbe2496422d27127362dcd2647370345e9f02817f6fec5cd5c01b",
+        "bytes": 1999983,
+        "width": 1921,
+        "height": 819,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "81ea6c1a454d99d918720ab4c6600a05e3ce85b4dcf9a74406e41cc5182c54d5",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "2010年代美国旧城区黄昏，两名中年成年男子穿普通深色夹克站在停靠轿车旁，侧身低声交谈，远处路灯与砖墙营造紧张都市惊悚气氛。",
+      "actualPrompt": "Create one original cinematic photographic American urban-thriller content-reference frame in the mid-2010s. TWO fully clothed ADULT men around fifty stand beside a fully parked ordinary dark sedan on a quiet aging city street at dusk, speaking in low serious concentration. One is stockier with short dark hair and a plain dark utility jacket; the other is leaner with close-cropped hair and an ordinary charcoal coat. Original fictional faces, no recognizable performers. Hands empty, no aggressive gesture. Weathered brick walls, a few distant warm streetlamps, cool blue dusk and subtle wet-road reflections, muted charcoal, brown and amber palette, restrained cinematic tension, realistic 2010s thriller texture, wide eye-level 2.35:1 photograph. No guns, revenge action, victims, injuries, readable signs, car brands, text, logos, captions, poster or collage. An AI content concept for I Am Wrath (2016), not Marauders, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q19880557",
+          "basis": "冻结作品WID英文身份为I Am Wrath。"
+        },
+        {
+          "url": "https://tv.apple.com/us/movie/i-am-wrath/umc.cmc.5o7xsu4ehhs47xh3qr0kssvkr",
+          "basis": "Lionsgate授权片页确认2016年Chuck Russell作品及两名成年男子在城市追查的主线。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。经Wikidata与Lionsgate授权发行页确认是Chuck Russell的2016年I Am Wrath，不是Marauders；只取两名男子在衰败城市同行的内容构思，不表现复仇暴力，具体车旁构图为推断、非首镜。"
+    },
+    {
       "wid": "src-wd-q19881205",
       "title": "愛與黑暗的故事",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19881205.jpg",
@@ -3235,6 +3389,31 @@
         }
       ],
       "adaptationNote": "首条只有环境大远景模板且导演字段混入其他作品信息。按Dark Sky官方页确认2015年Ted Geoghegan美国恐怖片，取夫妇搬到新英格兰乡间的简介，具体门廊构图为推断；不表现丧子或暴力。"
+    },
+    {
+      "wid": "src-wd-q19892835",
+      "title": "Kiragoorina Gayyaligalu（2015年印度电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19892835.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q19892835.png",
+        "sha256": "1952c1771e1816e02a518e6bb3af595bfa2ceb3203dd7de9f5dfc9829cbd8103",
+        "bytes": 2740199,
+        "width": 1915,
+        "height": 821,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "2180b7f0c06331a7372d7c7b9361b586d945c6ce524f2e412c9e55d6d45d7820",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "印度卡纳塔克乡村大树下，四名成年妇女穿完整传统日常纱丽和上衣站在农家院落中认真商议，背景泥土路、石屋和田地体现农业生活与女性团结。",
+      "actualPrompt": "Create one original cinematic photographic Kannada rural-social-drama content-reference frame. FOUR fully clothed ADULT women of different ages around thirty to sixty stand in the shade of a broad tree in an ordinary village courtyard in Karnataka, India. They wear practical everyday cotton saris over modest opaque blouses, draped to fully cover their torsos, in muted earthy green, ochre, red and blue. Their original fictional faces and attentive upright posture suggest a serious cooperative discussion. Plain stone-and-earth houses, an unpaved lane and green agricultural fields beyond, soft warm afternoon light filtered through leaves, realistic rural textures and natural Indian film color, wide eye-level 2.35:1 composition. No recognizable actresses, confrontation, injuries, political banners, caste symbols, readable signs, text, logos, captions, poster or collage. An AI content concept about women's solidarity from an official festival synopsis, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://karnatakavarthe.wordpress.com/wp-content/uploads/2017/02/9thbiffescatalogue.pdf",
+          "basis": "卡纳塔克邦电影学院出版的9届BIFFES官方手册第24页：2016年Kannada影片，女性在农业社会中抵抗不公。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。9届BIFFES官方手册第24页确认D Suman Kittur影片及农业印度女性对抗社会不公的主题；具体四人商议画面为内容推断。原片库2015与影展2016标年有差异，按导演和片名核同片，非首镜。"
     },
     {
       "wid": "src-wd-q21877685",
@@ -3370,6 +3549,31 @@
         }
       ],
       "adaptationNote": "已查看首条有效画面：纯青蓝天空与大闪电，按画面描述原创重构；不声称核实原片开场顺序。"
+    },
+    {
+      "wid": "src-wd-q7783640",
+      "title": "They're a Weird Mob",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q7783640.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/8efe4cdeb92e32a44f34837c67e53986cd1472f7/originals/film-coverage-10141-20261127/src-wd-q7783640.png",
+        "sha256": "d698ec22f7ec699f0625b3da0fe49cb77459330b4eaf8f1b1e979f46b7e0846e",
+        "bytes": 2788315,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "c90c002d3851ebb0c932b0ddfc5d584f78394870f274b8603b6f77718cb6899a",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1960年代悉尼住宅建筑工地午休，一位穿普通工衣的成年意大利移民和两名成年澳大利亚工友坐在木梁旁交谈，半建砖墙和朴素水壶表现新来者学习当地生活的幽默。",
+      "actualPrompt": "Create one original cinematic photographic Australian workplace-comedy content-reference frame in suburban Sydney in the mid-1960s. THREE fully clothed ADULT construction workers rest during a quiet lunch break beside stacked timber and a half-built ordinary brick house. One younger Italian newcomer in a plain pale work shirt and long trousers listens with an amused puzzled expression to two older local Australian workmates in modest buttoned shirts and long work trousers. Original fictional faces, no recognizable actors. Simple unbranded lunch tins and a metal water flask, sunlit suburban gum trees and unfinished brickwork, warm natural daylight, faded red brick, dusty blue and tan palette, friendly easygoing comic mood, authentic 1960s color-film grain, eye-level medium-wide 1.85:1 photograph. No active machinery, dangerous work action, alcohol emphasis, readable signs, text, logos, captions, poster or collage. An AI content concept from an official film-museum synopsis, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.acmi.net.au/whats-on/days-of-summer-in-cinemas/theyre-weird-mob/",
+          "basis": "ACMI确认Michael Powell的1966年作品及Nino在悉尼成为建筑劳工、学习当地语言习俗。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据ACMI馆藏展映介绍，意大利记者Nino来到悉尼后转做建筑工人并学习当地语言文化；午休场景、工友人数和机位为推断，不声称首镜。"
     },
     {
       "wid": "src-wd-q85801170",
