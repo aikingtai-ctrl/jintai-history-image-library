@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-30",
+  "batch": "five",
+  "generator": "built-in image_gen",
+  "assetCommit": "3c948a518072ae64810303f06a3d239bbe225d48",
+  "works": [
+    {
+      "wid": "src-3494e3c1a759b19c",
+      "title": "三更之回家",
+      "source": "https://www.info.gov.hk/gia/general/200409/17/0917234.htm",
+      "prompt": "Original 16:9 concept for Peter Chan's Three: Going Home (2002): a fictional fully clothed man seen from behind outside a door in a quiet old Hong Kong apartment corridor at dusk, grief and devotion. No actual frame, actor likeness, violence, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-3494e3c1a759b19c.png",
+      "bytes": 1796240,
+      "sha256": "524b9c5453b018332153747e116cbe8ca8b1491bbf5d810a79edd6e2ee531e2c",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3c948a518072ae64810303f06a3d239bbe225d48/film-ai/quality-reviewed/safe-20261130/src-3494e3c1a759b19c.png"
+    },
+    {
+      "wid": "src-3a8cb6ca0d69c97a",
+      "title": "Nae cheongchun-ege goham",
+      "source": "https://www.koreafilm.or.kr/library/search/video/00027621",
+      "prompt": "Original 16:9 concept for Kim Young-nam's 2006 Don't Look Back: a fictional fully clothed young telephone technician among rooftop cables over Seoul at evening, contemplating uncertain connection. No actual frame, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-3a8cb6ca0d69c97a.png",
+      "bytes": 1932575,
+      "sha256": "32be040ac936dafa45951665479e754c4bbaf2c0166a60defc850e11b0959149",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3c948a518072ae64810303f06a3d239bbe225d48/film-ai/quality-reviewed/safe-20261130/src-3a8cb6ca0d69c97a.png"
+    },
+    {
+      "wid": "src-80c7a2d987be24a1",
+      "title": "人约黄昏",
+      "source": "https://m.1905.com/Mdb/mdbDetail/filmid/2100114/",
+      "prompt": "Original 16:9 concept for Chen Yifei's 1996 film: a fictional fully clothed woman in a dark 1930s coat leaves a tobacco shop on a wet Shanghai street at blue hour. No actual frame, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-80c7a2d987be24a1.png",
+      "bytes": 2359683,
+      "sha256": "c984547dd305e7d473f6e8cbbb7a1bacbcd7889f6ae1e204ee3769755bdf652b",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3c948a518072ae64810303f06a3d239bbe225d48/film-ai/quality-reviewed/safe-20261130/src-80c7a2d987be24a1.png"
+    },
+    {
+      "wid": "src-1cc05253f68553dc",
+      "title": "Che cosa è la fisica",
+      "source": "internal catalog metadata only; 1952 film identity not independently verified",
+      "prompt": "Original 16:9 illustrative concept for an Italian 1952 physics education catalog entry: an empty early-1950s classroom with pendulum, prism light demonstration and wooden benches, black-and-white film aesthetic. Film identity unverified; no claim to actual frame, no text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-1cc05253f68553dc.png",
+      "bytes": 2085891,
+      "sha256": "a8fafbb2757ac5232bf45e9073ce5a678f81162631a92008dddf0cc9d006639c",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3c948a518072ae64810303f06a3d239bbe225d48/film-ai/quality-reviewed/safe-20261130/src-1cc05253f68553dc.png"
+    },
+    {
+      "wid": "src-4a1ae0a64f03cb96",
+      "title": "In The Realm of the Senses",
+      "source": "https://www.bbfc.co.uk/case-studies/lempire-des-sens-in-the-realm-of-the-senses",
+      "prompt": "Original 16:9 safe symbolic concept for Nagisa Oshima's 1976 film: empty 1930s Japanese inn room with two folded red robes, low table and paper screen. No people, nudity, sexual activity, violence, actual frame, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-4a1ae0a64f03cb96.png",
+      "bytes": 2247254,
+      "sha256": "b29caba0443872edf843c6c32601009b8b2d282161f4547a0dd6e2db87053874",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3c948a518072ae64810303f06a3d239bbe225d48/film-ai/quality-reviewed/safe-20261130/src-4a1ae0a64f03cb96.png"
+    },
+    {
+      "wid": "src-5de4fe00afd1efde",
+      "title": "Les Chants de Maldoror",
+      "source": "https://harvardfilmarchive.org/public/upload/print/663bdfaadfb59.pdf",
+      "prompt": "Original 16:9 experimental-film concept for Shûji Terayama's 1977 short: empty black-box theatre, luminous inner screen, surreal projected closed umbrella and vintage sewing machine, green and blue 1970s video look. No people, copied frame, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-5de4fe00afd1efde.png",
+      "bytes": 2151606,
+      "sha256": "644b5eef5a06f76b29d76bd5e6514e76595b31671a589710671b1a4c75f95f5f",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3c948a518072ae64810303f06a3d239bbe225d48/film-ai/quality-reviewed/safe-20261130/src-5de4fe00afd1efde.png"
+    }
+  ]
+}
