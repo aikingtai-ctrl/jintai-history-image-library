@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "batch": "two",
+  "generator": "built-in image_gen",
+  "assetCommit": "57235c1b84fceee37e49775893acae8d9d8c4c95",
+  "works": [
+    {
+      "wid": "src-1c376337d13e2bed",
+      "title": "The Bride Wore Black",
+      "source": "https://www.tcm.com/articles/236432/the-bride-wore-black",
+      "prompt": "Original 16:9 concept photograph for Truffaut's 1968 film: a fictional adult widow in a black coat outside a French church after a wedding tragedy, holding a folded wedding photograph. Invented face, restrained color film texture, one coherent scene, no actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-1c376337d13e2bed.png",
+      "bytes": 2347167,
+      "sha256": "75f089aa99b742ae82dedd8a0ed42e4979c8290f2dd7eb507d3f9819d2255f49",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/57235c1b84fceee37e49775893acae8d9d8c4c95/film-ai/quality-reviewed/safe-20261130/src-1c376337d13e2bed.png"
+    },
+    {
+      "wid": "src-3542eac7c83d79d3",
+      "title": "Come and See",
+      "source": "https://prod.janusfilms.com/films/1968",
+      "prompt": "Original 16:9 antiwar landscape concept for the 1985 film: deserted muddy path through wet birch woods in 1940s Belarus toward abandoned wooden village houses; empty bicycle at the edge. No people, weapons, flames, violence, injuries, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-3542eac7c83d79d3.png",
+      "bytes": 3283426,
+      "sha256": "313fdcb25b945dea6b945603068ce6902f0db48b26b290db1eeb773b0b7881f2",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/57235c1b84fceee37e49775893acae8d9d8c4c95/film-ai/quality-reviewed/safe-20261130/src-3542eac7c83d79d3.png"
+    },
+    {
+      "wid": "src-759c38310746e5e6",
+      "title": "The Devil, Probably",
+      "source": "https://www.criterionchannel.com/films/rhbrNMbO/the-devil-probably",
+      "prompt": "Original 16:9 concept photograph for Bresson's 1977 film: fictional fully clothed young adult man alone in a 1970s Paris church vestibule while peers pass outside, alienation and search for meaning, restrained gray film texture. No self-harm, drugs, violence, actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-759c38310746e5e6.png",
+      "bytes": 2269140,
+      "sha256": "1e24dc9e18ca6d5db0b3ac49667e324d1c87331afa3314bac5ded9439daa0ffa",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/57235c1b84fceee37e49775893acae8d9d8c4c95/film-ai/quality-reviewed/safe-20261130/src-759c38310746e5e6.png"
+    },
+    {
+      "wid": "src-60525ecc67d87083",
+      "title": "O Lucky Man!",
+      "source": "https://player.bfi.org.uk/rentals/film/watch-o-lucky-man-1973-online",
+      "prompt": "Original 16:9 satirical concept photograph for Lindsay Anderson's 1973 film: fictional young traveling coffee salesman outside a provincial English factory cafeteria with sample case and coffee tins, executives and workers crossing behind, 1970s film texture. No actor likeness, text or poster layout.",
+      "file": "film-ai/quality-reviewed/safe-20261130/src-60525ecc67d87083.png",
+      "bytes": 2578836,
+      "sha256": "0d6f1bb2009f0c08ddc794972c33edb055a267cf0708d62edb3b91b04654f7da",
+      "label": "原创概念图·非原片帧",
+      "publicUrl": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/57235c1b84fceee37e49775893acae8d9d8c4c95/film-ai/quality-reviewed/safe-20261130/src-60525ecc67d87083.png"
+    }
+  ]
+}
