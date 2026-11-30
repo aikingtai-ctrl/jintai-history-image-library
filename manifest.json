@@ -2,7 +2,7 @@
   "schema": 1,
   "era": "宋辽金西夏",
   "target": 11163,
-  "revision": "1804-43108b834ff0",
+  "revision": "1812-ea3b48caf394",
   "images": {
     "HF-20261015-0063": {
       "title": "【历史名人】宋太祖（赵匡胤）（北宋·北宋开国皇帝（艺祖太祖皇帝））",
@@ -14435,6 +14435,70 @@
       "width": 2120,
       "height": 742,
       "sha256": "43108b834ff033bd1faa7d9964e330e80df8b68387bac28d8bd4b65a3e27986a"
+    },
+    "HL-BSONG-SC-0182": {
+      "title": "北宋官营水磨·夜景",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-BSONG-SC-0182.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-BSONG-SC-0182.png",
+      "width": 1893,
+      "height": 831,
+      "sha256": "8dfb54c9d8cbc9623382701f66fc7b5363d6180f7e4326be4ac573de58af3a3d"
+    },
+    "HL-BSONG-SC-0183": {
+      "title": "北宋官营水磨·雨雾天",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-BSONG-SC-0183.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-BSONG-SC-0183.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "9706e523c6048b3d85ac058c3deb4f7d646be943b8b5676dbad6a4ab4ff20a7a"
+    },
+    "HL-BSONG-SC-0184": {
+      "title": "北宋官营水磨·冬雪",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-BSONG-SC-0184.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-BSONG-SC-0184.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "5bd8e07e1bdfd4b33e91af1ff7105cca1c4bc6aab5b36ef00f301fa91ed2922a"
+    },
+    "HL-BSONG-SC-0185": {
+      "title": "北宋官营水磨·黄昏",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-BSONG-SC-0185.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-BSONG-SC-0185.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "5e5642c32338a55e1f06216a831bb78e54c40ebb347579234ad4f13377150c95"
+    },
+    "HL-NSONG-SC-0142": {
+      "title": "南宋临安瓦子·夜景",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-NSONG-SC-0142.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-NSONG-SC-0142.png",
+      "width": 1822,
+      "height": 863,
+      "sha256": "df18f8207e9c8954a5ce774c2529a1d96473e849f8ef27a1de30e66d5ee31a85"
+    },
+    "HL-NSONG-SC-0143": {
+      "title": "南宋临安瓦子·雨雾天",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-NSONG-SC-0143.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-NSONG-SC-0143.png",
+      "width": 2118,
+      "height": 742,
+      "sha256": "1602c165114440e3f91e2eca3fdb4440d2bfa75f392c4764622ade0830488762"
+    },
+    "HL-NSONG-SC-0144": {
+      "title": "南宋临安瓦子·冬雪",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-NSONG-SC-0144.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-NSONG-SC-0144.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "755beef8f98d457a8f4a46102538a5e6460e85fc8341a24e4214abf80f2c6765"
+    },
+    "HL-NSONG-SC-0145": {
+      "title": "南宋临安瓦子·黄昏",
+      "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/previews/HL-NSONG-SC-0145.jpg",
+      "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/images/HL-NSONG-SC-0145.png",
+      "width": 1774,
+      "height": 887,
+      "sha256": "ea3b48caf394e90261273d3d951f053ec5e3aa2fa7b13d762d776f6ac4d59415"
     }
   }
 }
