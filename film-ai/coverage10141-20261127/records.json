@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 39,
+  "generated": 43,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2398,6 +2398,110 @@
         }
       ],
       "adaptationNote": "首条为错误的日本沙粒微距模板。根据ACMI馆藏简介的内地卧底与香港行动及家庭牵挂作内容概念；窗边读信为推断构图，明确非首镜，未采用儿童打斗。"
+    },
+    {
+      "wid": "src-wd-q926382",
+      "title": "大地的女孩",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q926382.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q926382.png",
+        "sha256": "07841f9660657f3bd805d69856b86d3599657578d885622a79db8e39e3782235",
+        "bytes": 2681200,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "6fe460d474d55838b23ac202ee52474ff5fa5e75759a9f84fe661dd674e191bd",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1941年英国乡间车站，三名穿朴素劳动服的成年女性提着小行李站在月台，老农场主在旁迎候，背后蒸汽火车与绿色乡野。",
+      "actualPrompt": "Create one original cinematic photographic content-reference image. In rural Dorset, England, 1941, three fully clothed ADULT women in their twenties arrive at a small countryside railway platform carrying modest worn suitcases. They wear practical Women's Land Army-style clothes: olive and brown trousers or work breeches, buttoned blouses, wool cardigans, sturdy boots, one plain headscarf. An older fully clothed male farmer in a tweed cap stands a few paces away ready to welcome them. A stationary dark steam train and a little wooden station shelter frame green hedgerows and rolling fields beyond. Soft cool morning sunlight, natural subdued greens and warm earth tones, 1990s period-drama 35mm photographic texture, eye-level medium-wide landscape 1.85:1 composition, quiet anticipation and friendship. Distinct original fictional faces, not actor portraits. No readable signs, labels, captions, logos, poster or collage. AI content concept based on a production synopsis, not an authentic movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.film4productions.com/productions/1998/land-girls",
+          "basis": "制片方确认三名土地军女性到乡间车站，由农场主接站；1941年背景另据British Council片页核对"
+        },
+        {
+          "url": "https://filmsandfestivals.britishcouncil.org/projects/land-girls",
+          "basis": "英国文化协会确认1998年David Leland作品、1941年Dorset背景"
+        }
+      ],
+      "adaptationNote": "首条是通用舒夫坦合成术语，没有可核实首镜细节；按制片方Film4剧情简介创作到站情景，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q926839",
+      "title": "粗魯的覺醒",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q926839.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q926839.png",
+        "sha256": "f232226c54059b7713f74baa73c07af5aa94a910488121f30621a4a204758891",
+        "bytes": 2710586,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9dbedc399a5d33e1f1c686c7d5dff640446dd699dd78ee38b84e9fd61c11fa93",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "两名从丛林公社回来的成年长发男子提着旧帆布包，站在八十年代纽约街头仰望玻璃楼宇，服装与都市节奏形成轻喜剧反差。",
+      "actualPrompt": "Create one original cinematic photographic comedy-drama content-reference frame set in New York City in 1989. Two fully clothed adult men in their forties, with long slightly untidy hair, faded patterned cotton shirts, worn denim trousers and simple canvas shoulder bags, stand on a busy city sidewalk looking upward in amused astonishment at gleaming modern office towers. One wears a loose brown vest, the other a sun-faded olive jacket. Neat adult office workers in period suits pass in soft focus; a yellow taxi and glass storefronts appear behind them without legible signage. Gentle fish-out-of-water humor, natural afternoon daylight, warm late-1980s color-film grain, eye-level medium-wide 1.85:1 composition, original fictional faces. No drugs, police conflict, violence, recognizable actors, readable text, brand marks, captions, logos, poster or collage. An AI content concept from a film synopsis, not a genuine still or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/58265-RUDE-AWAKENING",
+          "basis": "AFI确认1989年Aaron Russo/David Greenwalt作品，两名1969年离开美国的人二十年后返回纽约并惊讶于城市变化"
+        }
+      ],
+      "adaptationNote": "首条为通用伦勃朗光肖像模板，改据AFI简介中两名旧嬉皮士二十年后回纽约的情节构思；不声称真实首镜。"
+    },
+    {
+      "wid": "src-wd-q930936",
+      "title": "御前演出",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q930936.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q930936.png",
+        "sha256": "eae8500b012dd623e90ad622fcdbfd604422277fb9b981977d31a47ec42cbd88",
+        "bytes": 2208952,
+        "width": 1920,
+        "height": 819,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "e082fe29d81995f14a86ffde9edd73acbb692975e9f35429c6d754982d8f30b8",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "莫斯科摇滚演唱会后台边缘，穿黑色短袖T恤的成年鼓手坐在架子鼓旁，望向远处蓝色舞台灯，其他乐手在背景准备演出。",
+      "actualPrompt": "Create one original cinematic photographic content-reference scene before a Moscow rock concert in the late 2000s. A fully clothed sturdy adult male drummer in his forties, short practical hair and an original fictional face, sits beside a realistic drum kit at the side of a large concert stage. He wears a plain black short-sleeved T-shirt and dark jeans, holding two drumsticks loosely, looking thoughtfully toward blue and amber stage lights in the distance. Other fully clothed adult musicians prepare cables and instruments in soft focus. Black road cases, cymbal stands, a little clean stage haze, cool blue rim lighting and warm practical backstage lamps, tactile early-digital concert photography, wide eye-level 2.35:1 composition. Calm anticipation, no assault, hostages, weapons, injuries, blood, readable road-case markings, actor likenesses, text, logos, captions, poster or collage. An AI content concept, not a real film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://ce.amc.com/films/command-performance",
+          "basis": "官方电视播放方确认2009年Dolph Lundgren作品，莫斯科慈善演唱会与重金属暖场乐队鼓手的情节"
+        }
+      ],
+      "adaptationNote": "首条是通用大画幅烟火光模板。按官方播放方简介中的莫斯科演出与鼓手身份构思平静演出前情境，省略袭击、劫持和伤害，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q932693",
+      "title": "愛與親愛的",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q932693.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/3a9ebbcce0cc4e76cc45244ce845ed4460ecb04d/originals/film-coverage-10141-20261127/src-wd-q932693.png",
+        "sha256": "39dcbdac1873f3ff72dd64403f753193cc74dfe3b395fb2382e2135f75784fbb",
+        "bytes": 2484059,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9e364beb2cb12eecac5e5c87a9b1beb9ece26f3668f8be34fc088c28f0065b14",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "纽约公寓的浅灰窗边，成年女性穿深蓝开衫独坐在木椅上，手边一杯茶，窗外砖楼与柔光，表现重新面对家庭生活的沉静情绪。",
+      "actualPrompt": "Create one original cinematic photographic domestic-drama content-reference image. A fully clothed adult woman in her early thirties with an original fictional face and simply tied-back brown hair sits quietly on a wooden chair beside a tall window in a modest New York apartment. She wears a plain navy cardigan over a high-neck gray blouse and dark trousers. Her relaxed hands rest on her lap; an untouched ceramic cup of tea sits on a small table. Soft overcast window light gently illuminates her thoughtful, tired but composed expression. Out-of-focus brick apartment facades beyond the glass, pale-gray walls, restrained warm wood and muted blue colors, intimate natural 2000s independent-film photographic grain, eye-level medium-wide 1.85:1 frame. No child, infant, distressing imagery, sexual content, recognizable actors, legible text, labels, captions, logos, poster or collage. An AI content concept inferred from an official family-drama synopsis, not an authentic film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.amcglobalmedia.com/2010/12/28/ifc-films-acquires-rights-to-don-roos-the-other-woman-from-incentive-filmed-entertainment/",
+          "basis": "发行方IFC收购公告确认Don Roos作品及新家庭、悲伤与重新生活的主题；窗边独坐为内容概念推断"
+        }
+      ],
+      "adaptationNote": "首条为通用几何建筑模板；核对为Don Roos的The Other Woman（原名Love and Other Impossible Pursuits），不是同名2014年喜剧。按官方发行简介的家庭与悲伤主题作原创成人独处情境，明确非首镜。"
     },
     {
       "wid": "the-cure-lullaby-1989",
