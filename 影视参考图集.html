@@ -870,7 +870,7 @@ let FIND_FILM_GROUPS=new Map();
 function filmImageKey(src){try{const u=new URL(src,location.href),p=u.pathname,m=p.match(/\/(?:film-ai|history-ai|影视参考图集_截帧)\/.*$/i);return(m?m[0]:u.origin+p).toLowerCase();}catch(e){return String(src).split(/[?#]/)[0].toLowerCase();}}
 function filmStillItems(g){
  const photos=filmGroupPhotoEntries(g.w);
- return photos.map(p=>({r:(p.shotId&&BYID.get(p.shotId))||g.rows[0],src:p.src,kind:p.kind,shotId:p.shotId||''}));
+ return photos.map(p=>({r:(p.shotId&&BYID.get(p.shotId))||g.rows[0],src:p.src,kind:/\/shots\/WORKCONCEPT-/i.test(p.src)?'AI 概念参考图':p.kind,shotId:p.shotId||''}));
 }
 function filmCardSummary(w,fallback,hero){
  let summary=String(w.look||fallback||'');
