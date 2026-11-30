@@ -485,7 +485,7 @@ table.bench{width:100%;border-collapse:collapse;font-size:17.5px}table.bench th,
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=64af8d211ee00eb5"></script>
+<script src="film-ai/manifest.js?v=88f36acebf749cf2"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
 <script src="film-ai/shots-manifest.js?v=464e183b740a2bd2"></script>
 <script src="film-ai/work-aliases.js?v=ae48248623f4c450"></script>
@@ -874,6 +874,7 @@ function filmStillItems(g){
 }
 function filmCardSummary(w,fallback,hero){
  let summary=String(w.look||fallback||'');
+ if(w.wid==='src-937c01d5b1954e28')summary='1995 年《The Spirit of Christmas》（Jesus vs. Santa）是《South Park》的早期剪纸风格动画短片。本站代表图只作为画面参考；是否原片帧及素材授权未核定。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
  return hero?.kind==='AI 概念参考图'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()
