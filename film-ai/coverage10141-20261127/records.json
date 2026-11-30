@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 64,
+  "generated": 72,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2166,6 +2166,31 @@
       "adaptationNote": "已查看首条有效画面，保留强烈明暗、远景和中央擂台构图；生成原创人物与空间，不声称核实整片开场顺序。"
     },
     {
+      "wid": "src-wd-q1568884",
+      "title": "新咆哮山莊",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1568884.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q1568884.png",
+        "sha256": "184e7ad739698b2f55de904b26dbb6ca258234dde4af30601611db4283cee30e",
+        "bytes": 2682191,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "f0bd288d786cf045baf7613d736b483c2287d9ab2ed0a91bf7b684075a50c46e",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "英国约克郡荒原，成年男女穿十九世纪朴素历史服装分别站在石砌农舍前和远处草坡上，风吹外衣，疏离而浓烈的浪漫剧氛围。",
+      "actualPrompt": "Create one original cinematic photographic nineteenth-century Yorkshire romantic period-drama content-reference frame. On a windswept moor beside an old dark stone farmhouse, TWO FULLY CLOTHED ADULT fictional people around thirty stand apart: a woman in a modest high-neck long-sleeved muted gray-blue dress and dark wool cloak beside the doorway, and a man in a worn dark period coat, long trousers and boots several paces away on the rough grass slope. They exchange a restrained distant look, no touching. Broad heather, low stone walls and stormy rolling moors behind them, soft gray sky with pale side light, dark brown, slate and faded green palette, emotional reserve and social distance, lush early-1990s period-film photographic texture, wide eye-level 1.85:1 composition. No recognizable performers, children, abuse, injuries, readable text, logos, captions, poster or collage. An AI content concept from a film-archive synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.acmi.net.au/works/86059--emily-brontes-wuthering-heights/",
+          "basis": "ACMI确认1992年Peter Kosminsky版、成人恋人受社会阶级制约及约克郡荒原背景。"
+        }
+      ],
+      "adaptationNote": "首条只有建筑环境模板。依据ACMI对1992年Peter Kosminsky版的馆藏简介，成年Cathy与Heathcliff、约克郡荒原及阶级阻隔的内容作构思；站位与具体服装为推断，明确非首镜。"
+    },
+    {
       "wid": "src-wd-q16028796",
       "title": "底層的珍珠",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q16028796.jpg",
@@ -2190,6 +2215,56 @@
         }
       ],
       "adaptationNote": "原首条画面文字称旧街工坊，与所附 FilmGrab 图片不符；改按该来源可见的林地、吊床、木梯和成年人物生成。该图不是已核实的原片首镜。"
+    },
+    {
+      "wid": "src-wd-q16180042",
+      "title": "Letter to the King",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q16180042.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q16180042.png",
+        "sha256": "c420822a87c754d36938a7a0dafc8fa052202775cee0dce9fe3bcd94cece04eb",
+        "bytes": 2353456,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "597485e134e19176a5c32c9c44bcd1ec991bd473b8cfbcef8034751deefbdf6d",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "挪威奥斯陆一日游中，一位白发成年老人坐在公交站长凳上，手拿封好的信封，身后是冷色城市街景，神情认真而期待。",
+      "actualPrompt": "Create one original cinematic photographic Norwegian social-drama content-reference frame in Oslo around 2014. An elderly FULLY CLOTHED ADULT Kurdish man in his eighties with white hair and a modest white moustache sits on a public bus-stop bench holding a plain sealed cream envelope carefully in both hands. He wears an ordinary heavy dark coat, a knitted scarf and long trousers. His original fictional face is earnest and expectant. Cool urban Oslo street behind him, tram wires, plain stone facades and indistinct distant adult pedestrians, soft cloudy winter daylight, subdued blue-gray and brown palette, intimate humane independent-film photographic texture, medium-wide eye-level 1.85:1 composition. No recognizable actor or royal figure. No readable address, signs, text, logos, captions, poster or collage. An AI content concept from an official film synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.oslo-pictures.com/en/films/letter-to-the-king",
+          "basis": "制片方确认2014年Hisham Zaman作品及83岁Mirza携信赴奥斯陆的主线。"
+        }
+      ],
+      "adaptationNote": "首条只有建筑环境模板。依据制片方Oslo Pictures简介，83岁Mirza随难民群体前往奥斯陆、希望把信亲手交给国王；公交站、长凳和信封外观为内容构思，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q162650",
+      "title": "極地禁戀",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q162650.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q162650.png",
+        "sha256": "888e2850adc8d34288a5b66b9f4555a25f86cf4a528224fa8f81c4142f5be359",
+        "bytes": 2153233,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "5f5d639ac5b2655016e54da53307e8a33d4f042cd07593132be7586932772519",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "苍茫北极雪原中，两名明确成年的女性穿厚实封闭冬衣，站在简朴营地旁的雪橇边，远山与冻结海面表现隔绝生活。",
+      "actualPrompt": "Create one original cinematic photographic Arctic survival-drama environment content-reference frame. TWO FULLY CLOTHED ADULT women, one around forty-five and one around thirty, stand beside a simple wooden sled near a small isolated canvas shelter on a vast Arctic snow plain. They wear thick closed weathered winter parkas, full trousers, mittens and sturdy boots, no exposed skin except their original fictional adult faces. They calmly check a bundle of ordinary camp supplies, no danger in progress. Far frozen sea, distant dark mountains and pale overcast sky, immense negative space and stillness, restrained icy blue, cream and brown, soft diffused cold light, realistic wind-marked snow and practical winter clothing, wide eye-level 2.35:1 cinematic photograph. No recognizable actors, intimate scene, soldiers, weapons, injury, readable text, logos, captions, poster or collage. An AI environment concept based on an official synopsis, not an authentic film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.norwegianfilm.com/filmography/far-north",
+          "basis": "挪威电影委员会确认2007年作品、两名女子的北极荒野隔绝生活及Svalbard取景。"
+        }
+      ],
+      "adaptationNote": "首条只有建筑环境模板。依据挪威电影委员会对2007年Asif Kapadia作品的官方简介，两名女子在北极荒野艰难生活；取无亲密、无冲突的营地环境构思，人物与雪橇摆位为推断，明确非首镜。"
     },
     {
       "wid": "src-wd-q1661151",
@@ -2422,6 +2497,35 @@
       "adaptationNote": "原首条为通用摄影模板；AFI明确记述开场字幕下含黑白回忆，JR被Sunshine公牛甩下。依这一开场段落创作原创骑手与构图，不声称准确复原第一帧，省略受伤细节。"
     },
     {
+      "wid": "src-wd-q19587336",
+      "title": "长城",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19587336.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q19587336.png",
+        "sha256": "40b28b9fd2c9c52cc7c25bfd8659aaf101eacc2da9f88be98593ba701e1ee083",
+        "bytes": 2684329,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "951d41c8c39f0081984bfc9f4b1a640f4871ec32088b2a1a50608626effe8b7b",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "古代中国绵延山脊上的长城城垛，两名成年守卫与一名成年远来旅人停步望向远山，宽阔墙体和雾气强调史诗空间。",
+      "actualPrompt": "Create one original cinematic photographic historical-fantasy content-reference image. On the immense stone battlements of the Great Wall winding across misty northern Chinese mountains, TWO FULLY CLOTHED ADULT Chinese sentries in practical dark blue-gray lamellar armor and one ADULT foreign traveler in a weathered plain brown cloak stand at rest looking toward distant ridgelines. Empty relaxed hands, no combat. Wide masonry walkway, repeating crenellations and watchtowers, pale early morning mist, cool slate blue, weathered gray and muted bronze, monumental layered landscape scale, modern epic film texture, wide 2.35:1 cinematic photograph. Original fictional faces and costume details, no recognizable performers. No monsters, battle, injury, violence, readable banners, text, logos, poster or collage. A film-synopsis-inspired AI content concept, not an actual frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.universalpicturesathome.com/movies/the-great-wall",
+          "basis": "环球官方片页：古代中国，欧洲旅人与守卫长城的秘密军队相遇。"
+        },
+        {
+          "url": "https://www.legendary.com/film/the-great-wall/",
+          "basis": "传奇官方确认张艺谋执导的长城奇幻作品。"
+        }
+      ],
+      "adaptationNote": "首条只有建筑环境大远景模板，无具体首镜画面。根据环球与传奇官方简介中的古代长城和守军构思无战斗环境；人物、服装、站位为内容推断。"
+    },
+    {
       "wid": "src-wd-q19776613",
       "title": "Scorpions - Forever And A Day（2015年德国电影）",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19776613.jpg",
@@ -2526,6 +2630,31 @@
       "adaptationNote": "首条是通用摄影模板，无可信首镜细节；依据国际发行方的夫妇书写匿名明信片反抗战争情节构思，卡片不写可读文字，非首镜。"
     },
     {
+      "wid": "src-wd-q19881205",
+      "title": "愛與黑暗的故事",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19881205.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q19881205.png",
+        "sha256": "fdf354d90d5d9f0b08c72d11295a0832f2397495f1c414d36ad649ed60fb0cfb",
+        "bytes": 2375496,
+        "width": 1927,
+        "height": 816,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0eba5c652687ac978999b7e0dc3a239ad0ee20f3238995eb26ab9ab4688c3d78",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1940年代耶路撒冷朴素家居内，一名衣着端正的成年母亲坐在小桌前打开一本诗集，窗外浅色石墙与室内褪色织物构成安静回忆氛围。",
+      "actualPrompt": "Create one original cinematic photographic literary period-drama content-reference frame in a modest Jerusalem home in the 1940s. ONE FULLY CLOTHED ADULT mother in her thirties sits alone at a small wooden table, quietly opening a worn poetry book whose pages have no legible writing. She wears a modest long-sleeved faded blue dress with a closed neckline, simple pinned dark hair and an introspective expression, original fictional face. Thick pale stone walls, a small window looking toward another limestone wall, a plain shelf of books and faded patterned fabric establish a restrained domestic interior. Gentle dusty afternoon window light, muted ochre, gray-green and faded blue, tender contemplative atmosphere, modern art-film photographic texture, medium-wide 2.35:1 composition. No actor likenesses, children, medical distress, war violence, readable text, logos, captions, poster or collage. A synopsis-inspired AI content concept, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://cdn-media.festival-cannes.com/film_film/0002/14/d0a72051afb16cdb3e7eaa2c16f10e070001586f.pdf",
+          "basis": "戛纳2015官方制作手册第2至3页确认耶路撒冷家庭、母亲Fania与诗歌和故事的内容；非具体首镜。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据戛纳官方制作手册中1940年代耶路撒冷家庭与母亲以诗歌、语言讲故事的内容，创作母亲独自阅读的环境概念；未当作首镜，具体姿态道具为推断。"
+    },
+    {
       "wid": "src-wd-q19881707",
       "title": "全民戰爭",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19881707.jpg",
@@ -2549,6 +2678,31 @@
         }
       ],
       "adaptationNote": "首条为通用摄影模板，无首镜依据。按英国文化协会片页关于新墨西哥两名腐败警员的简介作内容构思，不呈现敲诈、伤害或真实演员面孔，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q19881736",
+      "title": "We Are Still Here（2015年美国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19881736.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q19881736.png",
+        "sha256": "c704ea72a46ed97d72ce6ce09b98d64363ca0d55baf61aa503e25b0490a6b86a",
+        "bytes": 2939934,
+        "width": 1927,
+        "height": 816,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0dafa4865735c6d25e0ae2e8d4518eea0cbe5e4f7f700af954342ddb91ca7a1d",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "新英格兰乡间冬日旧住宅，成年夫妇带纸箱站在门廊，身后的窗户暗沉，冷色天空与微暖室内光形成平静而不安的气氛。",
+      "actualPrompt": "Create one original cinematic photographic haunted-house atmosphere content-reference image. A FULLY CLOTHED ADULT middle-aged married couple stand on the front porch of an aging clapboard house in the New England countryside in winter. One carries a simple closed moving box, the other holds a small worn suitcase; they quietly look toward the front door. Bare trees, thin snow on the lawn, dull gray sky, dark upper windows and a faint warm glow behind a downstairs curtain. Restrained cool blue-gray and faded brown palette, still uneasy atmosphere, natural practical light, photographic horror-film texture with subtle grain, wide eye-level 2.35:1 composition. Original fictional people, no recognizable actors. No ghosts visible, children, death, accident, injury, blood, readable labels, text, logos, poster or collage. A synopsis-inspired AI content concept, not a genuine film frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://darkskyfilms.com/film/we-are-still-here/",
+          "basis": "发行方确认Ted Geoghegan的2015年影片及Paul、Anne夫妇移居新英格兰乡间旧宅的剧情。"
+        }
+      ],
+      "adaptationNote": "首条只有环境大远景模板且导演字段混入其他作品信息。按Dark Sky官方页确认2015年Ted Geoghegan美国恐怖片，取夫妇搬到新英格兰乡间的简介，具体门廊构图为推断；不表现丧子或暴力。"
     },
     {
       "wid": "src-wd-q21877685",
@@ -2601,6 +2755,35 @@
         }
       ],
       "adaptationNote": "保留首条可见画面的录音棚、长发浓须音乐人、合成器和圆形柔光灯构图；原描述将人物标作尼克·凯夫，身份不可靠，因此不使用该人名。本图非已核实的原片首镜。"
+    },
+    {
+      "wid": "src-wd-q28925840",
+      "title": "Herzsprung",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q28925840.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q28925840.png",
+        "sha256": "cc14cf833356a735838aaa7e1d7dc5951635a810103333dfeb1650eaf6e24a7c",
+        "bytes": 2847662,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "e54409cb39d4348a6b99b88c2275fc870016a8b70cd4451f3d26c514845786d8",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "德国统一后东北小镇的冷清街道，一名穿普通旧外套的成年失业女子站在关闭的食堂入口外，远处低矮建筑与阴天烘托生活停顿感。",
+      "actualPrompt": "Create one original cinematic photographic German social-drama content-reference image just after reunification around 1991. ONE FULLY CLOTHED ADULT woman around thirty stands quietly outside the closed plain entrance of a modest workplace canteen in a small northeastern German town. She wears a worn ordinary dark coat over a simple sweater and trousers, carrying a small practical handbag, looking across the empty street with a tired but resolute expression. Low aging buildings, damp pavement, a bare tree and a distant industrial chimney, no readable signs. Flat cool overcast daylight, subdued gray, faded brick and blue-green tones, humane stillness and economic uncertainty, early-1990s European film grain, eye-level medium-wide 1.85:1 photograph. Original fictional face, no recognizable actress. No suicide, injuries, violence, hate symbols, text, logos, captions, poster or collage. An AI content concept based on film-archive synopses, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.defa-stiftung.de/en/films/film-search/herzsprung/",
+          "basis": "DEFA确认1992年作品及德国统一后小镇社会经济困境。"
+        },
+        {
+          "url": "https://www.filmportal.de/film/herzsprung_7d67b9a04b2448efa0f51eb909ec15b4",
+          "basis": "德国电影门户简介确认Johanna为失业的企业食堂厨师，非首镜依据。"
+        }
+      ],
+      "adaptationNote": "首条为环境模板。依据DEFA与德国电影门户简介，统一后的Herzsprung小镇及失业食堂厨师Johanna的处境构思环境，关闭入口的画面是推断，不描写家庭死亡与伤害，明确非首镜。"
     },
     {
       "wid": "src-wd-q7732986",
@@ -3014,6 +3197,31 @@
         }
       ],
       "adaptationNote": "首条是与本片无关的红外天空摄影模板。根据Apple TV授权简介两名病人离开医院驾驶救护车旅行的内容构思；不呈现病痛、医疗处置或盗车过程。片库1988与平台地区发行1989不同，按导演与演员确认同片，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q97383170",
+      "title": "The Accidental Rebel",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q97383170.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/eeb4edae9cc4006f35c2095362e7aea640d09996/originals/film-coverage-10141-20261127/src-wd-q97383170.png",
+        "sha256": "91edc98627d7fedf5dda054dae3e822b2569f6ec4d7fe8169fa6eb37bc7913a6",
+        "bytes": 2103838,
+        "width": 1915,
+        "height": 821,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "ac626ac5b7d8b3ad685da0548392086fc7d51b8f143ad43bbc82625fd1c630df",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "当代德国大学城的简单住处，一名明确成年叙利亚音乐学生坐在窗边，身旁靠着乐器盒，手拿手机望向窗外，安静日常中带有离乡忧虑。",
+      "actualPrompt": "Create one original cinematic photographic contemporary social-drama content-reference frame. A FULLY CLOTHED ADULT Syrian music student around twenty-five sits on a chair beside a window in a modest German university-town flat in the late 2010s. He wears a plain charcoal sweater and jeans, loosely holds an ordinary unlit smartphone and looks thoughtfully toward the overcast street outside. A closed generic instrument case leans against the wall beside him, a small desk and a few ordinary books in the background, no legible text. Natural cool window light, muted gray, faded blue and warm wood, quiet homesick tension, intimate realistic independent-film texture, medium-wide 2.33:1 composition. Original fictional face, no identifiable actor. No weapons, detention, injury, conflict violence, readable phone screen, logos, captions, poster or collage. An official-synopsis-inspired AI content concept, not an authentic frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.eastwest-distribution.com/2019/04/11/the-accidential-rebel/",
+          "basis": "国际发行方确认2019年Randa Chahoud作品及叙利亚音乐学生在德国生活、获知兄长被捕的剧情。"
+        }
+      ],
+      "adaptationNote": "首条只有环境大远景模板。依据EastWest官方发行简介，叙利亚青年音乐人赴德学习、随后因家人消息返乡；取在德学生生活作为内容概念，乐器盒、窗边构图为推断，明确非首镜。"
     },
     {
       "wid": "the-cure-lullaby-1989",
