@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 82,
+  "generated": 90,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2530,6 +2530,35 @@
       "adaptationNote": "首条是通用空间确立术语，无具体首镜依据。根据AFI的村庄投降与保留节庆情节构思，明确非首镜，省略战斗、醉酒和性情节。"
     },
     {
+      "wid": "src-wd-q16652583",
+      "title": "內心世界",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q16652583.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q16652583.png",
+        "sha256": "3c0fc7c4841629ee99c02cd134ec1722ae0c669f98f22344b953cca06614f018",
+        "bytes": 2720617,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "a083838d145edc04e22e47e76764f52f8ffb61971e6f5801f61283ab8fc2ffce",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1960年代法国普罗旺斯石砌庄园内院，树荫横过浅色墙面，中年成年女子穿完整长袖日常裙装静静站在门廊，远处花园与半开的高窗带有疏离的家庭气氛。",
+      "actualPrompt": "Create one original cinematic photographic French domestic period-drama environment content-reference frame in Provence in the late 1960s. In the quiet stone courtyard of an old country chateau, ONE FULLY CLOTHED ADULT middle-aged woman stands alone beneath a shaded porch, wearing a modest long-sleeved pale gray day dress with a closed neckline. Her original fictional face and reserved posture suggest emotional distance. Dappled tree shadows cross pale limestone walls, a half-open tall shuttered window, a simple wicker chair and a lush garden beyond a low stone wall. Gentle late-summer daylight, warm pale stone, soft green and dusty blue colors, lyrical restrained 1960s color-film grain, wide eye-level 1.85:1 photographic composition. No recognizable actress, children, romance, sexualized content, readable text, logos, captions, poster or collage. An AI adult-and-environment content concept from film-catalogue evidence, not an actual frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://repertoire.cinema.mcc.gouv.qc.ca/film/la-promesse-4945/",
+          "basis": "官方分级档案确认La Promesse亦名Secret World、1969年、Robert Freeman及演员身份。"
+        },
+        {
+          "url": "https://mubi.com/en/us/films/secret-world",
+          "basis": "MUBI片目简介确认男孩与中年姨母、姨父居于普罗旺斯庄园；本图仅取成人家居环境。"
+        }
+      ],
+      "adaptationNote": "首条是与本片无关的亚热带火车摄影模板。魁北克官方分级库核实1969年La Promesse/Secret World身份，MUBI片目简介确认普罗旺斯庄园与中年亲属家庭；只取成人与家居环境作内容构思，不描写未成年恋慕，具体内院构图为推断，明确非首镜。"
+    },
+    {
       "wid": "src-wd-q1674804",
       "title": "猛鬼嬉春",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674804.jpg",
@@ -2632,6 +2661,60 @@
         }
       ],
       "adaptationNote": "首条是通用移轴术语，依据官方播放简介的水管工被误认警长情节作内容构思；资料年份有1965/1966发行差异，不改库中年份，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1675813",
+      "title": "有殺冇賠",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1675813.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q1675813.png",
+        "sha256": "c1891d77bca6c4339d4e937f9bf344b819d75c1d7cfdb8b48e65c4b16aac8c47",
+        "bytes": 2685019,
+        "width": 1919,
+        "height": 820,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "58cfe0ecc2b1d821c1fbad3d0f70e647da5fb696cb983eadfbd4fadfcf3c2553",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "十九世纪墨西哥尘土庭院内，穿旧外套的成年西部旅人、一位身穿完整修女服的成年女性与衣着讲究的成年俄国旅客围在木桌旁，桌上一个闭合小皮袋引出滑稽猜疑。",
+      "actualPrompt": "Create one original cinematic photographic Italian comic-Western content-reference frame set in Mexico in the 1860s. THREE FULLY CLOTHED ADULT fictional travelers gather around a small weathered wooden table in a dusty adobe courtyard: a rugged cowboy around thirty-five in a worn brown jacket and plain wide-brim hat, an elegant adult male traveler in an unusually fine nineteenth-century dark coat, and an ADULT woman in a complete modest black-and-white nun's habit. All have empty relaxed hands and exchange skeptical faintly comic looks toward one small CLOSED leather pouch on the table. An adobe arch, shaded veranda and sunlit dusty ground, warm ochre, faded brown and restrained dark cloth, natural sunlight, lightly playful 1970s Italian Western film texture, wide eye-level 2.35:1 cinematic photograph. Original fictional faces, no recognizable performers. No firearms, fighting, visible jewels, sexualization, readable symbols or writing, text, logos, captions, poster or collage. An AI content concept for They Call Me Hallelujah (1971), not Villain, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1675813",
+          "basis": "冻结WID对应英文作品名They Call Me Hallelujah。"
+        },
+        {
+          "url": "https://www.cinematografo.it/film/testa-tammazzo-croce-sei-morto-mi-chiamano-alleluja-y8zn6r0o",
+          "basis": "Fondazione Ente dello Spettacolo片目确认1971年Giuliano Carnimeo作品、墨西哥珠宝争夺及Alleluja、俄国旅客、修女三人联盟。"
+        }
+      ],
+      "adaptationNote": "首条只有新浪潮摄影模板。经Wikidata作品ID与Cinematografo意大利电影基金会片目核对，这是Giuliano Carnimeo的They Call Me Hallelujah（1971），不是英文犯罪片Villain；依据墨西哥珠宝争夺与俄国人、女特工修女结伴的剧情构思，未声称首镜。"
+    },
+    {
+      "wid": "src-wd-q1678247",
+      "title": "縱火狂兇",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1678247.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q1678247.png",
+        "sha256": "d1f1c874fac7e7750fd00ccccd42761ab2bd66213f1386e18728b8eda2a1ec58",
+        "bytes": 2480011,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9b0afef4fadf622fb42f12f5a51b9815b43469d09856ffba1254d3e55e2d25b4",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1970年代伦敦一处已经冷却的仓库外，成年保险调查员与成年女记者站在熏黑窗框前，分别看着普通笔记本和建筑残迹，悬疑而克制。",
+      "actualPrompt": "Create one original cinematic photographic British investigation-thriller content-reference frame in London in the early 1970s. A FULLY CLOTHED ADULT male insurance investigator around forty in a plain tan coat and an ADULT female newspaper reporter around thirty in a modest dark long-sleeved coat stand outside a cooled empty warehouse. The investigator studies an ordinary soot-darkened window frame while the reporter holds a small notebook with no readable writing. No active fire. Damp pavement, old brickwork, quiet gray city street in the distance, soft overcast daylight, restrained brown, charcoal and faded blue colors, understated investigative tension, authentic 1970s British color-film photographic texture, medium-wide eye-level 1.85:1 composition. Original fictional faces, no recognizable actors. No flames, smoke hazard, casualties, arson methods, police tape lettering, readable signs, text, logos, captions, poster or collage. An AI content concept based on a licensed film synopsis, not an authentic frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tubitv.com/movies/521166/the-firechasers",
+          "basis": "授权片页确认1971年影片，保险调查员和记者合作调查纵火案件。"
+        }
+      ],
+      "adaptationNote": "首条只有Technirama器材模板。根据Tubi授权片页中保险调查员和记者联手查纵火者的剧情作事后调查环境构思；无明火、伤者，具体仓库与服装是推断，非首镜。"
     },
     {
       "wid": "src-wd-q1691545",
@@ -3157,6 +3240,35 @@
       "adaptationNote": "首条为通用探针微距模板，无首镜依据。按官方发行简介中教授避难并写信的内容构思，明确非首镜。"
     },
     {
+      "wid": "src-wd-q9143104",
+      "title": "女巫學院",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q9143104.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q9143104.png",
+        "sha256": "187245c0147a458a083a7d306663a27fab1fcb34b8301bdd24106c68b5b6e85e",
+        "bytes": 2009874,
+        "width": 1672,
+        "height": 941,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "67930753828bf1f0bf40dd72bf3b6a5432517183d11eb666d418da420cffd5e4",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "1990年代普通厨房里，两名明确成年的原创女性并肩站立，右侧人物拿着装有橙色饮料的搅拌机杯，左侧人物穿深色衣服，冰箱、调料瓶与悬挂锅具在后方。",
+      "actualPrompt": "Create one original cinematic photographic adapted content-reference frame in an ordinary early-1990s communal American kitchen. TWO FULLY CLOTHED ADULT women clearly around thirty stand side by side in a medium two-shot. The woman on the left has short dark curly hair and wears a modest dark long-sleeved blouse with a closed high neckline. The woman on the right has shoulder-length curly reddish hair and wears a fully opaque high-neck long-sleeved muted gray shirt under a plain dark apron. She holds an ordinary transparent blender pitcher containing orange fruit juice at waist height. Both faces must be original fictional designs, no recognizable performers. Behind them are a pale refrigerator, plain kitchen shelves with unmarked spice jars and a hanging metal pan. Slightly uncanny deadpan comedy mood, soft practical kitchen lighting, faded mint, gray, warm orange colors, gentle early-1990s home-video photographic softness, medium eye-level 1.78:1 composition. No transparent clothing, low neckline, nudity, fetish clothing, occult symbols, weapons, blood, readable text, logos, poster, collage or captions. An adapted AI scene concept based on a published platform still, not a real frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://mubi.com/en/us/films/witch-academy",
+          "basis": "MUBI本片页面所刊宣传剧照：厨房内两名成年女性、搅拌机杯、冰箱与调料架；这是剧照依据，不是首镜证据。"
+        },
+        {
+          "url": "https://images.mubicdn.net/images/film/172354/cache-223386-1745493764/image-w1280.jpg?size=800x",
+          "basis": "已实际下载并查看上述平台剧照；构图改编、服装完整覆盖与原创面孔的AI参考图。"
+        }
+      ],
+      "adaptationNote": "首条只有过肩摄影模板，无首镜场景。已查看MUBI本片页面所刊剧照，以厨房双人和搅拌机为参考；人物面孔原创，暴露服装改为完整高领长袖，不声称首镜。片库1993与平台1995标年不同，按片名及Fred Olen Ray身份确认。"
+    },
+    {
       "wid": "src-wd-q914994",
       "title": "給爸爸的信",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q914994.jpg",
@@ -3259,6 +3371,31 @@
         }
       ],
       "adaptationNote": "首条为通用伦勃朗光肖像模板，改据AFI简介中两名旧嬉皮士二十年后回纽约的情节构思；不声称真实首镜。"
+    },
+    {
+      "wid": "src-wd-q9307766",
+      "title": "狙擊手",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q9307766.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q9307766.png",
+        "sha256": "d7f5581f6a3f03aef104fd4319d71d3268c4c51cbe3f3af2d3a72e323a5d66e0",
+        "bytes": 2382072,
+        "width": 1920,
+        "height": 819,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "1ce978fa8ec27a289c1a4e0e2b44ee5f8acb6913fd10cd2d7359aaac2d9e77e8",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "十九世纪美国西部小镇安静街道，一名穿旧长外套的成年牛仔与衣着朴素的成年女性站在木制门廊旁，两人望向空旷街口。",
+      "actualPrompt": "Create one original cinematic photographic Western-drama content-reference frame in a small late-nineteenth-century American frontier town. A FULLY CLOTHED ADULT cowboy around forty in a worn plain brown duster, buttoned shirt, long trousers, boots and a modest weathered hat stands beside a FULLY CLOTHED ADULT woman around thirty wearing a modest high-neck long-sleeved dark traveling dress. They stand near a wooden porch looking quietly toward an empty dusty street, hands empty and relaxed. Weathered timber storefronts, a hitching rail and distant low arid hills, warm slanting afternoon light, subdued ochre, brown and blue-gray, restrained 1990s Western photographic texture, wide eye-level 2.35:1 composition. Original fictional faces, no recognizable actors. No modern sniper equipment, firearms, attacks, injuries, sexualized clothing, readable signs, text, logos, captions, poster or collage. A content concept based on the correct 1997 Western synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/de/movie/the-shooter/umc.cmc.5tmnjx8owess8f41kewm0jdjw",
+          "basis": "授权发行页确认1997年Fred Olen Ray西部片，牛仔Michael Atherton帮助Wendy；未给首镜。"
+        }
+      ],
+      "adaptationNote": "首条只有早期正色片摄影模板。Apple TV授权片页确认本片是Fred Olen Ray的1997年西部片及Michael Atherton帮助Wendy的情节，取事后安静街道作内容构思；不误连现代狙击手电影，具体摆位非首镜。"
     },
     {
       "wid": "src-wd-q930936",
@@ -3365,6 +3502,56 @@
       "adaptationNote": "首条是百叶窗黑色电影摄影模板。依据影片官网两位海员返乡及老坝危机的剧情作环境构思；构图、服装和人物姿态为推断，未声称首镜。"
     },
     {
+      "wid": "src-wd-q945109",
+      "title": "外出就餐4：戏剧营",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q945109.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q945109.png",
+        "sha256": "1d10eb2829510ffc4928909293c5b3a896cd7f73326e409e7081c0adc679a135",
+        "bytes": 2220173,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "72b859aa0c16ec1ae012c9cbef2ede0d1e209ce510903994fe35d257a634a75b",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "夏季戏剧营的简朴排练厅，两名明确二十多岁的成年男演员拿着剧本在空舞台上排练对白，边上放着普通折叠椅，氛围轻松。",
+      "actualPrompt": "Create one original cinematic photographic summer theater-camp comedy content-reference frame. TWO FULLY CLOTHED ADULT male actors clearly in their mid-twenties stand several feet apart on a simple rehearsal stage, holding plain paper scripts and practicing spoken dialogue with gently amused earnest expressions. One wears a plain blue T-shirt and jeans, the other a modest buttoned green overshirt over a white T-shirt and long trousers. Original fictional faces, no recognizable actors. An airy rustic rehearsal room with wooden floorboards, ordinary folding chairs, a plain stage curtain and bright summer foliage through open high windows. Warm soft daylight, natural green, tan and muted blue colors, relaxed independent-comedy photographic texture, eye-level medium-wide 1.85:1 composition. No minors, romance contact, nudity, sexual activity, traps, readable script pages, branding, text, captions, poster or collage. A film-content concept from the producer-distributor synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.ariztical.com/filmsAZ/eating_out_drama_camp.html",
+          "basis": "Ariztical官方片页确认Zack与Benji在戏剧营排练改编《驯悍记》，2011年发行及导演Q. Allan Brocka。"
+        }
+      ],
+      "adaptationNote": "首条只有Cinerama器材模板。Ariztical制片发行官方页确认2011年Q. Allan Brocka作品和戏剧营排练《驯悍记》的情节；只创作成年演员日常排练，具体服装、机位为推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q946561",
+      "title": "沉默的烏鴉",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q946561.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q946561.png",
+        "sha256": "e8f4184db17fd16845829dd4d12ee8003dc168c05ab2bdf15ae473083ef34a00",
+        "bytes": 2173251,
+        "width": 1705,
+        "height": 923,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "3a698e123b9d5d1c8c5923d218e055b373417b50cdf940db2e6a637f24ddd4ba",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1990年代一间简朴旅馆房间，成年记者伏在木桌前思考几张线索纸片，窗边阴天光与桌灯照亮沉思的侧脸，带有寻宝悬疑气氛。",
+      "actualPrompt": "Create one original cinematic photographic late-1990s mystery-thriller content-reference image. ONE FULLY CLOTHED ADULT male journalist around forty-five in a rumpled plain gray shirt and dark jacket sits at a small wooden desk in a modest hotel room, studying a few blank-looking clue notes with a thoughtful guarded expression. He rests one hand beside an ordinary closed notebook, no legible writing. A narrow window with pale curtains, an unbranded travel bag and a small warm desk lamp contrast with cool overcast daylight, subdued gray-blue, brown and amber tones, quiet investigative tension, realistic late-1990s film texture, medium-wide eye-level 1.85:1 photograph. Original fictional face, no recognizable actor. No literal raven, visible diamond, weapons, pursuit violence, readable documents, text, logos, captions, poster or collage. An AI content concept inspired by the correct film synopsis, not an actual frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/gb/movie/the-white-raven/umc.cmc.li1wlhixc3jl3s6y76as542h",
+          "basis": "Screen Media授权片页确认1998年Andrew Stevens作品及记者追查钻石谜语的主线。"
+        }
+      ],
+      "adaptationNote": "首条只有沙漠热浪模板。依据Screen Media授权发行简介，记者边躲避追踪边解答钻石藏址之谜；旅馆、纸片和光线为内容推断，没有把片名当成乌鸦动物题材，明确非首镜。"
+    },
+    {
       "wid": "src-wd-q950700",
       "title": "嗜血狂魔",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q950700.jpg",
@@ -3413,6 +3600,31 @@
         }
       ],
       "adaptationNote": "首条只有钠蒸气合成摄影模板。依据2026年Elles Tournent/Cinematek影展官方简介，英国女家庭教师受雇于1930年代阿根廷富裕家庭；到达门厅的具体构图是内容推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q957509",
+      "title": "莫罗事件",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q957509.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ca821b218bd1435907184fa051400102d70ad0c4/originals/film-coverage-10141-20261127/src-wd-q957509.png",
+        "sha256": "b320df92d2aaf07da35acb995d32f7bde8139aa0ece4b3a4150712c076012eec",
+        "bytes": 2285285,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "47b36b46bb9b79d88fecf712073708ca824f87ee05047ecd01f4491275ef00f9",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1978年意大利一间朴素封闭房间，穿深色西装的年长成年政治人物坐在小桌一侧，与另一位成年男子沉静交谈，桌上的信纸和紧凑空间体现沟通困境。",
+      "actualPrompt": "Create one original cinematic photographic Italian political-drama content-reference frame set around 1978. In a sparse enclosed room, TWO FULLY CLOTHED ADULT fictional men sit across a small plain wooden table in a serious quiet conversation. One is an older statesman around sixty in an ordinary slightly rumpled dark suit, white shirt and loosened tie, his hands open beside a few sheets of paper with no legible text. The other is a younger adult in a plain dark sweater, listening attentively without threatening gestures. Both faces are original fictional interpretations, no recognizable actors or exact public-person likenesses. Bare pale walls, a simple closed door and a single warm overhead practical light, intimate restrained gray-brown palette, humane psychological tension, 1980s European political-film photographic texture, medium-wide eye-level 1.85:1 composition. No restraints, guns, flags, extremist symbols, attacks, injuries, readable writing, text, logos, captions, poster or collage. A content concept based on a festival's scene description, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://miff.com.au/festival-archive/films/17769/the-moro-affair",
+          "basis": "MIFF官方档案确认1986年Giuseppe Ferrara作品，并描述Moro试图与看守沟通、双方孤立处境。"
+        }
+      ],
+      "adaptationNote": "首条只有IMAX器材模板。根据MIFF官方1987展映档案对1986年Giuseppe Ferrara本片及Moro与看守试图沟通的场景介绍创作；具体房间、光线和原创面孔为推断，不呈现暴力或真实演员肖像，不与Rai同名新闻专辑混同，非首镜。"
     },
     {
       "wid": "src-wd-q966951",
