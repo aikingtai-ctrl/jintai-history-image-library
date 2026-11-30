@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 51,
+  "generated": 54,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2422,6 +2422,60 @@
       "adaptationNote": "原首条为通用摄影模板；AFI明确记述开场字幕下含黑白回忆，JR被Sunshine公牛甩下。依这一开场段落创作原创骑手与构图，不声称准确复原第一帧，省略受伤细节。"
     },
     {
+      "wid": "src-wd-q19776613",
+      "title": "Scorpions - Forever And A Day（2015年德国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19776613.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d64ba9e2ed333590803bb20be2ed1496ddb30f19/originals/film-coverage-10141-20261127/src-wd-q19776613.png",
+        "sha256": "7cc0b80e5ef5457b90fa18b6b1e760977e6b4abf8aa439f4d40d97dac127cd4f",
+        "bytes": 2358443,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "2696b965b6080822257dc6b9450f9056a7e2ad7b53fb4b9e47a242193f1f7331",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "演出开始前的摇滚巡演后台，五名原创成年乐手从背面走向亮着蓝白灯的舞台入口，身旁普通器材箱与吉他形成纪录片旅途氛围。",
+      "actualPrompt": "Create one original cinematic documentary-style photographic content-reference frame of a veteran rock band's touring life. FIVE FULLY CLOTHED ADULT male musicians, middle-aged to older, are seen from behind walking together from a dim concert backstage corridor toward an open stage entrance glowing blue-white. They wear varied plain dark jackets, shirts and jeans; one carries a simple electric guitar by its neck, another holds a pair of drumsticks. Their faces are not visible and they are original fictional musicians, not recognizable band members. Black wheeled equipment cases, coiled cables and a practical work lamp line the corridor; distant audience lights shimmer beyond the doorway. Restrained blue and warm amber contrast, natural early-2010s documentary-camera texture, quiet camaraderie and anticipation, wide eye-level 1.85:1 composition, five distinct bodies with coherent anatomy. No readable case labels, band logos, text, captions, poster or collage. AI documentary-content concept, not a real film still or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://dokfilm.de/produktionen/forever-and-a-day/",
+          "basis": "制片方确认2015年Katja von Garnier影片，跟随五名Scorpions乐手的告别巡演和后台日常"
+        }
+      ],
+      "adaptationNote": "首条模板不足以确认首镜。依据制片方DOKFILM对五名乐手告别巡演纪录片的介绍作内容构思，使用原创人物背影，不冒充乐队本人，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q19839849",
+      "title": "柏林孤影",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19839849.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d64ba9e2ed333590803bb20be2ed1496ddb30f19/originals/film-coverage-10141-20261127/src-wd-q19839849.png",
+        "sha256": "c5cd986f5d5caf09e33bf5c72d5ef557670486cc390c1803b83c83c72fcf221f",
+        "bytes": 2387038,
+        "width": 1927,
+        "height": 816,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "b0eff46cbdc277bdbecac833d31992de51f009c83a4586c838d0baf244046b20",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1940年柏林简陋公寓，年长成年夫妇并坐在木桌边，在暖台灯下整理匿名明信片，屋内朴素而安静，阴暗窗框形成外部压力。",
+      "actualPrompt": "Create one original cinematic photographic historical-drama content-reference image. In a modest working-class Berlin apartment in 1940, a fully clothed older ADULT married couple sits close together at a worn wooden kitchen table, quietly preparing anonymous postcards. The man wears a plain brown wool jacket and buttoned shirt, holding a simple pen over a blank card. The woman wears a modest dark cardigan and high-neck blouse, calmly sorting a small stack of blank cards with determined concern. Original fictional faces, no recognizable actors. A shaded amber desk lamp lights their hands; cold gray window light, chipped plaster, a plain cupboard and a quiet unadorned interior surround them. Muted brown-green palette, restrained 35mm photographic grain, intimate eye-level wide 2.35:1 composition, human courage and private solidarity. No legible slogans or writing, Nazi insignia, uniforms, weapons, violence, injuries, captions, logos, poster or collage. An AI content concept, not an actual film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://cornerstonefilm.com/film/alone-in-berlin/",
+          "basis": "国际发行方确认Vincent Perez作品，1940年柏林Quangel夫妇通过匿名明信片反抗纳粹统治"
+        },
+        {
+          "url": "https://www.berlinale.de/en/2016/programme/201610503.html",
+          "basis": "柏林电影节确认2016年作品身份、主创及明信片情节"
+        }
+      ],
+      "adaptationNote": "首条是通用摄影模板，无可信首镜细节；依据国际发行方的夫妇书写匿名明信片反抗战争情节构思，卡片不写可读文字，非首镜。"
+    },
+    {
       "wid": "src-wd-q21877685",
       "title": "侏羅紀世界：殞落國度",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q21877685.jpg",
@@ -2856,6 +2910,31 @@
         }
       ],
       "adaptationNote": "依首条描述保留隧道、车灯与孤立人物；人物穿完整外套，取消撞击、飞车、碎玻璃及受伤，以原创成年人替代特定演员，明确非首镜。"
+    },
+    {
+      "wid": "war-and-peace-2016",
+      "title": "战争与和平",
+      "preview": "film-ai/firstshot-coverage10141-20261127/war-and-peace-2016.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/d64ba9e2ed333590803bb20be2ed1496ddb30f19/originals/film-coverage-10141-20261127/war-and-peace-2016.png",
+        "sha256": "197fb453f0f629479c7f387234bf1a1b7b057f7523fd323cb8486520900cfb55",
+        "bytes": 2265585,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "684ad081836ff574c9cc924ed7ed365472ac4835706a64004eba6d4a5a2c6f2d",
+      "referenceLabel": "AI改编参考图（非首镜）",
+      "scene": "十九世纪初俄罗斯沙龙，三位明确成年的原创年轻人穿端庄礼服分立于烛光大厅窗边，远处成年宾客与枝形灯形成暖色纵深，表现战争前的社交生活与命运交织。",
+      "actualPrompt": "Create one original cinematic photographic adapted period-drama reference scene in an elegant Russian salon around 1805. THREE FULLY CLOTHED ADULTS, all clearly older than twenty-one, stand in a natural triangle near tall windows: a thoughtful man with plain round spectacles in a dark formal tailcoat and white cravat, a reserved man in a simple dark-blue period officer's dress coat without readable insignia, and an adult woman in a modest high-neck ivory empire-waist gown with a pale shawl. All faces are original fictional people, not actors or portraits from an existing adaptation. Soft candlelight, chandeliers, polished wooden floor, muted gold wallpaper and distant fully clothed adult guests, rich amber and cool window-blue tones, refined modern period-drama photographic texture, wide eye-level 1.85:1 composition. No intimacy, nudity, battle, weapons, text, credits, logos, poster or collage. AI adapted content concept, not a genuine television frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.lookoutpoint.tv/projects/war-peace/",
+          "basis": "制片方确认2016年Tom Harper版与Pierre、Andrei、Natasha在拿破仑战争背景下的命运；沙龙具体构图为概念推断"
+        }
+      ],
+      "adaptationNote": "原首条若为通用器材模板，不据其编造首镜。按2016年Tom Harper版制片方简介创作；三名人物均改为明确21岁以上原创成年人，不复制演员面孔，非首镜。"
     }
   ]
 }
