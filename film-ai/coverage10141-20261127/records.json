@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 57,
+  "generated": 64,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2733,6 +2733,31 @@
       "adaptationNote": "首条为错误的日本沙粒微距模板。根据ACMI馆藏简介的内地卧底与香港行动及家庭牵挂作内容概念；窗边读信为推断构图，明确非首镜，未采用儿童打斗。"
     },
     {
+      "wid": "src-wd-q924227",
+      "title": "踏足天堂",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q924227.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q924227.png",
+        "sha256": "bfd6a79719cc2c7fc55e69f3c8d4a66d794766247cf44dc765b92df78437b162",
+        "bytes": 2600912,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "c538273d31ede9378449b297f18b10a9b49f7741f9754d70e700b575daf65bed",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "2010年代罗马一间拥挤而普通的公寓里，三名处境窘迫的成年中年室友围坐小餐桌，纸箱、旧家具和各不相同的神情形成生活喜剧气氛。",
+      "actualPrompt": "Create one original cinematic photographic Italian domestic-comedy content-reference frame in a modest Rome apartment around 2012. THREE FULLY CLOTHED ADULT middle-aged male housemates sit around a small crowded kitchen table: one thoughtful balding man in a faded cardigan, one stocky man in a plain buttoned shirt looking mildly exasperated, and a lean man in an ordinary dark sweater listening skeptically. Original fictional faces, no actor likenesses. A few moving boxes, mismatched old chairs, a narrow window with simple blinds, used crockery and a small coffee pot make the shared flat feel cramped and lived in. Warm natural morning light, gentle cream, brown and washed green colors, humane gently awkward comic mood, modern Italian film photographic texture. Eye-level medium-wide 1.85:1 composition. No readable papers, text, product logos, captions, poster or collage. An official-synopsis-inspired AI film-content concept, not an actual frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/it/movie/posti-in-piedi-in-paradiso/umc.cmc.6osfxu2dr0g95nf5j9rsslbj2",
+          "basis": "Filmauro授权片页确认2012年Carlo Verdone作品，三名分居父亲成为古怪室友。"
+        }
+      ],
+      "adaptationNote": "首条仅称建筑环境大远景，无可核实地点与画面。依据Filmauro授权发行简介三名分居父亲因经济情感困难成为室友的内容构思；小餐桌与道具为推断，明确非首镜。"
+    },
+    {
       "wid": "src-wd-q926382",
       "title": "大地的女孩",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q926382.jpg",
@@ -2835,6 +2860,160 @@
         }
       ],
       "adaptationNote": "首条为通用几何建筑模板；核对为Don Roos的The Other Woman（原名Love and Other Impossible Pursuits），不是同名2014年喜剧。按官方发行简介的家庭与悲伤主题作原创成人独处情境，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q939728",
+      "title": "猛男姦獄",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q939728.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q939728.png",
+        "sha256": "daffb2f9a3eecb27c7902989e940ef0fa2d0f6b1fa6f8e1f51382d7668d58a5e",
+        "bytes": 1994642,
+        "width": 1912,
+        "height": 823,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "11e2e22cef7d787a6d240f29e4d71f30b2251fe9d31d05e2166d1168a9e50a21",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "现代美国一间朴素训练室，瘦小的成年男子认真模仿年长导师的站立武术基本姿势，两人保持距离，带有拘谨喜剧感。",
+      "actualPrompt": "Create one original cinematic photographic comedy content-reference frame. In a modest, slightly dusty American martial-arts practice room in the late 2000s, two fully clothed ADULT men stand several feet apart. A short, anxious man around forty in loose gray sweatpants and a plain T-shirt earnestly copies the basic balanced standing stance of a lean older instructor in a loose dark tracksuit. Both have empty relaxed hands and planted feet, no strikes and no contact. Plain floor mat, tall side windows and a few worn training pads, warm late-afternoon sunlight, restrained earthy colors and gently awkward comic timing. Original fictional faces, no recognizable performers. Eye-level medium-wide cinematic photograph, 2.35:1 framing, natural film grain. No fight, injuries, weapons, readable writing, logos, poster, collage or captions. An AI film-content concept, not a real movie frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/ca/movie/big-stan/umc.cmc.lf1p4d1pfmhjbssu2j188foa",
+          "basis": "授权发行简介：胆小的骗子入狱前向一名导师学习武术；本图训练室、衣着与机位为内容构思，不是首镜证据。"
+        }
+      ],
+      "adaptationNote": "首条只有超宽银幕器材模板，无具体首镜依据。根据Apple TV发行简介中入狱前向神秘导师学习武术的内容构思；原创成年人物，不表现袭击。网页保留作品2007年份，发行平台地区上架年份2009不当作新片身份。"
+    },
+    {
+      "wid": "src-wd-q944146",
+      "title": "溃堤决坝9993D",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q944146.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q944146.png",
+        "sha256": "94370b7d163252ff4badd004d7876975870ef5a067f5e29387f5a977a86523ae",
+        "bytes": 2459640,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "784eee4e450a6c422d8a8e7726b638a422269ae33a577a92ce48b3667af2adc8",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "印度热带河谷一座老旧大坝的远景，两名明确成年的海员站在岸边石栏前望向坝体，乌云与平静水面形成灾难临近的气氛。",
+      "actualPrompt": "Create one original cinematic photographic disaster-drama content-reference frame set in a tropical Indian river valley around 2011. Two fully clothed ADULT Indian mariners in simple pale short-sleeved work shirts and dark long trousers stand with their backs partly toward the camera beside a weathered stone riverbank parapet, looking across still water toward an aging concrete dam. The dam dominates the middle distance between densely green hills; surface weathering is visible but no collapse occurs. Gathering gray monsoon clouds, humid pale light on the reservoir, subtle blue-green and warm stone palette, quiet concern in their posture, believable modern Indian cinema texture. Wide eye-level 2.35:1 photograph, realistic scale and atmospheric depth, original fictional people. No flood victims, damage spectacle, injuries, medical scenes, readable signs, logos, text, poster or collage. Official-synopsis-inspired AI content concept, not an actual film frame or verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.damthemovie.com/",
+          "basis": "影片官网确认Sohan Roy的2011年作品、两名海员返乡与大坝危机。"
+        },
+        {
+          "url": "https://www.damthemovie.com/ashish/dam999.html",
+          "basis": "官方人物页提及印度独立前修筑、逐渐损坏的大坝。"
+        }
+      ],
+      "adaptationNote": "首条是百叶窗黑色电影摄影模板。依据影片官网两位海员返乡及老坝危机的剧情作环境构思；构图、服装和人物姿态为推断，未声称首镜。"
+    },
+    {
+      "wid": "src-wd-q950700",
+      "title": "嗜血狂魔",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q950700.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q950700.png",
+        "sha256": "f56ff4f5cb699123d817dfaac41bb44e1191a0cb43666633f5ffbd213a3bb3a0",
+        "bytes": 2347423,
+        "width": 1923,
+        "height": 818,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "763569003f77f6d21e18f7c090a4d80ea010e86fb5024dff9afe9a3ec6d68ded",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "夜色中的墨西哥边境公路，一辆旧车停在偏僻酒吧外，五名穿普通夹克的成年男子站在车旁，暖色门灯与冷蓝夜色对照，带有犯罪恐怖片悬疑感。",
+      "actualPrompt": "Create one original cinematic photographic late-1990s crime-horror atmosphere content-reference frame. On a lonely road in northern Mexico at blue nightfall, FIVE FULLY CLOTHED ADULT men in ordinary worn jackets and jeans stand loosely beside one parked older sedan outside a remote low roadside bar. They quietly survey the entrance; hands are empty, faces are original fictional designs, nobody threatens anyone. The doorway glows amber beneath a simple shaded exterior lamp, cool blue darkness across dusty ground, sparse desert vegetation and a distant ridge, moody practical lighting with deep readable shadows and 35mm film texture. Wide eye-level 2.35:1 composition, restrained uneasy anticipation. No readable bar sign, weapons, robbery action, vampires, sexualized content, injuries, blood, actor likenesses, logos, captions, poster or collage. A synopsis-inspired AI content concept, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.miramax.com/movie/from-dusk-till-dawn-2-texas-blood-money/",
+          "basis": "Miramax确认1999年Scott Spiegel作品，五名劫匪南下越境并误入酒吧；场景仅据简介创作。"
+        }
+      ],
+      "adaptationNote": "首条只有双人调度模板。依据Miramax官方剧情五名劫匪越境并进入酒吧构思到达环境；不表现抢劫、吸血或伤害，具体摆位为推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q952795",
+      "title": "瑪莉亞的情緣",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q952795.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q952795.png",
+        "sha256": "d4248a3ee4509be18571951251e28660b16301f3f41a1656c065e7e236cf0dc2",
+        "bytes": 2463008,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "16d7722a634363781f9e01ef931f731a3ba34694be69b32567541980b367350d",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1930年代阿根廷富裕庄园的高窗客厅，一位衣着端正的成年英国女家庭教师带着旧皮箱独自站在门口，室内华丽陈设与她的克制姿态形成距离感。",
+      "actualPrompt": "Create one original cinematic photographic period-drama content-reference image set in an upper-class Argentine country house in the 1930s. A fully clothed ADULT English governess around forty stands quietly just inside a tall drawing-room doorway holding a small worn brown leather suitcase. She wears a modest high-neck cream blouse beneath a fitted dark cardigan, a long plain skirt and sensible shoes. Her original fictional face has a composed, observant expression. A spacious room with tall shuttered windows, polished wood furniture, pale patterned walls and a heavy curtain establishes restrained wealth, with nobody else in view. Soft late-afternoon daylight, subdued ivory, dark wood and dusty green colors, carefully layered architectural depth, 1980s period-film photographic texture, medium-wide 1.85:1 composition. No recognizable actress, readable text, logos, captions, poster or collage. An AI content concept based on a festival synopsis, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.ellestournent-damesdraaien.org/project/miss-mary-de-maria-luisa-bemberg/",
+          "basis": "影展官方页确认1986年María Luisa Bemberg作品及1930年代阿根廷英国女家庭教师与富裕家庭的内容。"
+        }
+      ],
+      "adaptationNote": "首条只有钠蒸气合成摄影模板。依据2026年Elles Tournent/Cinematek影展官方简介，英国女家庭教师受雇于1930年代阿根廷富裕家庭；到达门厅的具体构图是内容推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q966951",
+      "title": "入侵异次元4",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q966951.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q966951.png",
+        "sha256": "5841f3f3bd78500b5e35fa684c86c01e5956c8cdc9b66ec0ef692513acd6f813",
+        "bytes": 2390586,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "a9a1dce7bbcd01e1f3cfb9a9a0c841aa36049dc1731a2dc429af2988ec606aba",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "原创成年时间警探穿旧皮衣，独自站在陌生石砌通道中回头看向发出冷光的金属时空舱，奇幻环境与现代装备形成错位。",
+      "actualPrompt": "Create one original cinematic photographic 1990s science-fiction adventure content-reference frame. A weathered FULLY CLOTHED ADULT time-traveling detective around fifty wearing a worn brown leather coat, a plain dark shirt, trousers and boots stands alone in an unfamiliar rough stone passage. He turns back toward a compact cylindrical metal time chamber behind him, its open doorway emitting a faint cold blue light and a little harmless vapor. His hands are empty. Medieval-looking stone arches fade into deep background shadows, muted rusty amber rock against cool technological light, a restrained practical-effects B-movie atmosphere, original fictional face, no recognizable actor. Eye-level medium-wide 1.85:1 photographic composition, realistic material textures and gentle film grain. No fighting, torture, monsters attacking, weapons, injuries, readable screens, text, logos, poster or collage. An official-synopsis-inspired AI content concept, not a genuine frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.fullmoonfeatures.com/trancers-4-remastered",
+          "basis": "制片方官方简介确认时间舱故障与主角抵达另一维度。"
+        }
+      ],
+      "adaptationNote": "首条只有红外与交叉冲洗乳剂模板。依据Full Moon官方简介，Jack Deth因时间舱故障到达异次元；具体石砌通道与机位为科幻内容构思，非首镜，不复制演员面孔。"
+    },
+    {
+      "wid": "src-wd-q971652",
+      "title": "嬰派",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q971652.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/a5c071fcb9c88c1cd203ace11157c45b6b336784/originals/film-coverage-10141-20261127/src-wd-q971652.png",
+        "sha256": "44b34487ea8b66615c0fb29e4b9bc629a9a84246849982363e3866e63456ccae",
+        "bytes": 2590149,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "30ff12619f16d3b31ceea30568ba0f20fec63c2f12037b69e2b1feab56ec31ff",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1980年代英国乡间路旁，一辆停稳的旧式救护车旁，两名穿便服的成年男子并肩望向开阔前路，带着疲惫又释然的旅行气氛。",
+      "actualPrompt": "Create one original cinematic photographic British bittersweet road-comedy content-reference frame in the late 1980s. Beside a fully parked older unbranded cream ambulance on a quiet country lay-by, TWO FULLY CLOTHED ADULT male travelers stand together looking toward a winding open road. One is a tall dark-haired man around forty wearing a rumpled plain jacket and trousers; the other is a younger adult around thirty in a loose sweater and jeans. They appear a little tired yet relieved and quietly amused. Original fictional faces, no recognizable actors, no visible illness or distress. Broad green fields, low hedges and a cloudy pale sky, soft cool natural light with a little warmth on their faces, understated 1980s British film grain, wide eye-level 1.85:1 composition. The ambulance has no readable markings, numbers or logo. No theft action, emergency, medical procedure, injuries, text, captions, poster or collage. An AI content-reference concept from an official licensed synopsis, not an actual film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://tv.apple.com/us/movie/hawks/umc.cmc.4dax1iujteqis39555azt8jaa",
+          "basis": "授权发行页确认Robert Ellis Miller作品及两名病人离开医院乘救护车踏上旅途；具体乡间停靠构图为推断。"
+        }
+      ],
+      "adaptationNote": "首条是与本片无关的红外天空摄影模板。根据Apple TV授权简介两名病人离开医院驾驶救护车旅行的内容构思；不呈现病痛、医疗处置或盗车过程。片库1988与平台地区发行1989不同，按导演与演员确认同片，明确非首镜。"
     },
     {
       "wid": "the-cure-lullaby-1989",
