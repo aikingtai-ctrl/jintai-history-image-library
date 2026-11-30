@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 76,
+  "generated": 82,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -1737,6 +1737,110 @@
       "adaptationNote": "按该作品首条可核对画面描述生成；未证实为影片开场首镜，因此明确标注非首镜。未沿用通用设备风格模板。"
     },
     {
+      "wid": "src-wd-q117600689",
+      "title": "Miyama Kyoto Prefecture（2023年德国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q117600689.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/e8f17d8a50c2c3820516e09d383d869404a2dc85/originals/film-coverage-10141-20261127/src-wd-q117600689.png",
+        "sha256": "f66ac16eaa002d5d3d8f8ea4d6a221340bff75bb7f21a75c5fc66feacfe8f841",
+        "bytes": 3523827,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9356755d324d593c7148b93c6995a9dbc113e3071d18276c302dfc4ebccb88a7",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "京都北部美山村落，穿普通劳动衣的成年村民沿乡间小路走过茅草屋与菜地，林山和秋叶环绕，安静日常的纪录片环境。",
+      "actualPrompt": "Create one original cinematic photographic documentary-environment content-reference frame of Miyama village in the wooded mountains north of Kyoto, Japan. Two fully clothed ADULT villagers in ordinary practical work jackets and long trousers walk calmly along a narrow country lane between modest traditional thatched-roof houses and a small vegetable plot. Dense forested hills and a few russet autumn leaves behind the village, soft overcast daylight, muted green, ochre and gray, unhurried observational atmosphere, realistic contemporary rural Japan textures. Wide eye-level 1.85:1 photograph, natural documentary camera feel, original fictional people and location interpretation. No posed tourism advertising, readable signs, recognizable documentary subjects, logos, text, captions, poster or collage. A film-content concept from a distributor synopsis, not an authentic documentary frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.realfictionfilme.de/miyama-kyoto-prefecture.html",
+          "basis": "发行方确认Rainer Komers作品及京都北部美山村社群、四季日常主题。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。根据Real Fiction发行方关于美山村社群与四季日常的简介作环境内容构思，村屋、行人和构图均为推断；区分2022制作与2023德国发行，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q117800447",
+      "title": "De Facto（2023年奥地利电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q117800447.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/e8f17d8a50c2c3820516e09d383d869404a2dc85/originals/film-coverage-10141-20261127/src-wd-q117800447.png",
+        "sha256": "e20c15c950ef5160139eb6bae5ff25019bb145d3a5551095e133c08b19c00eaf",
+        "bytes": 2055573,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0fd614a6bca11bed625c9cf737fcbb1f4bc20fd73c61b9e408d117ee7715a474",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "稀疏开放式亭廊内，一名成年男子坐在反光玻璃桌边面对画外，桌面倒影、背景树木和固定中景构成冷静的独白场景。",
+      "actualPrompt": "Create one original cinematic photographic minimalist experimental-film content-reference frame. ONE fully clothed ADULT middle-aged man with an original fictional face sits alone at a plain reflective glass table in a sparse open-sided pavilion. He wears an ordinary neutral gray jacket over a plain shirt and looks toward an unseen off-camera listener, hands resting calmly on the table. His reflection is clearly visible on the dark glass surface. Soft distant trees beyond the simple pavilion columns, diffused daylight, restrained gray and green colors, chilly contemplative stillness, static frontal medium-wide 1.85:1 composition, realistic contemporary art-cinema texture. Only one person in this frame; no split screen, no second figure or interviewer. No reenacted crime, violence, injuries, emblems, readable text, logos, captions, poster or collage. A scene-concept reference based on a distributor description, not a genuine film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://w.sixpackfilm.com/en/catalogue/2968/",
+          "basis": "发行方介绍稀疏开放环境、桌面倒影、分别剪辑的两名演员独白；未称具体首镜。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据sixpackfilm官方简介中两名演员被剪辑分开、分别坐在反光桌边独白的场景构思，单幅只呈现一名原创成年人物，不把两人画成同场对话，不呈现独白中暴力内容，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q118414983",
+      "title": "Squaring the Circle (The Story of Hipgnosis)（2023年英国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q118414983.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/e8f17d8a50c2c3820516e09d383d869404a2dc85/originals/film-coverage-10141-20261127/src-wd-q118414983.png",
+        "sha256": "69500f9f7cef49e3862209dbd9bfbcf649d06f449f34e9a41b0e679cc325a9a7",
+        "bytes": 2707388,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "1ebc2bf89d1730bf7a7e09d636c5c41d24b20a09a870aa1a7818a9272aa7a908",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "1970年代伦敦唱片设计工作室，两名成年原创设计师在铺满纸样和摄影样张的桌边讨论，胶片相机与裁纸工具体现模拟时代的创作。",
+      "actualPrompt": "Create one original cinematic photographic music-design documentary content-reference image in a modest London graphic-design studio in the 1970s. TWO fully clothed ADULT male designers around thirty with original fictional faces lean over a broad wooden worktable discussing a large blank square paper mockup and a few original abstract photographic contact sheets. A plain analog film camera, ruler, cutting mat and rolled paper sit nearby. Shelves of unmarked records, tall side window and worn walls evoke an analog creative workshop, warm natural daylight, subdued brown, cream and faded blue, tactile real materials, cinematic documentary photograph with gentle film grain, wide eye-level 1.85:1 composition. No existing album artwork, band portraits, readable writing, recognizable artists, copyrighted album logos, text, captions, poster or collage. An AI content concept inspired by an official documentary synopsis, not an authentic film frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://releasing.dogwoof.com/squaring-the-circle",
+          "basis": "发行方确认Anton Corbijn纪录片主题为Storm Thorgerson与Aubrey Powell领导的Hipgnosis设计工作室。"
+        },
+        {
+          "url": "https://www.bmg.com/news/bmg-documentary-film-spotlights-rock-design-studio-hipgnosis",
+          "basis": "制片发行关联方BMG确认影片与唱片视觉设计主题。"
+        }
+      ],
+      "adaptationNote": "首条是环境模板。依据Dogwoof和BMG官方简介中Hipgnosis设计工作室和唱片封面创作的内容构思；不复制具体唱片封面、Logo或真实艺术家面孔，具体工作桌与构图为推断，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q118601400",
+      "title": "Jackie The Wolf（2023年德国电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q118601400.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/e8f17d8a50c2c3820516e09d383d869404a2dc85/originals/film-coverage-10141-20261127/src-wd-q118601400.png",
+        "sha256": "d79b0efeae9ae33c89e22d66186e45f16ba642e10210fe9a1b2cc68969b3a8fb",
+        "bytes": 2215709,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "10153c479e8448060f86b58c45ac76395f70d23bed456cf5f122f0e42ae61811",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "2018年巴黎圣日耳曼一间明亮公寓，一位衣着端庄的成年白发老妇坐在窗边扶手椅上，转向画外家人交谈，书架与夏日绿树烘托家庭纪录片氛围。",
+      "actualPrompt": "Create one original cinematic photographic family-documentary environment content-reference frame. In a bright comfortable apartment in Saint-Germain, Paris, in summer 2018, ONE fully clothed elderly ADULT woman in her seventies with short silver hair sits in a simple armchair beside a tall window. She wears an elegant modest pale long-sleeved blouse and dark trousers, turns slightly toward an unseen family member off-camera, and speaks with a thoughtful composed expression. An original fictional face, not a likeness of a real documentary subject. Soft green summer leaves outside, bookshelves, ordinary framed abstract artwork and gentle domestic details, warm natural daylight, cream and faded blue palette, intimate quiet observational photograph, medium-wide eye-level 1.85:1 composition. No medical or self-harm scene, dangerous objects, pills, distress, death, readable text, logos, captions, poster or collage. A domestic content concept from an official film synopsis, not a genuine documentary frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.dejavu-film.de/aktuelle-filme/jackie-the-wolf/",
+          "basis": "发行方确认Tuki Jencquel作品、2018年巴黎Saint-Germain公寓中的母亲与儿子拍摄的家庭对话。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。依据发行方简介的巴黎公寓、74岁母亲与儿子之间家庭对话作日常环境内容构思；不呈现任何自伤行为、工具或方法，不宣称真实人物肖像或首镜。"
+    },
+    {
       "wid": "src-wd-q1366508",
       "title": "看得見看不見",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1366508.jpg",
@@ -2684,6 +2788,35 @@
       "adaptationNote": "首条为通用摄影模板。核对为2015年Valérie Donzelli的Marguerite & Julien；根据戛纳官方简介中的庄园与逃离情节作非亲密的环境内容改编，全部人物成年、取消性和亲密关系描绘，明确非首镜。"
     },
     {
+      "wid": "src-wd-q19819121",
+      "title": "Drei Eier im Glas（2015年奥地利电影）",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19819121.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/e8f17d8a50c2c3820516e09d383d869404a2dc85/originals/film-coverage-10141-20261127/src-wd-q19819121.png",
+        "sha256": "d6337a64f6e1aa9634e6947e06e2a664d033c51e044b0bfd3f5d6bd98f03f75e",
+        "bytes": 2284018,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "9d0cd2e2ed053bdb2d50c0e1d4e5c46c9f61c1e45bf977b01eb5620a27e34034",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "现代维也纳朴素音乐教室，三名成年中年男子穿便服并排站立练萨克斯，乐器金属反光与各自拘谨神情带有温和荒诞喜剧感。",
+      "actualPrompt": "Create one original cinematic photographic Austrian absurdist-comedy content-reference frame in a modest Vienna music classroom around 2015. THREE FULLY CLOTHED ADULT middle-aged men stand in an uneven row practicing ordinary brass saxophones: one in a plain orange shirt, one in a dark buttoned shirt and one in a simple patterned cardigan. They have original fictional faces and slightly awkward earnest expressions, no recognizable actors. Plain pale walls, a few empty music stands with blank sheets and old wooden chairs, soft window light glinting on curved brass, restrained cream, brown and golden color palette, gentle deadpan humor, natural European independent-film photographic texture, wide eye-level 1.85:1 composition. No readable notation, instrument brands, text, logos, captions, poster or collage. An AI content concept from official film synopses, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://filminstitut.at/wp-content/uploads/2026/05/Taetigkeitsbericht-2015.pdf",
+          "basis": "奥地利电影学院2015年度官方报告：三名中年男子在萨克斯课上结识，导演Antonin Svoboda。"
+        },
+        {
+          "url": "https://www.austrianfilms.com/film/drei_eier_im_glas",
+          "basis": "Austrian Films确认2015年导演、片名及音乐教师等人物身份。"
+        }
+      ],
+      "adaptationNote": "首条只有环境模板。根据奥地利电影学院2015年官方报告三名处于中年危机的男子在萨克斯课结识的剧情构思，原创人物、具体教室与站位为推断，明确非首镜。"
+    },
+    {
       "wid": "src-wd-q19826654",
       "title": "时空急转弯3",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q19826654.jpg",
@@ -2863,6 +2996,31 @@
         }
       ],
       "adaptationNote": "保留首条可见画面的录音棚、长发浓须音乐人、合成器和圆形柔光灯构图；原描述将人物标作尼克·凯夫，身份不可靠，因此不使用该人名。本图非已核实的原片首镜。"
+    },
+    {
+      "wid": "src-wd-q28123463",
+      "title": "深海逃脫",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q28123463.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/e8f17d8a50c2c3820516e09d383d869404a2dc85/originals/film-coverage-10141-20261127/src-wd-q28123463.png",
+        "sha256": "df4bae47211ae1e0f4918acb3da05c32cfa843dfd61be4cda40d580e78255f87",
+        "bytes": 2167030,
+        "width": 1920,
+        "height": 819,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "e0cc291d0c6b5b8617e80c7d3e0de68cc6a399428cd808d24b1b52caa8c25fc4",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "深海潜水工作舱的紧凑内部，四名明确成年潜水员穿完整工作衣坐在舱壁长凳上，管线、压力表和冷色工作灯表现封闭空间。",
+      "actualPrompt": "Create one original cinematic photographic underwater-workplace thriller environment content-reference frame. Inside a compact cylindrical steel deep-sea diving work chamber, FOUR FULLY CLOTHED ADULT MALE professional divers around thirty to fifty sit quietly on narrow wall benches in complete dark practical diving undersuits. Their original fictional faces show concentration, not injury or distress. Closed diving helmets rest securely in holders, orderly pipes and unmarked round pressure gauges line the curved walls, a sealed round hatch in the background. Cool blue-green work lamps mixed with a small warm practical lamp, cramped but believable industrial geometry, subtle condensation and worn metal textures, modern British thriller photographic realism, wide eye-level 2.35:1 composition. No flooding, suffocation, dangerous procedure, exposed skin, readable gauge labels, brand logos, captions, poster or collage. A film-synopsis-inspired AI environment concept, not an actual movie frame or verified opening shot.\n\nCorrection/edit prompt: Edit this cinematic deep-sea diving chamber image. Keep exactly four divers and the existing seated composition, equipment, lighting, full protective work clothing, round hatch and photographic style. Correct the two female-presenting divers (front left and middle right) into clearly ADULT MALE professional divers around thirty to forty with original fictional masculine faces and short practical hair, so all FOUR people are ADULT MEN. Keep the two existing male divers and all background details as close as possible. Keep everyone calm and fully clothed. No recognizable actors, injuries, text, captions, logos or watermarks. This is an AI film-content reference, not a real frame.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://filmsandfestivals.britishcouncil.org/projects/pressure",
+          "basis": "英国文化协会官方数据库确认2015年Ron Scalpello作品及四名被困的深海潜水员。"
+        }
+      ],
+      "adaptationNote": "首条仅为建筑环境模板。根据英国文化协会确认的2015年Ron Scalpello作品和四名深海潜水员被困的内容，构思平静无伤害的舱内环境；具体服装机位与设备排列为推断，非首镜。 发布前经内置imagegen编辑，将第一版不符的两名女性角色修正为成年男性，四名男性潜水员的修正版v2经查看后发布；首版仅留档不发布。"
     },
     {
       "wid": "src-wd-q28925840",
