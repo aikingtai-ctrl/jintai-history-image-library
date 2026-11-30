@@ -2,7 +2,7 @@
   "fixedScopeWorks": 10141,
   "scopeRevision": "b58616b8990a50aba2766810e46e84ccf7e21c8f",
   "recovered": 56,
-  "generated": 47,
+  "generated": 51,
   "assets": [
     {
       "wid": "src-wd-q105443659",
@@ -2297,6 +2297,31 @@
       "adaptationNote": "首条为沙漠长焦模板，无可核实首镜。根据官方发行简介的古罗马与埃及宫廷喜剧情节创作原创人物，完整穿衣，明确非首镜。"
     },
     {
+      "wid": "src-wd-q1674807",
+      "title": "儍兵嬉春",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674807.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1674807.png",
+        "sha256": "3489d0e3979001e3eff3bd2348b2535d200ac63189116f207a37fa2b2963df02",
+        "bytes": 2709952,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "0c4d4aad40f979975897a7c1a94234a185b6c9f7268e7cdf8e1d3d3df233a076",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "二十世纪初沙漠军营内，两名新加入法国外籍军团的成年英国男子穿朴素浅色军服，提着旧行李站在土墙拱门前，成年军士困惑地打量他们。",
+      "actualPrompt": "Create one original cinematic photographic desert-camp comedy content-reference scene around 1906. Two fully clothed ADULT British new recruits, a tall earnest man in his twenties and a shorter practical middle-aged companion, stand awkwardly inside the shaded archway of a simple French Foreign Legion desert fort, wearing modest pale-khaki tunics, trousers, boots and plain white kepi caps. Each carries a small battered suitcase. A fully clothed adult sergeant in a slightly darker plain tunic studies them with a puzzled raised eyebrow, hands resting at his sides. Sunlit sandy courtyard beyond, rough pale adobe walls, a water barrel and a neatly coiled rope, muted warm sand and cool shade, natural 1960s color-film grain, eye-level medium-wide 1.85:1 composition, gentle original comedy. Original fictional faces, no famous actors, ethnic caricatures, battle, weapons drawn, readable insignia, text, captions, logos, poster or collage. An AI content concept, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://www.acmi.net.au/works/92986--follow-that-camel/",
+          "basis": "ACMI确认1967年Gerald Thomas作品，1906年遭诬陷的Bertram West与随从到非洲加入外籍军团"
+        }
+      ],
+      "adaptationNote": "首条是通用亚热带火车模板；依据ACMI馆藏简介中1906年英国男子与随从加入外籍军团的情节构思，明确非首镜，避免民族刻板人物造型和战斗。"
+    },
+    {
       "wid": "src-wd-q1674812",
       "title": "烏龍城殲霸戰",
       "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1674812.jpg",
@@ -2320,6 +2345,81 @@
         }
       ],
       "adaptationNote": "首条是通用移轴术语，依据官方播放简介的水管工被误认警长情节作内容构思；资料年份有1965/1966发行差异，不改库中年份，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1691545",
+      "title": "義氣雄風",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1691545.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1691545.png",
+        "sha256": "bd90ff0d6b6403efc80f382ef75c8d01def8e0717559c5f2008b433c998f7f53",
+        "bytes": 2769466,
+        "width": 1931,
+        "height": 814,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "6a419e26919b2140fe1b0672b3e696e57ac57da4ca96580c6d9894f847bce05c",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "蒙大拿牧场黄昏，一老一少两名成年牛仔并肩骑马沿木围栏慢行，远处牛群与开阔山地，沉静而有旅途感。",
+      "actualPrompt": "Create one original cinematic photographic Western content-reference frame. At a Montana cattle ranch in the late nineteenth century, two fully clothed ADULT cowboys, one weathered man around fifty and one younger man in his late twenties, ride calm horses side by side at a slow walk along a long timber fence. They wear plain felt hats, faded wool or cotton shirts, dusty waistcoats, trousers and practical boots; the older man has a muted brown coat, the younger a blue-gray shirt. Small cattle silhouettes graze in distant open pasture beneath low rugged mountains. Warm late-afternoon sun and cool blue mountain shadows, expansive muted ochre grass, natural early-1970s color 35mm film texture, eye-level wide 2.35:1 composition, quiet companionship and uncertainty. Original fictional faces, no recognizable actors. No robbery, weapons drawn, confrontation, injuries, dead bodies, readable text, captions, logos, poster or collage. AI content concept based on a film synopsis, not an authentic frame or verified opening shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/54172-WILD-ROVERS",
+          "basis": "AFI确认1971年Blake Edwards作品，蒙大拿Buckman牧场工作的Ross和Frank牛仔伙伴"
+        }
+      ],
+      "adaptationNote": "首条是通用红外巨云模板，依据AFI中蒙大拿牧场两名牛仔伙伴的内容构思，省略伤亡和抢劫，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1698632",
+      "title": "给总统的吻",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1698632.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1698632.png",
+        "sha256": "462e5fe180eed05a82bba695740b62b99e9a1027bd6b7df27a4c01a1cd859cfa",
+        "bytes": 2604357,
+        "width": 1706,
+        "height": 922,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "980232ab42359978e2eda5c80202263a25e09d02039fe5d14d763611ecddebe9",
+      "referenceLabel": "AI内容参考图（非首镜）",
+      "scene": "六十年代白宫风格办公室，成年女总统穿端庄深色套装坐在书桌后审阅无字文件，穿西装的丈夫在旁扶着椅背，略显无所适从。",
+      "actualPrompt": "Create one original cinematic photographic political-domestic comedy content-reference scene set in the early 1960s. A fictional fully clothed middle-aged ADULT woman president in a modest tailored charcoal skirt suit and pale blouse sits behind a substantial wooden desk in a bright White House-style oval office, calmly reviewing blank papers. Beside the desk her fully clothed adult husband in a gray business suit, white shirt and narrow tie rests one hand on the back of a visitor chair, looking mildly unsure of what to do. They have distinct original fictional faces and warm restrained comic expressions. Tall curtains, an old desk telephone, simple shaded lamp and tasteful period furniture, soft window daylight, elegant monochrome 1960s 35mm photographic grain, medium-wide 1.85:1 landscape composition. No real politicians, recognizable actors, readable documents, seals, slogans, logos, captions, poster or collage. AI content concept, not an authentic movie still or a verified first shot.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/18609-KISSES-FOR-MY-PRESIDENT",
+          "basis": "AFI确认1964年Curtis Bernhardt作品，虚构女总统Leslie McCloud与丈夫Thad的家庭及角色错位喜剧"
+        }
+      ],
+      "adaptationNote": "首条为通用70毫米器材模板；依据AFI的女总统与丈夫角色变化的喜剧情节构思，不使用真实政治人物，明确非首镜。"
+    },
+    {
+      "wid": "src-wd-q1713546",
+      "title": "少年邦纳",
+      "preview": "film-ai/firstshot-coverage10141-20261127/src-wd-q1713546.jpg",
+      "png": {
+        "url": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/ba92050ff816efbbb7f08396e07b74f0e9ae7f01/originals/film-coverage-10141-20261127/src-wd-q1713546.png",
+        "sha256": "c32d1882fd2b960f1f78a3a8c6afc833c6348a320403562a90ea58f06f4ee087",
+        "bytes": 2901995,
+        "width": 1932,
+        "height": 814,
+        "fullGETVerified": true
+      },
+      "jpgSHA256": "7329a26e6240829a9c29535d98cfaf24e6e43bc9bb04b5345a8589bb4bdbcc8b",
+      "referenceLabel": "开场段落 AI 参考图（非原片帧）",
+      "scene": "黑白牛仔竞技场，成年骑手被公牛甩离鞍背的瞬间，宽阔沙地与远方围栏形成远景，表现开场回忆中的竞技失利；无受伤细节。",
+      "actualPrompt": "Create one original black-and-white cinematic rodeo memory reference frame. In a dusty American rodeo arena around 1970, a fully clothed ADULT professional cowboy in a plain felt hat, long-sleeved denim shirt, jeans, boots and leather riding chaps is briefly airborne just above and to the side of a powerful bucking bull, as in a normal sporting dismount. His body is balanced with arms spread, no injury or impact shown. The bull is healthy, its legs and muscular body anatomically coherent; no sharp implements. A low wooden fence and small distant spectator silhouettes define the broad arena. High-contrast monochrome 35mm grain, bright dry dust, a fleeting frozen memory quality, medium-distant wide 2.35:1 landscape composition with plenty of surrounding arena. Original fictional adult rider, no actor likeness. No wounds, blood, trampling, text, credits, logos, captions, poster or collage. AI interpretation of a documented opening-memory sequence, not an authentic movie frame or an exact first-frame reconstruction.",
+      "method": "built-in image_gen",
+      "sourceEvidence": [
+        {
+          "url": "https://catalog.afi.com/Film/54545-JUNIOR-BONNER",
+          "basis": "AFI HISTORY明确开场字幕段有黑白回忆，JR在竞技场被Sunshine公牛甩下；精确机位和第一帧未确认"
+        }
+      ],
+      "adaptationNote": "原首条为通用摄影模板；AFI明确记述开场字幕下含黑白回忆，JR被Sunshine公牛甩下。依这一开场段落创作原创骑手与构图，不声称准确复原第一帧，省略受伤细节。"
     },
     {
       "wid": "src-wd-q21877685",
