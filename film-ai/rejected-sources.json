@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T03:32:49.827939+08:00",
+  "updated_at": "2026-12-01T10:09:34.699328+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -7198,6 +7198,657 @@
       "sha256": "62e5a4f73e6b7f4ae162191492faa9d8cc952ddf89414f5b745b103babae548a",
       "reason": "男女床畔阅读虽可能是家庭戏，但无女神认定或可核独立剧情。",
       "evidence": "第六十五批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-af6173bd2b783c0b",
+      "src": "film-ai/src-af6173bd2b783c0b.jpg",
+      "sha256": "2088fcf2983b49ae2784b9fcb56e56cd85aa3289eb3dd25254825a9e7888953e",
+      "reason": "客厅吹管乐器的男子与女子缺骆驼或城镇冲突锚点，不能核为第二剧情场。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b00910e88f4ddbc5",
+      "src": "film-ai/src-b00910e88f4ddbc5.jpg",
+      "sha256": "1694f4fa6029af91e01d012c2cb2999a5f5eca765e28c4c4fba053b0e619f611",
+      "reason": "图中陆军钢盔与 CAPT. 字样军服不对应英海军舰桥与片中舰员，疑别片战争图。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b00da10d5e4113c7",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-hillbilly-elegy-2020-gpt.webp",
+      "sha256": "4cfc796fc191f1d10897afdcfdae20c68a574d4341909cec3c5b61e48ad43ec4",
+      "reason": "孤身背包女性在山间路旁，不能核为男主返乡或其家人具体事件。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b00da10d5e4113c7",
+      "src": "film-ai/src-b00da10d5e4113c7.jpg",
+      "sha256": "0c22c2850958f482813d83d28474aa68031e75c19f19837e2dcb8282c1b9dc9d",
+      "reason": "年长女性院外近照或似外婆，但缺可核 Mamaw 身份与剧情事件。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b00ebbe2757514d1",
+      "src": "film-ai/src-b00ebbe2757514d1.jpg",
+      "sha256": "58491a0a3c6ff1077d9fc620724519a89e30118eb15d794e05e013019323693f",
+      "reason": "墓园里缠布怪物画面缺 Mora/Luna 或 AFI 所载具体城堡事件锚点。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b0155611d73de330",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-b0155611d73de330.webp",
+      "sha256": "12a1eef2ced1e9cfc780d80d3cfd8783498af9aac033b75156a9e22bb1f310e8",
+      "reason": "原字节 SHA `12a1eef2...1f310e8` 与 `avatar-2009` 图2相同；同片来源不得重复建卡。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b0155611d73de330",
+      "src": "film-ai/src-b0155611d73de330.jpg",
+      "sha256": "4711e52890c4baa0482165a7fe919ed05fbb33c263e6d6bfa08aa0cfe012b6e3",
+      "reason": "驾驶装甲装备的男子可能对应 Pandora 人类阵营，但须并入 canonical `avatar-2009` 后再核人物与场次。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b0203823bdc81237",
+      "src": "film-ai/src-b0203823bdc81237.jpg",
+      "sha256": "49a7cf7568d863c249555e4ab3a26aeb023b1c7d7ef1a2eaa2b3a75e848e920c",
+      "reason": "霓虹 DRUGS 招牌与现代都市雨街无父子、乡镇或犯罪团伙锚点，疑串片氛围图。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b055402fbc3a1580",
+      "src": "film-ai/src-b055402fbc3a1580.jpg",
+      "sha256": "104213f397c908bbb119d893eb7746b368e24e0f8a9501a140796310f464761c",
+      "reason": "窗栅边女子单人侧影缺报社、写作或 Amal 关系，无法认定为第二独立场景。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b0bb2a6dc3c4e315",
+      "src": "film-ai/src-b0bb2a6dc3c4e315.jpg",
+      "sha256": "89e17a40ef2b5e6ebd6bbd2cfc381e37479f0755df3f34f50279098afd48e723",
+      "reason": "女子在彩窗旁阅读乐谱缺 Swan/Winslow/Phoenix 或场馆锚点，人物身份未核。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b0c015209e334a20",
+      "src": "film-ai/src-b0c015209e334a20.jpg",
+      "sha256": "81c4ce85bb4f40742fdd081363cb81e43010e627302f928f678fea5a7c0f5e7f",
+      "reason": "军官在车内后视镜里独处，与片方限定山堡 24 小时叙事关系不明。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b17f14c1e0ec882a",
+      "src": "film-ai/src-b17f14c1e0ec882a.jpg",
+      "sha256": "797882c1326deea828943606e5c736f7fc2221959ef26973269d0dcc33931332",
+      "reason": "夜间大宅外观无 Blanche、继承人调查或绑架事件，可作为地点线索但不能确认第二剧情。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b1cfdb495cc75548",
+      "src": "film-ai/src-b1cfdb495cc75548.jpg",
+      "sha256": "29a8891571fbdc43afa76aa7dc6ba0db32b6792d1e20ea7209c791feb4b22f28",
+      "reason": "草坡抬巨大十字架的宗教队伍未获 Criterion 片情锚定，不能认作 Lucien 另一事件。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b2c1d46926979400",
+      "src": "film-ai/src-b2c1d46926979400.jpg",
+      "sha256": "87fde3e4f1b43f5213f39ace5f0d1298be7f6d5010a8b7a1cbdade8983158b6a",
+      "reason": "相框里的女性脸与男性倒影无可核 Juliet/父亲身份，也未构成第二具体调查场。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b2f47b73f4d395cc",
+      "src": "film-ai/src-b2f47b73f4d395cc.jpg",
+      "sha256": "62992acb7e61bbd367fc5b88c27c121691ea9217d1c023dfa16ead7a8b3e78f8",
+      "reason": "现代新郎新娘婚礼亲吻与已婚孕妇离家公路故事不符，疑串片。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b427a9e714c136c7",
+      "src": "film-ai/src-b427a9e714c136c7.jpg",
+      "sha256": "73f1f3456fc0c7aa97eb77e43e285e319d1ea06ba612b82c27a67938642b2b60",
+      "reason": "另一张仅为树林里一排合影，虽可似营员，但与图1同是重聚群像，缺独立事件。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b43ee4c4fce5751c",
+      "src": "film-ai/src-b43ee4c4fce5751c.jpg",
+      "sha256": "58fbd1150a6a44236b68f5abe9060e91725d613248312bd8d71176fd77185719",
+      "reason": "教堂宴会里白衬衫男子和来宾没有可辨 Arvin、传教士或具体危机。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b450399216cbfa56",
+      "src": "film-ai/src-b450399216cbfa56.jpg",
+      "sha256": "08d70cc000620092da3bf3e622c3618bb14a965fa5ea80e21581327bd474b23c",
+      "reason": "拳手靠沙袋的第二张仍是同一拳馆主题，缺调查新事件或已核 Hawk 身份，语义上过近。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b47c804bf6e73c43",
+      "src": "film-ai/src-b47c804bf6e73c43.jpg",
+      "sha256": "4c7f706c668f489d45a514eb8342df3307f18b1096279eca170fed0bbdfad58c",
+      "reason": "中世纪旅人俯瞰山谷，与 Gotham 超级英雄时代、地点及角色完全不合，疑串片。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b487e8aa5e1e4007",
+      "src": "film-ai/src-b487e8aa5e1e4007.jpg",
+      "sha256": "a54ff8229e01dbcc672200a39478f13df7bf48ec7cb77cf1af3b94f2d800e349",
+      "reason": "现代保险箱走廊中的两人缺 Bond、Largo、潜水或导弹行动锚点。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b4eb7aff8001673e",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-b4eb7aff8001673e.webp",
+      "sha256": "fe86065c97dc6844090315aea5b60332db50bc3daaa4464024addc692aafca56",
+      "reason": "青年持地图在山林中虽像冒险队，但发行表不足以确认人物与具体影片。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b4eb7aff8001673e",
+      "src": "film-ai/src-b4eb7aff8001673e.jpg",
+      "sha256": "6a09a7e98634ec81b990e11ae63fd2c62f4f57370b61b9b3c41c09b70190d44a",
+      "reason": "巨型狼脸叠在五人远足画面上是海报式拼合，不是一张独立剧情静帧。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b55c86d68bd4ac10",
+      "src": "film-ai/src-b55c86d68bd4ac10.jpg",
+      "sha256": "acbbddce10c309733d39e2a0ac22804b93b09c9e9f15daeb1ddd5b23705d4301",
+      "reason": "女子在餐厅独坐缺豪宅、邻居或谋杀线，不能确认另一影片场面。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b565246483e5870e",
+      "src": "film-ai/src-b565246483e5870e.jpg",
+      "sha256": "103c45e8b2f9135f3cd996a7e5e127eccd43fe047c96edbdf2458b9998a3891a",
+      "reason": "年轻男子牵男孩在林间行走虽似逃亡，却与图1成年男子面貌不一致，无法确认 Harry/Gary 身份。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b58eb192807a2c52",
+      "src": "film-ai/src-b58eb192807a2c52.jpg",
+      "sha256": "c5ba42eb25ef8e35077e0d114019dd5586fecfa05e5a253072b89d6ada73edfc",
+      "reason": "阴暗石厅人群未见可辨 Wallace、战役或审判事件，难以确认第二独立叙事。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b59c095c7fa4cebd",
+      "src": "film-ai/src-b59c095c7fa4cebd.jpg",
+      "sha256": "a7e4546a6160af6705b7c740a761d36d365862c6239462f804f366fbb2fd4032",
+      "reason": "黑白旧式手术台画面虽似赛博实验，但年代造型与 1993 彩色影片不稳，人物身份也未核。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b5c857fe97e1da15",
+      "src": "film-ai/src-b5c857fe97e1da15.jpg",
+      "sha256": "b911c622c1c493d197816aa230fb764ffc7273ff5d76b4d0da253420cd462957",
+      "reason": "游客渡轮靠岸只有城市水岸，缺主角、狂欢节或可核电影场次。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b5d467016ccba3e5",
+      "src": "film-ai/src-b5d467016ccba3e5.jpg",
+      "sha256": "fb3695efb0a8264ce06c6b78233fc3116a8e89269c38b8909790b84d459220aa",
+      "reason": "现代东亚男子三人办公室对话与 Bogart/Scott 美国黑色片演员及年代不合，疑串片。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b64a45d785d13fde",
+      "src": "film-ai/decks/film-src-b64a45d785d13fde.webp",
+      "sha256": "f27f6acfd4566a7b75cfb5f2f1d24a6d19cbfd5393222cc5684a9f92639958da",
+      "reason": "彩色舞台投影与包扎身体表演可似实验短片，但未能核定为该片具体表演。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b64a45d785d13fde",
+      "src": "film-ai/src-b64a45d785d13fde.jpg",
+      "sha256": "5ac3c4ff18add219350317f0d9a1c98623f6d758751685e1aaf7d63c141300e6",
+      "reason": "昏暗桌球人物组合缺片中可辨表演或来源静帧核对，不能作已审第二图。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b66bcf3dbaca9ab3",
+      "src": "film-ai/src-b66bcf3dbaca9ab3.jpg",
+      "sha256": "76e16977d37c54b4df58940aac1bbb65fb88ef9c2227aaf90de1be00acd13b7e",
+      "reason": "男子与小女孩在游乐园同行或是回忆，但片方所述对象为成年女子，不能核第二场。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b7138fbc1caac9bf",
+      "src": "film-ai/quality-reviewed/src-b7138fbc1caac9bf.png",
+      "sha256": "697d927e9ba105f3afe3d5d4d3e38fa8050e8b564db542c9848a75318cfa920a",
+      "reason": "华人婚宴图吻合影片主题，但须先并入 `the-wedding-banquet-1993` 后再核图，不得建第二影片卡。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b7138fbc1caac9bf",
+      "src": "film-ai/src-b7138fbc1caac9bf.jpg",
+      "sha256": "b633fba5370af21ddc388ab0b1321b515752086268b162cb9a09dd102806fb1b",
+      "reason": "户外蓝衣男子摆武术手势，与 AFI 所述假婚礼与家庭宴席剧情无关，疑串片。",
+      "evidence": "第六十六批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b7d64f960950a46b",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-b7d64f960950a46b.webp",
+      "sha256": "ff831fa5eb0d261da8bece20f8720b3828ebfdd88953f29b77a5ebd069adeb48",
+      "reason": "监狱走廊图与已准入 a-prophet-2009 图 1 原字节 SHA 完全相同，不得重复上架。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b7d64f960950a46b",
+      "src": "film-ai/src-b7d64f960950a46b.jpg",
+      "sha256": "d19584aef693f070ce6fc8a43f843b124dc8d67df0e853271fbb2cb0a09f652b",
+      "reason": "监狱庭院图场面不同，但须在规范片目下复核人物与叙事后再考虑。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b857e618839dd63f",
+      "src": "film-ai/src-b857e618839dd63f.jpg",
+      "sha256": "d35cab738a5e80b5199f6439d6561753ff3d7b49ffd230b7a155266fb6f9e4b0",
+      "reason": "黑白街道结伴青年缺可辨 Peter/Thomas 或与纳粹冲突事件，无法核为第二具体场面。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b88744b9c6b5a69b",
+      "src": "film-ai/src-b88744b9c6b5a69b.jpg",
+      "sha256": "5200059100a620f09449ab94bd5edb0b05859b1b8713f83dc6ab97af45782cb8",
+      "reason": "热带花园里男子与女子交谈，缺可核 R.J./Alyssa 身份或调查行动。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b8c67d6ff773400b",
+      "src": "film-ai/src-b8c67d6ff773400b.jpg",
+      "sha256": "89f12198456c4d9fe15d482472d21d60541d874726e1c12ef993c43e3e92eda7",
+      "reason": "枪与钥匙散落地板没有 Carla 或灵体事件锚点，不足以作为独立第二剧照。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b921c25ab4df6eee",
+      "src": "film-ai/src-b921c25ab4df6eee.jpg",
+      "sha256": "6a6c3360794bf66dd67fa6248e0083359e82a1f1a4d45b5c3490036f86c5791f",
+      "reason": "另一张仅老人冬装近照，与图 1 同是冰钓场语义，缺第二事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b95d8eeb8d486633",
+      "src": "film-ai/src-b95d8eeb8d486633.jpg",
+      "sha256": "b6b9ea6474c2c3e7d7331676b8378c7f99eb1f143069c6081262f2f6e1cb2dea",
+      "reason": "白人男子办公室桌前独坐，人物、城市和 1983 港片叙事均不符，疑串片。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b983fd33b81b2115",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-b983fd33b81b2115.webp",
+      "sha256": "8476b60a09e8e1463605387a1c4a1da19bba545eb367572f6955d1a6d5dd9456",
+      "reason": "晨昏草原同行虽接近内布拉斯加垦殖背景，却无可辨 Ántonia/Jim 或原片画面来源。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b983fd33b81b2115",
+      "src": "film-ai/src-b983fd33b81b2115.jpg",
+      "sha256": "84ab1958bea99e5b0159d52876185a35ac9493459bc5f62d7e1b78d7f8745e3f",
+      "reason": "黑白家庭门廊图与电视片彩色画面口径不稳，也无可核演员或事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b99cbf5c9b74d85d",
+      "src": "film-ai/src-b99cbf5c9b74d85d.jpg",
+      "sha256": "014cccf07b64f540838ca9bbb7d34fcdeef95003c4387260846829e9c754e252",
+      "reason": "彩色工业夕阳空镜与该黑白少女片视觉格式和主线不合。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b9aba6646a2af797",
+      "src": "film-ai/src-b9aba6646a2af797.jpg",
+      "sha256": "767f848cad90ef7b18d5b9a21f12ecab7f487b4c1d658cb4e0a138a8ee35a90a",
+      "reason": "白背心男子与两人街行缺可核家族成员及独立事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b9cfa72d2dc7c3c6",
+      "src": "film-ai/src-b9cfa72d2dc7c3c6.jpg",
+      "sha256": "5a979f5c22a8b1dfa00818c57307ec96a08568233728e311a8f9e64fb46e760e",
+      "reason": "东亚西服男子在烛光走廊，与英式 1968 Hammer 驱魔片角色造型不符。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-b9d7e40ab9e6a265",
+      "src": "film-ai/src-b9d7e40ab9e6a265.jpg",
+      "sha256": "f906b6d486bd1b78e84ad6e413686995b4974fae462f36bdc519077ca453560c",
+      "reason": "办公室窗后的金发女子与警官未核具体角色和第二场事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ba7eb8b2d57a303a",
+      "src": "film-ai/src-ba7eb8b2d57a303a.jpg",
+      "sha256": "9fa39c60cae4bd9fa4ce43686b17b777606dd1c651f2e427f5219c18909fb4b4",
+      "reason": "舰桥内黑人水兵近照虽可似舰员，但人物身份与具体护航事件未核。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bab07375d4f1f3d4",
+      "src": "film-ai/src-bab07375d4f1f3d4.jpg",
+      "sha256": "b425b8fbcdb3523d1d280707654bc0f1b79c5303d8997e81bb9c939b2b843956",
+      "reason": "现代数码电子战地图和像素红绿界面明显晚于 1972 年影像时代，疑串片。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bad9e10189fde8d2",
+      "src": "film-ai/src-bad9e10189fde8d2.jpg",
+      "sha256": "50170826a3e6898bda88e651c9c9c95e582e66fdf8345bc4c7210ce413e5e88d",
+      "reason": "另一张仍为餐馆中年轻女子，缺不同事件锚点，语义上与图 1 过近。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bb2c1c162a8ebaf6",
+      "src": "film-ai/src-bb2c1c162a8ebaf6.jpg",
+      "sha256": "31d7c9b49e01c7a07c8aff2c68578a3f2dac02bf32d0896308a6bd0e318f0f5f",
+      "reason": "户外皮草金发女郎未见公寓、盲女或娃娃，形象与 Susy 主线不符。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bb47f4ed19b49b2c",
+      "src": "film-ai/src-bb47f4ed19b49b2c.jpg",
+      "sha256": "12dff81680b64fb145e9865101cbb21efdb3242d0f03b022314bb655f34254b7",
+      "reason": "电话旁金发女子和商业招牌不具爱尔兰乡间/作家幻觉锚点，疑串片。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bba1545c99d0fd31",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-bba1545c99d0fd31.webp",
+      "sha256": "2722aa10e0f396fc0fb42b4d5713a28f5f62b942509fdaa38344b5e4d50870b5",
+      "reason": "铸钟图与已准入 andrei-rublev-1966 图 2 原字节 SHA 完全相同。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bba1545c99d0fd31",
+      "src": "film-ai/src-bba1545c99d0fd31.jpg",
+      "sha256": "feecfdebc43a558ca083667402a889dd9c139e0dd1f6b018d253b61ec9528e71",
+      "reason": "修士与白马村庄图有中世纪俄国意象，但须在规范片目下核角色和事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bbadd0125af99e91",
+      "src": "film-ai/src-bbadd0125af99e91.jpg",
+      "sha256": "aec3b77b5d0b152a05533d30c6e0e161a077267549114a15ab753e0475f68d0f",
+      "reason": "单独女子与相框缺可核 Karuna 身份或独立剧情事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bc55bc68bbb7b8f6",
+      "src": "film-ai/src-bc55bc68bbb7b8f6.jpg",
+      "sha256": "7959c2582894db0146fc4f716258c2a9f8c810488209660af8a525ce2c06a8a4",
+      "reason": "另一张为羊皮纸风格片名字卡，无人物或事件，不能充作第二剧照。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bc6df268f2f31cf6",
+      "src": "film-ai/src-bc6df268f2f31cf6.jpg",
+      "sha256": "57568b8d325a317a53217a9c5530fcdd4e0baa83df00eea12f3b1eef6f72fd79",
+      "reason": "居家女子独处无法核为片中 Emilia/Anna 或具体事件。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bce09a18142b6aa4",
+      "src": "film-ai/src-bce09a18142b6aa4.jpg",
+      "sha256": "a8391a1c51c75c9397ccf8fbb082d53248440aaee02029353ee5e59a07d8e4de",
+      "reason": "金发胡须欧裔男子抱婴，与白景瑞华语言情片人物及造型不符。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bd33991d8531834f",
+      "src": "film-ai/decks/film-src-bd33991d8531834f.webp",
+      "sha256": "91f88e3b90abdbef7afc0538f4baebf1ccfa3989fcb276f2ca2eada362578e25",
+      "reason": "空雨街与睡袋没有被记录的真实少年，也无可核片中拍摄地点，暂不能视为纪录片镜头。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bd33991d8531834f",
+      "src": "film-ai/src-bd33991d8531834f.jpg",
+      "sha256": "ebf33d221e084ccd71c14c3c1be63723edb4952fbcc067cd5db6f87fafe86577",
+      "reason": "精心打光的青年情侣时尚近照与该纪录片街头跟拍质感、人物身份不符。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bd501959e7945fc7",
+      "src": "film-ai/src-bd501959e7945fc7.jpg",
+      "sha256": "341bd17c996423dfb2528dbf33f2059e1ece32608be2508e9a2b7ef7b1bdd7b2",
+      "reason": "图 2 为导演 Vittorio De Sica 片场宣传肖像及文字标牌，非片中剧情剧照。",
+      "evidence": "第六十七批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bd62f13a97777e46",
+      "src": "film-ai/src-bd62f13a97777e46.jpg",
+      "sha256": "317756326e7fd47c8e1216e51359f5ad9be090aa281cb6288a3f93684698bd17",
+      "reason": "仅年长警员与年轻男子在走廊，未核父女搭档或具体案件，不能证明第二场次。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bd9d2cd86b4a03c3",
+      "src": "film-ai/src-bd9d2cd86b4a03c3.jpg",
+      "sha256": "9f55b68e4da58e6b25f2d4fea51221f4576dde009ce1125ff7e8107c2ed77a40",
+      "reason": "纯黑背景的发光恐龙模型与影片巨人、滚球人物情境不符，疑串片。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bda71dc5832c9e49",
+      "src": "film-ai/src-bda71dc5832c9e49.jpg",
+      "sha256": "d69cf1efabca6e9e27cd44b7638d833861a0acff63c0587a76e2a4be4873ae03",
+      "reason": "古典走廊中的男女缺寄宿学校或失踪事件锚点，待核身份。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bdb46c1d25235e31",
+      "src": "film-ai/src-bdb46c1d25235e31.jpg",
+      "sha256": "9aaf9b2bcd96d31498459e92eddda027377587c6a68c658eb77c144d74029c80",
+      "reason": "户外穿舞衣女子缺具体训练或角色身份，尚不能算独立剧情场景。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bdd6c2a3f899113f",
+      "src": "film-ai/src-bdd6c2a3f899113f.jpg",
+      "sha256": "afdbf424f4ffbf6d9a5326d30eaf74ba05273b1455a93e3621ee8f1e67db0cf5",
+      "reason": "东亚男子戴中山装式帽的特写，与美国 1939 年黑帮角色、服装明显不符。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bdde87ce679af62d",
+      "src": "film-ai/src-bdde87ce679af62d.jpg",
+      "sha256": "df2ad1b1c44ca00bce1bf7fec98163e5465d78db36383c8605ac81c84ec98d94",
+      "reason": "只有复古报纸标题，没有可见人物或动作，不是可独立呈现的剧情剧照。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be1ebd09c61a0884",
+      "src": "film-ai/src-be1ebd09c61a0884.jpg",
+      "sha256": "07b9c56aaacb84df11412bf15177b4d64f9a8321a8f941513ce7c11eb75c4585",
+      "reason": "红毯演员宣传活动照片并非影片故事场景。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be2b67bb1bc6f16b",
+      "src": "film-ai/shots/YS-20261028-src-be2b67bb1bc6f16b-01.webp",
+      "sha256": "3ac63f83b8abe63a96efa08968b68fb6d950d21decf369f10c5a9b51aa14006a",
+      "reason": "海滩三人未核为片目人物，且缺影片冲突事件。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be2b67bb1bc6f16b",
+      "src": "film-ai/src-be2b67bb1bc6f16b.jpg",
+      "sha256": "5443ea8d95f9bc72541c3a618c6a9f77949d7a9c326823c4e65f0a7fde208cf3",
+      "reason": "另一张仍是三人在海滩奔跑，角色未核、语义与图 1 接近。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be35a5fa6e288019",
+      "src": "film-ai/src-be35a5fa6e288019.jpg",
+      "sha256": "67d30de04846f5f70268e401d140ab04e85e4c28d0aa01f3d4dfd810515f8acf",
+      "reason": "日文诗句墙面与人影可属实验段落，但没有可核独立场次。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be6ad3e338d4f67a",
+      "src": "film-ai/src-be6ad3e338d4f67a.jpg",
+      "sha256": "95ee1c7ee11831c654a79cbdb10d7e5f64fa7faf8923cd42d941b31200e5a556",
+      "reason": "室内中年人与少年对坐可似其中亲情线，但角色和具体故事线未核。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be7a0ecee67f27ce",
+      "src": "film-ai/src-be7a0ecee67f27ce.jpg",
+      "sha256": "0dfd9556c5be16bb698f9d7a697212fe597ef92d326d08e2e90a7574470c8749",
+      "reason": "成年男子穿礼服立于储物柜旁，缺可辨人物与超能力事件。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be8e7c8aa1aca056",
+      "src": "film-ai/src-be8e7c8aa1aca056.jpg",
+      "sha256": "d3b0af81d280bdfd6f18a232893098b2387638ab8c40d14a9aa168a4fdd71efd",
+      "reason": "空旷铁路站场仅孤身男子，没有换手创伤或可辨 Orlac。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be9a6ab9e4db5419",
+      "src": "film-ai/quality-reviewed/src-be9a6ab9e4db5419.png",
+      "sha256": "5ce8f7c333ac0865a0f556ea703944bdc1c3f274ac5bf5a2e21505116dbcfbe0",
+      "reason": "洛杉矶夜街多人群像过于普通，缺可核撞车、歧视冲突或角色身份。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be9a6ab9e4db5419",
+      "src": "film-ai/src-be9a6ab9e4db5419.jpg",
+      "sha256": "aef55f0124ec1150f53cf2a0257ff28b39603fe5c59256a2da76bf5b881d7bb4",
+      "reason": "演员与摄像机旁人员查看剧本的片场花絮，非故事内剧照。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-be9b3855f8789ad7",
+      "src": "film-ai/src-be9b3855f8789ad7.jpg",
+      "sha256": "a932a98e8820cb32f43388c4e93126e52a70eed85e87501e7fd9c2efebc47880",
+      "reason": "黑白女子靠墙神态可能对应诗性叙事，但角色、独立事件待核。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-beb6d6f5ff5668d7",
+      "src": "film-ai/src-beb6d6f5ff5668d7.jpg",
+      "sha256": "b3f25453fc665a34cc6dec41c8fadb0b0386706abb8ab62ec9c038b094e7b0e8",
+      "reason": "现代海边日落剪影无战士、魔法或片中地貌，疑串片。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bef4e84367ac5e0b",
+      "src": "film-ai/src-bef4e84367ac5e0b.jpg",
+      "sha256": "839a05e9dc8377b04fc549fbb01087af99b15d59114195d394cd1c5b9d3728ba",
+      "reason": "白底黑白牛仔歌手肖像是人物宣传画式特写，缺故事动作与空间。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf06b6afefdf9bac",
+      "src": "film-ai/src-bf06b6afefdf9bac.jpg",
+      "sha256": "cbcb8e91618ef83dcb0cd955bc1de1c276623904c9d20ed14e4d27817ba58f16",
+      "reason": "蓝幕前军官装男子身份和故事段落未核，不能确认独立剧照。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf06d186ce19de6f",
+      "src": "film-ai/src-bf06d186ce19de6f.jpg",
+      "sha256": "44f77abbc1aaca57905abbab2385f55bd612c8deb6c0e5c9fa3628b82e10e4f4",
+      "reason": "中年男子向女子门前送花，与三名青少年逃课冒险不符，疑串片。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf0e877df66ada1b",
+      "src": "film-ai/src-bf0e877df66ada1b.jpg",
+      "sha256": "f71357c3f4677af52af0fd75a3ece58cc7ccec623fd176b66d85c93645d500b7",
+      "reason": "现代紫光夜店舞台独唱造型与 1985 年街头叙事的年代、地点不符。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf2628a81f8e5e48",
+      "src": "film-ai/src-bf2628a81f8e5e48.jpg",
+      "sha256": "afd226c32d586f364e92089983034ce9beb3cec82ca217de4ffaa5c2f681189b",
+      "reason": "无人霓虹拱门几何景观属于跨六片重复模板，完全没有玩具或托儿所。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf26905438ec80e6",
+      "src": "film-ai/src-bf26905438ec80e6.jpg",
+      "sha256": "d0850367578626a8be9bcd3ec60e513e587552119ea112adb98752c0503969c5",
+      "reason": "无人霓虹拱门几何景观属于跨六片重复模板，没有老宅、湖或恐怖事件。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf26cabfd8a096dd",
+      "src": "film-ai/src-bf26cabfd8a096dd.jpg",
+      "sha256": "919a16fcafec918c102173084a0c623b635efbbbe1e2e93444d91e2a8e8c8df4",
+      "reason": "高饱和彩色霓虹拱门模板与该黑白纪录短片的题材和影像格式皆相悖。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf2d94f7c7e63309",
+      "src": "film-ai/src-bf2d94f7c7e63309.jpg",
+      "sha256": "c877479c972e02b874a394c1823bcd199f7a163850c79fc9e5381e4d7c742b2b",
+      "reason": "无人霓虹拱门模板没有东北巴西村庄或居民。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf33dace9d6411c5",
+      "src": "film-ai/src-bf33dace9d6411c5.jpg",
+      "sha256": "e6ec50cc574abeba54d53e40c1505db3e3bacf43de95a45033ccceede60dbaab",
+      "reason": "无人霓虹拱门模板没有该小镇或三类角色。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf36cc85255d5a1f",
+      "src": "film-ai/src-bf36cc85255d5a1f.jpg",
+      "sha256": "00161a43bae7335091ab4b877cbfbbed50b38913bac1514d7596adae8e899117",
+      "reason": "无人霓虹拱门模板与影片现实主义人物、地域皆冲突。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf5335130713a03b",
+      "src": "film-ai/src-bf5335130713a03b.jpg",
+      "sha256": "8cca6a2ba778d0efdce8a134852d5f69182b417281ed13923a856bf849c9e2aa",
+      "reason": "南亚年轻恋人合照与老年西班牙寡妇及独居剧情相悖，明显串片。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bf95baac03b46582",
+      "src": "film-ai/src-bf95baac03b46582.jpg",
+      "sha256": "2a0e4918585916cec6dc7494dd37d18f4d9f470adbd2a245f8bbdbcae117a68f",
+      "reason": "黑白敞篷车合照虽有人与人偶样形体，但本片为彩色，不能核为有效场面。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-bfeaeaaa04ac9ad1",
+      "src": "film-ai/src-bfeaeaaa04ac9ad1.jpg",
+      "sha256": "4cc2f2a23c2898555ce673ccbbd2e3cd6a678c979239f877165f69b7a511e610",
+      "reason": "猎豹母幼动物画面可能属于演化蒙太奇，但无 Lucy 或可核场次。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c04f2bfbc775b249",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-c04f2bfbc775b249.webp",
+      "sha256": "7bc858a6480ce06b747335646faaf7f1450780b4fc566626f08538e0aaf5affb",
+      "reason": "Hypatia 天文桌图与已准入 agora-2009 图 1 原字节 SHA 完全相同，不得重复上架。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c04f2bfbc775b249",
+      "src": "film-ai/src-c04f2bfbc775b249.jpg",
+      "sha256": "bb2325aa3c913c212a8ccda9dcf72dabf86f44c420c63d2eb47a2dca6d33f95e",
+      "reason": "亚历山大庭院场面不同，但只可在规范片 agora-2009 下核人物、来源和独立性。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c088f91f87dcee5f",
+      "src": "film-ai/src-c088f91f87dcee5f.jpg",
+      "sha256": "02c19b346c640e8ae8a52f073af4c5d0818de4d71dc015d6d642c101a70373ee",
+      "reason": "双人骑马穿山景过于普通，无可辨角色或具体军队行动。",
+      "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
