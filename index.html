@@ -1079,8 +1079,8 @@ function syncChipUI(){
   if($('kindSel')) $('kindSel').value=f.kind||'';
   updateAdvBadge();
 }
-function histPreview(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return '';return histOriginalInfo(id)?.preview||window.JINTAI_AI_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]?.preview||'';}
-function histThumb(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return '';const info=histOriginalInfo(id);return info?.thumb||info?.preview||window.JINTAI_AI_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]?.preview||histPreview(id);}
+function histPreview(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return '';const info=histOriginalInfo(id);return info?info.preview||info.thumb||'':window.JINTAI_AI_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]?.preview||'';}
+function histThumb(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return '';const info=histOriginalInfo(id);return info?info.thumb||info.preview||'':window.JINTAI_AI_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]?.preview||'';}
 function histOriginalInfo(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;const gpt=window.JINTAI_GPT_IMAGES?.[id];if(gpt)return gpt;const selectedSha=window.JINTAI_GPT_2000_SELECTED_EXTERNAL_SHA?.[id];if(selectedSha){for(const candidate of [window.JINTAI_BROWSER_IMAGES?.[id],window.JINTAI_PEOPLE_IMAGES?.[id],window.JINTAI_ARCH_GPT_IMAGES?.[id]])if(candidate?.sha256===selectedSha)return candidate;return null;}const arch=window.JINTAI_ARCH_GPT_IMAGES?.[id];if(arch)return arch;return window.JINTAI_QINHAN_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_ARCH_GPT_IMAGES?.[id]||window.JINTAI_BROWSER_IMAGES?.[id]||window.JINTAI_SPECIAL_IMAGES?.[id]||window.JINTAI_MYTH_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_MINGUO_FOLK16_IMAGES?.[id]||window.JINTAI_PAGE26_IMAGES?.[id]||window.JINTAI_PAGE25_IMAGES?.[id]||window.JINTAI_PAGE24_IMAGES?.[id]||window.JINTAI_PAGE23_IMAGES?.[id]||window.JINTAI_PAGE22_IMAGES?.[id]||window.JINTAI_PAGE21_IMAGES?.[id]||window.JINTAI_PAGE20_IMAGES?.[id]||window.JINTAI_PAGE19_IMAGES?.[id]||window.JINTAI_QING_IMAGES?.[id]||window.JINTAI_GPT_IMAGES?.[id]||window.JINTAI_YUANMING_IMAGES?.[id]||window.JINTAI_SOUTHERN_SONG_IMAGES?.[id]||window.JINTAI_SONG_IMAGES?.[id]||(window.JINTAI_XIONGNU_VISUAL_ACCEPTED===true?window.JINTAI_XIONGNU_IMAGES?.[id]:null)||window.JINTAI_PEOPLE_IMAGES?.[id]||null;}
 function histMuseumCopy(id){
   const info=histOriginalInfo(id);
@@ -1101,7 +1101,6 @@ function histSouthernSongAlternativeKind(id){return /_gpt_image_/.test(histSouth
 function openHistOriginal(r){if(window.JINTAI_GPT_2000_CORRECTIONS?.[r.id]?.action==='metadata_hold')return;
   const info=histOriginalInfo(r.id);
   if(!info){openHistLightbox(r);return;}
-  if(info===window.JINTAI_QINHAN_IMAGES?.[r.id]){openHistLightbox(r);return;}
   const tab=window.open('about:blank','_blank');
   if(!tab){alert('浏览器阻止弹出原图，请允许弹出窗口后重试。');return;}
   tab.opener=null;
