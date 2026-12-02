@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T12:49:12.382833+08:00",
+  "updated_at": "2026-12-02T15:03:57.511363+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -8073,6 +8073,209 @@
       "sha256": "b66987d1e13792c2df8132855ca83774f6e170589d6cbd83cfb1832081beecb6",
       "reason": "孤身牛仔站在阴雨旧街和节日群像视觉风格差异过大，未核其身份或第二情节。",
       "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c87311395640b0c2",
+      "src": "film-ai/decks/film-src-c87311395640b0c2.webp",
+      "sha256": "f85407a07c73f30b260fa0a70123e500c353b2edc2a8667b3b5ccf118c67a0f0",
+      "reason": "孤身少年面对乡野水塘，仅地域气氛，未核为Stephen或具体幻象段落。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c87a3fd795dd5bdd",
+      "src": "film-ai/src-c87a3fd795dd5bdd.jpg",
+      "sha256": "33f3596cad0548e91b5c68e89370df9337d8d8eb6c899510f91cd4e7a31c52f1",
+      "reason": "仍为同一类厨房双女对话，缺可核第二场的动作与地点差异，防语义近重。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c8d2cdffffc24dbe",
+      "src": "film-ai/decks/film-src-c8d2cdffffc24dbe.webp",
+      "sha256": "ea4b2998c942f26f25e8c5120b788f8cd041acb2999743ca682d893feb118a99",
+      "reason": "独坐纽约公寓餐桌的女子与Tina处境相合，但看不出身份或独立事件。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c8d2cdffffc24dbe",
+      "src": "film-ai/src-c8d2cdffffc24dbe.jpg",
+      "sha256": "36da6bcb238838d1ec23d38ea3707c27f7f4b0c561729a7db687998399aa7fa1",
+      "reason": "走廊电话旁男女与家庭/情事语境仅泛相合，不能辨认三名人物或具体场次。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c96c072b90720ca3",
+      "src": "film-ai/src-c96c072b90720ca3.jpg",
+      "sha256": "dcd137468e5cced4f01de0e14ad389e5ec83461136b85ecd353101061d350cda",
+      "reason": "现代发型和场景中的彩色女性大特写无战时语境、双重身份或可核人物，疑串片。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c971d5e8f9095685",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-nocturne-2020-gpt.webp",
+      "sha256": "e1eec1a7d11c48eb8a51f2f6d2d855983a225eec267dd7ecfe88d979ddd36a4b",
+      "reason": "空音乐厅两架钢琴只表职业环境，无角色或独立事件。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c9c27b534a1f5b26",
+      "src": "film-ai/src-c9c27b534a1f5b26.jpg",
+      "sha256": "6598303a9fddd72503c7b9162ac1b03c0349f568d6086d6a05ff24c4516ca9bb",
+      "reason": "男子室内肖像可能是Josh，却无可核演员身份或剧情动作，不能充作第二场。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ca4b017d0630f56e",
+      "src": "film-ai/src-ca4b017d0630f56e.jpg",
+      "sha256": "930fef3c11e665e2ea2e3a6ba53c71a0d3a66aa13fffc2af976ffba6aa1eba02",
+      "reason": "栅栏旁背影男子缺Swede、杀手或可核事件，虽黑色片氛围相合仍待核。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ca4d94c7a2702a9a",
+      "src": "film-ai/src-ca4d94c7a2702a9a.jpg",
+      "sha256": "e5606de01169810dc8a60726b9c6d37dbc47f92475fb5ebbfce408e0813c6e15",
+      "reason": "仍是四人在同一类公园约会，画面动作不足以证明独立段落，防语义近重。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ca8fc108d2fd3f4a",
+      "src": "film-ai/src-ca8fc108d2fd3f4a.jpg",
+      "sha256": "fca0771a1c63413709e007225edd5a6da16030c5e76f3ed9865768340339d686",
+      "reason": "女子卧室独坐仅情绪肖像，未核为前妻或另一独立事件。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ca9d303c60127834",
+      "src": "film-ai/quality-reviewed/src-ca9d303c60127834.png",
+      "sha256": "d59f6ff8c99c051f422587f68d73e3c117581ec03b5ec4ebcd00d9c7afab0d15",
+      "reason": "粉笔勾线黑舞台符合本片，但来源ID是已准入规范片别名，仅可转规范片比对，不能另建卡。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ca9d303c60127834",
+      "src": "film-ai/src-ca9d303c60127834.jpg",
+      "sha256": "18230fc4c660a6d64a334c6ff6b24165c41ffdb7cfb14a77bc9fe69a1a01cecd",
+      "reason": "华丽实景室内肖像与本片无墙、粉笔勾线的舞台形式相矛盾，疑串片。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-caa8c097d1e7873e",
+      "src": "film-ai/src-caa8c097d1e7873e.jpg",
+      "sha256": "7365cf39eef0148dee027e643c3fa643d308283a7f7e2445e131c2fd7c459e34",
+      "reason": "独自打电话女子可能是Isabel，但人物身份与独立事件未能由此图核实。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cac64a4bc8542a7f",
+      "src": "film-ai/decks/film-src-cac64a4bc8542a7f.webp",
+      "sha256": "ae3d9e7a5d29b12eb9ea2e9077d992a5dc5f7bae2037b5ecd4bbbe455a0a1721",
+      "reason": "黑白手部摆弄分格盒，与馆藏明确的彩色制式、写信寄铅笔核心动作不符。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cac64a4bc8542a7f",
+      "src": "film-ai/src-cac64a4bc8542a7f.jpg",
+      "sha256": "2e4d78a216668c87774f2056887e9afe9f06d389ed46c5cea2ba7f9b6496a979",
+      "reason": "彩色手写稿可对应开端写字，但没有铅笔入信封、邮寄或人物身份；不足以核为片目图。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cb78562fdef2978a",
+      "src": "film-ai/src-cb78562fdef2978a.jpg",
+      "sha256": "fc422b9a8995e2997fc14179b4b5f4ce55e4d267b8d04259c16fb758496d8897",
+      "reason": "雨水中的年轻男子近景可能是Tommy，但缺可见墓地/Jason或可核身份。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cbc046585c06e819",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-the-banker-2020-gpt.webp",
+      "sha256": "c4a50e967f004adb772661f17d38624b582dd8b63344c2044ee3f1b3fb09ec6d",
+      "reason": "空办公室地图和档案符合住房交易主题，但无核心人物、业务动作或可核地点。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cbc046585c06e819",
+      "src": "film-ai/src-cbc046585c06e819.jpg",
+      "sha256": "b21e6a82a7316c6868e1c5bfa68836397db5ff5a40ff727788fe0b21c57998af",
+      "reason": "两名白人握手或可涉及白人代言人Matt，却无两位核心企业家及身份锚点。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cbcaf6d59d04fa9b",
+      "src": "film-ai/src-cbcaf6d59d04fa9b.jpg",
+      "sha256": "3b963befd9276dbb961b7de079e946b3f2bd64b74ad99928aeb4a7724704e382",
+      "reason": "黑白旧式女明星肖像与AFI所列1993年彩色制式及酒店喜剧情境明显冲突。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cbffcd8e89536eb5",
+      "src": "film-ai/src-cbffcd8e89536eb5.jpg",
+      "sha256": "13b072ccaae927f1491c5ea5c6559365431dafbf1f793c82de97598a075036af",
+      "reason": "黑白老电影式双男教师画面与本片彩色年代制式相冲突，疑串片。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cc209786d75e8a07",
+      "src": "film-ai/src-cc209786d75e8a07.jpg",
+      "sha256": "1e80516b619a27ba07cf97d7ffd13bb078ec73af7a27e64fad2e1ccb7fd8730a",
+      "reason": "单独亚洲女子模糊肖像缺影片人物、战争明信片或法语乡村语境，疑串片。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cd032b41ef12ff95",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-cd032b41ef12ff95.webp",
+      "sha256": "c85ca82b8b5061e06f86a1bfd8df1c2dbf63bbdfad30870811274dabe385e8a1",
+      "reason": "SHA-256与规范片已准入图1完全相同，来源ID再上架会重复。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cd032b41ef12ff95",
+      "src": "film-ai/src-cd032b41ef12ff95.jpg",
+      "sha256": "5318e07dc86b272155108cadd3ee1f195c00c37f892c10064af6c5a3c6280e0b",
+      "reason": "夜间喷泉缺时装屋、模特、凶手或谋杀动作，不能只凭色彩氛围判为第二场。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cd139305858c1903",
+      "src": "film-ai/src-cd139305858c1903.jpg",
+      "sha256": "d69929fc9462d28cb46dbdc887c082839614d7f9d0a842e808222dde1d47fe67",
+      "reason": "涂鸦屋里青年独坐可为街头帮派成员，但人物与围困动作未核。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cd43f0114d087ebd",
+      "src": "film-ai/shots/YS-20261028-src-cd43f0114d087ebd-01.webp",
+      "sha256": "833efb3c589b9c2992583374192466215cf1802b48c1bb5159ede55864f7cdd1",
+      "reason": "雾湖栈道独立人影只呼应中文片名，人物身份、拍摄地点与电影段落未核。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cd43f0114d087ebd",
+      "src": "film-ai/src-cd43f0114d087ebd.jpg",
+      "sha256": "82010204aa2c37596569ab3e8ef8689791926bb3e516cc476dfbd371f0dd8282",
+      "reason": "湖畔年轻女子肖像未核为王祖贤/徐淑媛或影片镜头，且英文/希伯来文片名串译待更正。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cd7517652a266b90",
+      "src": "film-ai/src-cd7517652a266b90.jpg",
+      "sha256": "d18746fad39c8f9fdac91926972e2e5d55135fabb42a4f170eb4b04c765058c1",
+      "reason": "两名深衣男子在昏暗画廊谈话，只具十九世纪氛围，未核角色身份。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cda42b31971f0f07",
+      "src": "film-ai/src-cda42b31971f0f07.jpg",
+      "sha256": "335a5f39133a68348ca8070ea7f31c2bec92dc4721fc0d32726a34ab56fe6a30",
+      "reason": "明亮现代办公室男女交谈与公寓恶魔恐怖片主地点和动作不符，疑串片。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cdb900babf6d8055",
+      "src": "film-ai/src-cdb900babf6d8055.jpg",
+      "sha256": "3d140e0a00d910eecc4cd726f1375b652bae9a98ed75a7f1b18a8286b6a2f568",
+      "reason": "彩色西装男子对麦克风讲话，与1956年黑白孟加拉故事人物和制式冲突。",
+      "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
