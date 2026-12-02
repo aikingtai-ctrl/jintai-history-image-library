@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head>
+<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="中国历史文化图库唯美电影专区，严选十大银幕美学谱系共三千部真实佳片，提供五色色彩指纹、摄影指导档案与九千条净版镜头提示词。">
@@ -34,29 +34,52 @@ const lockDom=()=>{
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',lockDom);
 else lockDom();
 })();</script>
-<style>
+<style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
+
 /* Hallmark · gallery-ivory-aesthetic3000 | floor | sloplint-clean */
-:root {
-  --bg: #f8f6f1;
-  --surface: #fffdf9;
-  --surface-muted: #f0ece3;
-  --surface-warm: #e6dfd2;
-  --ink: #1c1a17;
-  --muted: #5c574e;
-  --line: #d8d0c3;
-  --line-strong: #b8ac99;
-  --accent: #7d2820;
-  --accent-hover: #621e17;
-  --accent-ink: #fbf9f4;
-  --tag-bg: #f3ebe4;
-  --tag-ink: #6a2119;
-  --code-bg: #efe9df;
-  --shadow-modal: 0 20px 52px rgba(28, 26, 23, 0.24);
-  --backdrop: rgba(24, 21, 18, 0.72);
-  --err: #993c2c;
-  --font-serif: "Noto Serif SC", "Songti SC", "Source Han Serif SC", Georgia, serif;
-  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+:root{
+
+  --bg:#FAFAF7;
+
+  --surface:var(--surface);
+
+  --surface-muted:#FAFAF7;
+
+  --surface-warm:#FAFAF7;
+
+  --ink:#1A1A18;
+
+  --muted:var(--muted);
+
+  --line:#E7E4DD;
+
+  --line-strong:#E7E4DD;
+
+  --accent:#C8402A;
+
+  --accent-hover:#C8402A;
+
+  --accent-ink:var(--surface);
+
+  --tag-bg:#FAFAF7;
+
+  --tag-ink:#C8402A;
+
+  --code-bg:#FAFAF7;
+
+  --shadow-modal:none;
+
+  --backdrop:rgba(26,26,24,.48);
+
+  --err:#C8402A;
+
+  --font-serif:"Noto Serif SC", serif;
+
+  --font-sans:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  --font-mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --paper:#FAFAF7;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { background: var(--bg); color: var(--ink); overflow-x: clip; }
@@ -97,7 +120,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   font-size: 13px;
   font-weight: 600;
   padding: 4px 8px;
-  border-radius: 4px;
+  border-radius:2px;
   background: var(--tag-bg);
   color: var(--tag-ink);
   border: 1px solid var(--line);
@@ -144,7 +167,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   font-size: 16px;
   font-family: var(--font-sans);
   border: 1px solid var(--line-strong);
-  border-radius: 6px;
+  border-radius:2px;
   background: var(--surface);
   color: var(--ink);
 }
@@ -154,7 +177,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   font-size: 15px;
   font-family: var(--font-sans);
   border: 1px solid var(--line-strong);
-  border-radius: 6px;
+  border-radius:2px;
   background: var(--surface);
   color: var(--ink);
 }
@@ -164,7 +187,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   font-size: 15px;
   font-weight: 600;
   font-family: var(--font-sans);
-  border-radius: 6px;
+  border-radius:2px;
   border: 1px solid var(--line-strong);
   background: transparent;
   color: var(--ink);
@@ -183,7 +206,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
 .tab-btn {
   min-height: 36px;
   padding: 8px 12px;
-  border-radius: 999px;
+  border-radius:2px;
   border: 1px solid var(--line-strong);
   background: var(--surface);
   color: var(--ink);
@@ -206,7 +229,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   padding: 12px 16px;
   background: var(--surface-muted);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
   font-size: 15px;
   color: var(--muted);
 }
@@ -239,7 +262,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius:2px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -281,7 +304,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   top: 12px;
   left: 12px;
   padding: 4px 8px;
-  border-radius: 4px;
+  border-radius:2px;
   background: var(--ink);
   color: var(--accent-ink);
   font-size: 12px;
@@ -292,7 +315,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   top: 12px;
   right: 12px;
   padding: 4px 8px;
-  border-radius: 4px;
+  border-radius:2px;
   background: var(--surface);
   color: var(--ink);
   border: 1px solid var(--line);
@@ -320,7 +343,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
 .tag {
   font-size: 12.5px;
   padding: 4px 8px;
-  border-radius: 4px;
+  border-radius:2px;
   background: var(--tag-bg);
   color: var(--tag-ink);
   font-weight: 600;
@@ -374,7 +397,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   font-size: 13.5px;
   font-weight: 600;
   font-family: var(--font-sans);
-  border-radius: 5px;
+  border-radius:2px;
   border: 1px solid var(--line-strong);
   background: transparent;
   color: var(--ink);
@@ -422,7 +445,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   font-size: 14px;
   font-family: var(--font-sans);
   border: 1px solid var(--line-strong);
-  border-radius: 5px;
+  border-radius:2px;
   background: var(--surface);
   color: var(--ink);
   text-align: center;
@@ -444,8 +467,8 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   max-height: 90vh;
   overflow-y: auto;
   background: var(--surface);
-  border-radius: 10px;
-  box-shadow: var(--shadow-modal);
+  border-radius:2px;
+  box-shadow:none;
   padding: 24px;
 }
 .modal-head {
@@ -469,7 +492,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   max-height: 400px;
   object-fit: contain;
   background: var(--surface-muted);
-  border-radius: 6px;
+  border-radius:2px;
   margin-top: 16px;
   display: block;
 }
@@ -484,7 +507,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   align-items: center;
   gap: 8px;
   padding: 4px 8px;
-  border-radius: 5px;
+  border-radius:2px;
   border: 1px solid var(--line);
   background: var(--surface-muted);
   font-size: 13px;
@@ -492,7 +515,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
 .pal-dot {
   width: 14px;
   height: 14px;
-  border-radius: 3px;
+  border-radius:2px;
   border: 1px solid var(--line-strong);
 }
 .shot-item {
@@ -500,7 +523,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   padding: 16px;
   background: var(--code-bg);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
 }
 .shot-top {
   display: flex;
@@ -521,13 +544,13 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   padding: 32px 24px;
   background: var(--surface);
   border: 2px solid var(--accent);
-  border-radius: 8px;
+  border-radius:2px;
   text-align: center;
 }
 .jt-lock-title { font-family: var(--font-serif); font-size: 24px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
 .jt-lock-sub { font-size: 15px; color: var(--muted); margin-bottom: 20px; }
 .jt-lock-form { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.jt-lock-form input { min-height: 44px; padding: 8px 16px; font-size: 16px; border: 1px solid var(--line-strong); border-radius: 6px; }
+.jt-lock-form input { min-height: 44px; padding: 8px 16px; font-size: 16px; border: 1px solid var(--line-strong); border-radius:2px; }
 .jt-lock-err { font-size: 14.5px; color: var(--err); min-height: 24px; margin-top: 12px; }
 @media (max-width: 1080px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -539,6 +562,16 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 改版覆盖层 2026-12-02：衬线标题 / 纸白底 / 极简页头 */
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3,.brand strong{font-family:"Noto Serif SC",serif;font-weight:400}
+h1{font-weight:300}
+.meta,.kpi,.result-bar,.pager,.dlg-meta,.card-foot{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:var(--ink)}
+a:hover{color:var(--accent)}
+header.top,.topbar{border-bottom:1px solid var(--line)}
+
 </style>
 </head>
 <body>
