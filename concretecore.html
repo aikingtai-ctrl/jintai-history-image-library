@@ -155,7 +155,8 @@ button, input, select { font-family: var(--font-sans); }
   cursor: zoom-in;
 }
 .item-img-link { display: block; }
-.thumb { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; }
+.thumb { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px; }
+.thumb .item-img { height: 100%; object-fit: cover; }
 .modal[hidden] { display: none; }
 .modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-start; justify-content: center; padding: 32px 16px; }
 .modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.65); }
