@@ -1,14 +1,39 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
+<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>查看图片原文件</title>
-<style>
+<style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
+:root{
+  --paper:#FAFAF7;
+  --ink:#1A1A18;
+  --muted:var(--muted);
+  --line:#E7E4DD;
+  --surface:var(--surface);
+  --accent:#C8402A;
+  --font-serif:"Noto Serif SC", serif;
+  --font-sans:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
 body{margin:0;background:#111;color:#eee;font:16px system-ui,sans-serif}
 header{padding:12px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-a{color:#e6ba65}
+a{color:var(--accent)}
 img{display:block;max-width:100%;height:auto;margin:auto}
+
+/* 改版覆盖层 2026-12-02：衬线标题 / 纸白底 / 极简页头 */
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3,.brand strong{font-family:"Noto Serif SC",serif;font-weight:400}
+h1{font-weight:300}
+.meta,.kpi,.result-bar,.pager,.dlg-meta,.card-foot{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:var(--ink)}
+a:hover{color:var(--accent)}
+header.top,.topbar{border-bottom:1px solid var(--line)}
+
+body{background:var(--paper);color:var(--ink)}
+a{color:var(--accent)}
+
 </style>
 </head>
 <body>
