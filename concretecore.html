@@ -147,6 +147,12 @@ button, input, select { font-family: var(--font-sans); }
   overflow-wrap: break-word;
   min-width: 0;
 }
+.item-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
 .sub-en { font-family: var(--font-mono); font-size: 14px; color: var(--muted); margin: 0; }
 .spec-line { font-size: 15px; color: var(--muted); margin: 0; padding-top: 8px; border-top: 1px solid var(--line); }
 .prompt-box {
@@ -319,6 +325,7 @@ function render() {
         <span class="badge">${esc(x.d)}</span>
         <span class="badge">${esc(x.ar)}</span>
       </div>
+      <img class="item-img" src="images/cc-01/${esc(x.i)}.jpg" alt="${esc(x.tc)}" loading="lazy" onerror="this.style.display='none'">
       <h2>${esc(x.tc)}</h2>
       <p class="sub-en">${esc(x.te)}</p>
       <p class="spec-line">光影：${esc(x.lc)} ｜ 尺度：${esc(x.kc)}</p>
