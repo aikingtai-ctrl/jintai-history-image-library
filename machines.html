@@ -1,35 +1,26 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head>
+<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="中国历史文化图库古代复杂工具机器特辑，收录三千件实证历史复杂机械与三万组十二段正向中文分镜提示词。">
 <title>古代复杂工具机器特辑 三千件全集 / 中国历史文化图库</title>
-<style>
+<style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
+
 /* Hallmark · 古代复杂工具机器3000特辑 */
-:root {
-  --bg: #f6f2ea;
-  --surface: #fffdf8;
-  --surface-alt: #efe8da;
-  --surface-chip: #f2ece0;
-  --ink: #1c1917;
-  --ink-muted: #57534e;
-  --ink-soft: #78716c;
-  --border: #d6cfc2;
-  --border-strong: #b8ae9c;
-  --accent: #8c3b20;
-  --accent-hover: #702e18;
-  --accent-soft: #f5e6df;
-  --ok-bg: #e7f4ec;
-  --ok-ink: #166534;
-  --world-bg: #e8eef6;
-  --world-ink: #1e3a5f;
-  --backdrop: rgba(28, 25, 23, 0.56);
-  --shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.06);
-  --shadow-md: 0 8px 24px rgba(28, 25, 23, 0.12);
-  --font-sans: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
-  --font-mono: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+:root{
+  --paper:#FAFAF7; --ink:#1A1A18; --muted:#6E6C66; --line:#E7E4DD; --surface:#FFFFFF; --accent:#C8402A;
+  --bg:var(--paper); --surface-alt:var(--paper); --surface-chip:var(--surface);
+  --ink-muted:var(--muted); --ink-soft:var(--muted);
+  --border:var(--line); --border-strong:var(--ink);
+  --accent-hover:#A83522; --accent-soft:var(--surface);
+  --ok-bg:var(--paper); --ok-ink:var(--ink);
+  --world-bg:var(--paper); --world-ink:var(--ink);
+  --backdrop:rgba(26,26,24,.56);
+  --shadow-sm:none; --shadow-md:none;
+  --font-sans:-apple-system,"PingFang SC",var(--font-sans);
+  --font-serif:"Noto Serif SC",serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
 }
 
 *, *::before, *::after {
@@ -96,7 +87,7 @@ a:hover {
 .nav-links a {
   padding: 4px 12px;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius:2px;
   background-color: var(--surface-chip);
   color: var(--ink);
   transition: background-color 160ms ease, border-color 160ms ease;
@@ -122,9 +113,9 @@ a:hover {
 .hero-card {
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius:2px;
   padding: 20px 24px;
-  box-shadow: var(--shadow-sm);
+  box-shadow:none;
 }
 
 .hero-head {
@@ -159,7 +150,7 @@ a:hover {
 
 .stat-pill {
   padding: 4px 12px;
-  border-radius: 8px;
+  border-radius:2px;
   background-color: var(--surface-alt);
   border: 1px solid var(--border);
   font-size: 16px;
@@ -183,7 +174,7 @@ a:hover {
   color: var(--ink);
   background-color: var(--bg);
   border: 2px solid var(--border-strong);
-  border-radius: 8px;
+  border-radius:2px;
   transition: border-color 160ms ease, background-color 160ms ease;
 }
 
@@ -200,7 +191,7 @@ a:hover {
   color: var(--ink);
   background-color: var(--surface-alt);
   border: 1px solid var(--border-strong);
-  border-radius: 8px;
+  border-radius:2px;
   cursor: pointer;
   transition: background-color 160ms ease, border-color 160ms ease;
 }
@@ -218,7 +209,7 @@ a:hover {
   color: var(--surface);
   background-color: var(--accent);
   border: 1px solid var(--accent);
-  border-radius: 8px;
+  border-radius:2px;
   cursor: pointer;
   transition: background-color 160ms ease;
 }
@@ -236,7 +227,7 @@ a:hover {
 .filter-box {
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius:2px;
   padding: 16px 20px;
   display: flex;
   flex-direction: column;
@@ -265,7 +256,7 @@ a:hover {
   color: var(--ink);
   background-color: var(--surface-chip);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius:2px;
   cursor: pointer;
   transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
@@ -320,18 +311,18 @@ a:hover {
 .m-card {
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius:2px;
   padding: 20px;
   display: flex;
   flex-direction: column;
   gap: 12px;
-  box-shadow: var(--shadow-sm);
+  box-shadow:none;
   transition: border-color 160ms ease, transform 160ms ease;
 }
 
 .m-card:hover {
   border-color: var(--accent);
-  transform: translateY(-2px);
+  transform:none;
 }
 
 .card-top {
@@ -357,7 +348,7 @@ a:hover {
 
 .badge {
   padding: 4px 8px;
-  border-radius: 4px;
+  border-radius:2px;
   font-size: 14px;
   font-weight: 600;
   background-color: var(--surface-alt);
@@ -393,7 +384,7 @@ a:hover {
   padding: 12px;
   background-color: var(--bg);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius:2px;
   font-size: 16px;
   color: var(--ink);
 }
@@ -428,10 +419,10 @@ dialog#detailDlg {
   max-height: 90vh;
   padding: 0;
   border: none;
-  border-radius: 12px;
+  border-radius:2px;
   background-color: var(--surface);
   color: var(--ink);
-  box-shadow: var(--shadow-md);
+  box-shadow:none;
 }
 
 dialog#detailDlg::backdrop {
@@ -488,7 +479,7 @@ dialog#detailDlg::backdrop {
   color: var(--ink);
   background-color: var(--surface-chip);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius:2px;
   cursor: pointer;
   transition: background-color 160ms ease, border-color 160ms ease;
 }
@@ -514,7 +505,7 @@ dialog#detailDlg::backdrop {
   padding: 12px;
   background-color: var(--bg);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius:2px;
   font-size: 16px;
 }
 
@@ -528,7 +519,7 @@ dialog#detailDlg::backdrop {
   padding: 16px 20px;
   background-color: var(--bg);
   border: 1px solid var(--border-strong);
-  border-radius: 8px;
+  border-radius:2px;
   font-size: 20px;
   line-height: 1.75;
   color: var(--ink);
@@ -563,6 +554,29 @@ dialog#detailDlg::backdrop {
     scroll-behavior: auto !important;
   }
 }
+
+/* 图库站改版 2026-12-02：纸白/墨色设计系统（追加规则） */
+h1,h2,h3,.card h3,.hero h1,.dlg-title,.card-title{font-family:var(--font-serif);font-weight:400;color:var(--ink)}
+header .brand strong{font-family:var(--font-serif);font-weight:400}
+.stats span,.tag,.pager,.result-status,.card-code{font-family:var(--font-mono)}
+.tag{border:1px solid var(--line)}
+.stats span{border:1px solid var(--line)}
+.chip.on,.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tab{color:var(--ink)}
+.box b{color:var(--ink)}
+a{color:var(--ink)}
+header.min-topbar{border-bottom:1px solid var(--line)!important}
+a:hover{color:var(--accent)}
+header.min-topbar .topnav a:hover,header.min-topbar .brand a:hover{color:var(--accent)}
+.search-top input:focus,.toolbar input:focus,.bar input:focus,.search-input:focus{outline:2px solid var(--accent);outline-offset:2px}
+.m-card:hover{border-color:var(--ink);transform:none}
+.chip:hover,.v-btn:hover,.btn-secondary:hover{border-color:var(--ink);background-color:var(--surface)}
+.chip.is-active,.v-btn.is-active{background-color:var(--ink);border-color:var(--ink);color:#fff}
+.btn-primary{background-color:var(--ink);border-color:var(--ink)}
+.btn-primary:hover{background-color:var(--ink);opacity:.85}
+.nav-links a:hover{background-color:var(--surface);border-color:var(--ink)}
+.spec-label{color:var(--ink)}
+
 </style>
 </head>
 <body>
