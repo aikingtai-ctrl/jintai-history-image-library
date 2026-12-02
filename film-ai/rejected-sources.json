@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T10:09:34.699328+08:00",
+  "updated_at": "2026-12-02T12:49:12.382833+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -7849,6 +7849,230 @@
       "sha256": "02c19b346c640e8ae8a52f073af4c5d0818de4d71dc015d6d642c101a70373ee",
       "reason": "双人骑马穿山景过于普通，无可辨角色或具体军队行动。",
       "evidence": "第六十八批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c0c9920ce19cc15d",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-love-guaranteed-2020-gpt.webp",
+      "sha256": "f3d600497b53e307ada3d9fd565fece1756767b892583ae0f0cf512f65843896",
+      "reason": "空律师事务所桌面与法律职业相合，但没有 Susan、Nick 或交友网站案件，待核独立场次。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c0c9920ce19cc15d",
+      "src": "film-ai/src-c0c9920ce19cc15d.jpg",
+      "sha256": "b9869362133c74ffa979bb8ff7bf15b597c091044b23c347b8772121860b2d45",
+      "reason": "图中男子为白人，和片方所列黑人男主 Damon Wayans Jr. 外貌明显不符，疑串片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c114e26081c8574d",
+      "src": "film-ai/src-c114e26081c8574d.jpg",
+      "sha256": "264a53d53f2bd300f80efbd323a7fbfc5345a319d1043eb6e980c0abdca9bbfe",
+      "reason": "无人物的雨夜街道只有黑色片气氛，尚不能核为本片独立场次。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c15c6375a3517094",
+      "src": "film-ai/src-c15c6375a3517094.jpg",
+      "sha256": "01ac97d7e64785454d03ea2a163197d8ebb08926ef9753ac86de5e0f64f8357b",
+      "reason": "黑白双白人交谈与本片彩色制式及 Connery/Snipes 跨族裔调查搭档不符，疑串片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c1660d9ae828afed",
+      "src": "film-ai/src-c1660d9ae828afed.jpg",
+      "sha256": "6c22bba79831c750ad7d36b00d8620d9548a75ec742991f30782fe5f99289d82",
+      "reason": "图中两名白人男子的欧式雨夜会面与香港华人主角及地域不符，疑串片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c181ec2ceef4f730",
+      "src": "film-ai/src-c181ec2ceef4f730.jpg",
+      "sha256": "d574c5dcea72ffdc73717b2bcd659e7c1410717cceadb2541c3e2e85942711f2",
+      "reason": "单独荧光水晶特效物没有飞船、角色或剧情空间，不能充作另一场剧照。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c1adc1c51c0d95c7",
+      "src": "film-ai/src-c1adc1c51c0d95c7.jpg",
+      "sha256": "b9512a43eb086ecfe9bbc99302f75d0f76fdea9645cf687a00eb5a3695ff8589",
+      "reason": "彻底荒废且无人居住的绿色废墟都市与 AFI 所述超四千万人拥挤纽约相悖。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c1d00da396d40473",
+      "src": "film-ai/src-c1d00da396d40473.jpg",
+      "sha256": "e3c66770434287ba91a2ff74959d6c9f325f37be5761d13a638a9f7c77e35667",
+      "reason": "青年独立于夜街看向上方，既没有藤篮也无可辨人物身份，暂不能算第二场。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c1e64862810ac18a",
+      "src": "film-ai/src-c1e64862810ac18a.jpg",
+      "sha256": "09d8b799fb9cf439c65229ced04cc2384f00ec977836fc6dd56816cdcaed5cb2",
+      "reason": "抽象圆形构件前的小人虽视觉风格相近，但缺 Draag、Oms 或可核具体段落。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c200843d07b9d8d0",
+      "src": "film-ai/src-c200843d07b9d8d0.jpg",
+      "sha256": "de72b5f4dd985dd9d576145bbf8f315749f6bfe47c66c5674d4bb1e467165be6",
+      "reason": "白人男子戴礼帽与墨镜的阳光下宣传肖像，既非三名主角也非故事画面。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c23d4ec1eb658bbf",
+      "src": "film-ai/src-c23d4ec1eb658bbf.jpg",
+      "sha256": "57071198e386a5480e1498410f3e067a7f33c4b1d18378ad18c98e31cf961a40",
+      "reason": "明亮红砖庄园与湖畔旅游风景既缺法西斯别墅的封闭人物情境，也无影片动作。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c2e7e8708523003e",
+      "src": "film-ai/src-c2e7e8708523003e.jpg",
+      "sha256": "f6f167a2c9963fca2a9250bfa4e2c70d2f596a11626c7ffa4aa0bf40a4042d64",
+      "reason": "两名男子倒在垃圾堆，缺可辨寄生怪物、主人公身份或独立剧情事件。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c32825febf8060a6",
+      "src": "film-ai/src-c32825febf8060a6.jpg",
+      "sha256": "680ecb3b5d87fbd4b740a704d0184def24392831a00b1f140cbc211207477fdd",
+      "reason": "三名相似服装女子仍在室内并肩合影，缺第二场动作且与图 1 同类家庭人像，防语义近重。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c367fe940131f611",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-c367fe940131f611.webp",
+      "sha256": "f94f167dc1a366df6e1ae93158ffdc00f64025c1d20caacfb42961df03062bfc",
+      "reason": "原字节 SHA 与已准入 all-about-my-mother-1999 图 1 完全相同，不得重复上架。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c367fe940131f611",
+      "src": "film-ai/src-c367fe940131f611.jpg",
+      "sha256": "47e78344c51f87a7a968f371197558ab752f98dbb71fe46c20d23e04885f58c3",
+      "reason": "化妆间双人场面可能涉及片中戏剧演员，仅可在规范片 ID 下进一步核人物与独立性。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c3d2b79a6e1e420d",
+      "src": "film-ai/src-c3d2b79a6e1e420d.jpg",
+      "sha256": "46dd747af6b686b8393cb96746f3490b36c029cf324b7190036e700d1bfd259f",
+      "reason": "华丽电视才艺秀三位评委形象与片方所述小镇儿童舞团训练赛事不符，疑节目串片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c3e55683f118d091",
+      "src": "film-ai/src-c3e55683f118d091.jpg",
+      "sha256": "e48426105793fe500b8a1b8f9db2f1b8c372552c1b06c474e8eeab3f40abf6d9",
+      "reason": "黑白中年白人政客办公室肖像与彩色嘻哈喜剧及三人主角不符。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c48ddad287e439f9",
+      "src": "film-ai/src-c48ddad287e439f9.jpg",
+      "sha256": "62d0d8ed01a86fa047e4f8a84ece3f3ee4d9d860f195899701263bca4f0b94ef",
+      "reason": "只有蛛网和蜘蛛的黑暗抽象特写，缺玫瑰、母子或葡萄牙庄园锚点。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c4bbdb25e1a2e2aa",
+      "src": "film-ai/decks/film-src-c4bbdb25e1a2e2aa.webp",
+      "sha256": "533b94400a47681e37f3d74ccd2528843cd90c741d2ef629ada93361f19a1e0d",
+      "reason": "文艺复兴式走廊与女子服装大致合年代，但看不出 Beatrice、Cenci 家族或审判。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c4bbdb25e1a2e2aa",
+      "src": "film-ai/src-c4bbdb25e1a2e2aa.jpg",
+      "sha256": "1db4244cdb5d022057953cd13eecf9d71be42b31a9721ccdb33d6d4fd01bae8d",
+      "reason": "昏暗窗后的两名现代衣着女子与 16 世纪历史片年代冲突，疑串片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c533b58e2695b1f8",
+      "src": "film-ai/decks/film-src-c533b58e2695b1f8.webp",
+      "sha256": "ba69638ad199d20589fdfa49b99e1552e630d281adb1343445728ee1369be3e7",
+      "reason": "桌面环形装置与书本体现实验器械，但与档案所述脚踏式读书机器尚未对应。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c533b58e2695b1f8",
+      "src": "film-ai/src-c533b58e2695b1f8.jpg",
+      "sha256": "36a84314f2a6f9fabf1604f1c7315157907fc92257c3e886276b8c0f6677ff7b",
+      "reason": "巨型漂浮书本覆盖哥特城广场的奇幻场景不符 1977 年实拍实验短片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c5c441b016547700",
+      "src": "film-ai/src-c5c441b016547700.jpg",
+      "sha256": "6d045326c6ad8bd6f468585d1016299672408cb55dd482d6a19490a57e229f06",
+      "reason": "固定 Git 原图上可读 CROSSTABULATION、CHI SQUARE 和 EXPECTED COUNTS，是统计交叉表，不是音乐录制或磁带剪接画面，疑串片。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c64bbafcc57f201e",
+      "src": "film-ai/src-c64bbafcc57f201e.jpg",
+      "sha256": "167c00c4960adcf8e540b70eb5d247a863725282c236a926ee299dc4c40c42a3",
+      "reason": "音乐剧场门牌虽可与赴演出相合，但 CHICA-BOOM-BOOM 字样未见 AFI 确认，暂不能核为第二场。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c66c8a5f00559f8c",
+      "src": "film-ai/src-c66c8a5f00559f8c.jpg",
+      "sha256": "3885cce2d0f2b64821c8abcdf275580f9fdef9da7365fd419b0655e93dac830e",
+      "reason": "报纸堆前女子打电话可能是调查线，但身份及 1960 年代具体场次未核。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c67fdf08c11d204f",
+      "src": "film-ai/src-c67fdf08c11d204f.jpg",
+      "sha256": "359690e6f7b2a56934bce1146428452524aee021f035b1f58ab6b8e6792638d2",
+      "reason": "两名女子在帐篷中的人像缺玛雅遗迹、怪物或可辨角色身份。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c6a907ed774a43cb",
+      "src": "film-ai/src-c6a907ed774a43cb.jpg",
+      "sha256": "627cf7e90475543c55c112a5e4ea66ede21e2ecaa96cefbe8c35b61a118bd10b",
+      "reason": "藏于衣袖的枪口可属猎杀，但无角色、地点或不同事件锚点。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c6dbe840b43b227d",
+      "src": "film-ai/src-c6dbe840b43b227d.jpg",
+      "sha256": "a084eaf2b24b8701150fe5a26618654a70ee63cae4da3244537bf65b0abdd457",
+      "reason": "黑白床上孩子特写缺可辨其为影片中的 Swann 或具体事件。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c7092d82636496f8",
+      "src": "film-ai/src-c7092d82636496f8.jpg",
+      "sha256": "6369435adfd740f82b44bb2d8d3260805ce823ca025d6a9124ff163ea5df8842",
+      "reason": "海边三人闲谈虽地域可似 Florida Keys，却缺旅馆、黑帮及人物身份。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c74eae39dd762a2a",
+      "src": "film-ai/src-c74eae39dd762a2a.jpg",
+      "sha256": "00e48d86ccbdbae048771b4f79cb597527501eed78dde653d63556d67fbb5cb5",
+      "reason": "女子室内头像不能确认其为 Britt，也无婴儿或独立情节。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c767c0d09f7c5565",
+      "src": "film-ai/shots/YS-20261106F4-CL68-src-c767c0d09f7c5565-006.webp",
+      "sha256": "13792c30e6f3e561a0b4f8682530488dba096370722316801b5596bc6d8c9c1c",
+      "reason": "冬日军事学院房间的纸张烛火具时代氛围，但没有调查者、尸体或具体事件。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-c798d83a28f8f6d6",
+      "src": "film-ai/src-c798d83a28f8f6d6.jpg",
+      "sha256": "b66987d1e13792c2df8132855ca83774f6e170589d6cbd83cfb1832081beecb6",
+      "reason": "孤身牛仔站在阴雨旧街和节日群像视觉风格差异过大，未核其身份或第二情节。",
+      "evidence": "第六十九批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
