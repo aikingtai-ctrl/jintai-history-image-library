@@ -1092,6 +1092,12 @@ function histMuseumTiff(id){
 }
 function histOriginalLabel(id){const info=histOriginalInfo(id);return info?.method==='museum_open_access_original'?(/\.jpe?g$/i.test(info.filename||'')?'馆藏高清 JPEG 浏览版':'馆藏无损 PNG 版'):info?.coverage_scope==='group_main_only_not_all_ten_variants'?'查看十态组主图':info?'查看原图':'查看预览';}
 function histArchitectureAlternative(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;const arch=window.JINTAI_ARCH_GPT_IMAGES?.[id];return arch&&histOriginalInfo(id)!==arch?arch:null;}
+function histSouthernSongAlternative(id){
+  if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;
+  const song=window.JINTAI_SOUTHERN_SONG_IMAGES?.[id],selected=histOriginalInfo(id);
+  return song&&selected&&song.sha256!==selected.sha256?song:null;
+}
+function histSouthernSongAlternativeKind(id){return /_gpt_image_/.test(histSouthernSongAlternative(id)?.original_dir||'')?'GPT Image':'MiniMax-H3-Image';}
 function openHistOriginal(r){if(window.JINTAI_GPT_2000_CORRECTIONS?.[r.id]?.action==='metadata_hold')return;
   const info=histOriginalInfo(r.id);
   if(!info){openHistLightbox(r);return;}
@@ -1107,6 +1113,13 @@ function openHistArchitectureAlternative(r){
   const tab=window.open('about:blank','_blank');
   if(!tab){alert('浏览器阻止弹出原图，请允许弹出窗口后重试。');return;}
   tab.opener=null;tab.document.body.textContent='正在打开本批 GPT Image 原始 PNG…';
+  historyOriginalUrl(info).then(url=>tab.location.replace(url)).catch(()=>{tab.document.title='原图暂不可用';tab.document.body.textContent='原图入口暂不可用，请稍后重试。';});
+}
+function openHistSouthernSongAlternative(r){
+  const info=histSouthernSongAlternative(r.id);if(!info)return;
+  const tab=window.open('about:blank','_blank');
+  if(!tab){alert('浏览器阻止弹出原图，请允许弹出窗口后重试。');return;}
+  tab.opener=null;tab.document.body.textContent='正在打开南宋另一版本原始 PNG…';
   historyOriginalUrl(info).then(url=>tab.location.replace(url)).catch(()=>{tab.document.title='原图暂不可用';tab.document.body.textContent='原图入口暂不可用，请稍后重试。';});
 }
 let historyTunnelPromise,historyTunnelFetchedAt=0;
@@ -1243,17 +1256,23 @@ function loadXiongnuImages(){
 }
 (function loadSouthernSongImages(){
   historyGalleryBase().then(base=>{
-    const s=document.createElement('script');
-    s.src=base+'/jintai-history-image-library/history-ai/southern-song-gpt-manifest.js?t='+Date.now();
-    s.onload=()=>{
-      const images=window.JINTAI_SOUTHERN_SONG_IMAGES||{};
-      for(const info of Object.values(images)){
-        info.preview=historyGalleryAssetUrl(base,'gallery-previews/',info,info.preview_filename);
-        if(info.thumbnail_filename)info.thumb=historyGalleryAssetUrl(base,'gallery-thumbnails/',info,info.thumbnail_filename);
-      }
-      if(typeof render==='function'&&R.length)render();
-    };
-    document.head.appendChild(s);
+    const merged=Object.create(null),ranks=Object.create(null);
+    for(const [file,rank] of [['southern-song-manifest.js',1],['southern-song-gpt-manifest.js',2]]){
+      const s=document.createElement('script');
+      s.src=base+'/jintai-history-image-library/history-ai/'+file+'?t='+Date.now();
+      s.onload=()=>{
+        const incoming=window.JINTAI_SOUTHERN_SONG_IMAGES||{};
+        for(const [id,info] of Object.entries(incoming)){
+          if((ranks[id]||0)>rank)continue;
+          info.preview=historyGalleryAssetUrl(base,'gallery-previews/',info,info.preview_filename);
+          if(info.thumbnail_filename)info.thumb=historyGalleryAssetUrl(base,'gallery-thumbnails/',info,info.thumbnail_filename);
+          merged[id]=info;ranks[id]=rank;
+        }
+        window.JINTAI_SOUTHERN_SONG_IMAGES=merged;
+        if(typeof render==='function'&&R.length)render();
+      };
+      document.head.appendChild(s);
+    }
   }).catch(()=>{});
 })();
 (function loadSpecialImages(){
@@ -1504,6 +1523,7 @@ async function openCard(r){
     ${histPreview(r.id) ? `<button type="button" class="history-detail-preview-button" id="dHistZoom" aria-label="${histOriginalLabel(r.id)}：${esc(r.title)}"><img class="history-detail-preview" src="${esc(histPreview(r.id))}" alt=""></button>` : ''}
     ${histMuseumTiff(r.id)?`<p><a href="${esc(histMuseumTiff(r.id))}" target="_blank" rel="noopener noreferrer">下载馆藏 TIFF 原件 ↗</a></p>`:''}
     ${histArchitectureAlternative(r.id)?`<p><button type="button" id="dHistArchAlt" title="打开本批已验收的另一张 GPT Image 原始 PNG">查看本批 GPT Image 新生成原图（另一版本） ↗</button></p>`:''}
+    ${histSouthernSongAlternative(r.id)?`<p><button type="button" id="dHistSongAlt" title="打开已验收的另一张南宋原始 PNG">查看南宋 ${histSouthernSongAlternativeKind(r.id)} 原图（另一版本） ↗</button></p>`:''}
     ${r.story?`<div style="color:#63706a;font-size:14pt;margin-bottom:4px">典籍/题材：${esc(r.story)}</div>`:''}
     ${r.src?`<div style="color:#63706a;font-size:13.5pt;margin-bottom:4px">考证出处：${esc(r.src)}${r.hold?'（'+esc(r.hold)+'）':''}</div>`:''}
     <p style="color:#45534d;margin:6px 0 10px;line-height:1.6">${esc(r.brief||'')}</p>`;
@@ -1513,6 +1533,7 @@ async function openCard(r){
     $('dHistZoom').onclick=()=>openHistOriginal(r);
   }
   if($('dHistArchAlt'))$('dHistArchAlt').onclick=()=>openHistArchitectureAlternative(r);
+  if($('dHistSongAlt'))$('dHistSongAlt').onclick=()=>openHistSouthernSongAlternative(r);
   const t=$('dtabs'); t.innerHTML='';
   (r.variants||[]).forEach((v,i)=>{
     const b=document.createElement('button');
