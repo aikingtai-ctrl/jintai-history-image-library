@@ -1,15 +1,23 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
+<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>(function(){var H='6e95ff3e55611d24803014d9de77b401f191f198f9372577e58f9aa2e51771d3';var k='jt_gate';function getSaved(){try{if(localStorage.getItem(k)===H)return true;}catch(e){}try{if(sessionStorage.getItem(k)===H)return true;}catch(e){}return false;}function saveOk(){try{localStorage.setItem(k,H);}catch(e){}try{sessionStorage.setItem(k,H);}catch(e){}}if(getSaved()){document.documentElement.setAttribute('data-jt-ok','1');return;}var st=document.createElement('style');st.id='jt_gate_css';st.textContent='html:not([data-jt-ok="1"]) body{display:none!important}';document.documentElement.appendChild(st);document.documentElement.style.visibility='hidden';function shaPure(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a));}var bytes=[],i,j;if(typeof TextEncoder!=='undefined'){bytes=Array.from(new TextEncoder().encode(ascii));}else{for(i=0;i<ascii.length;i++){var c=ascii.charCodeAt(i);if(c<128)bytes.push(c);else if(c<2048)bytes.push(192|(c>>6),128|(c&63));else bytes.push(224|(c>>12),128|((c>>6)&63),128|(c&63));}}var bitLen=bytes.length*8;bytes.push(0x80);while((bytes.length%64)!==56)bytes.push(0);var hi=Math.floor(bitLen/4294967296),lo=bitLen>>>0;bytes.push((hi>>>24)&255,(hi>>>16)&255,(hi>>>8)&255,hi&255,(lo>>>24)&255,(lo>>>16)&255,(lo>>>8)&255,lo&255);var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];var H0=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];for(i=0;i<bytes.length;i+=64){var W=new Array(64);for(j=0;j<16;j++)W[j]=((bytes[i+j*4]<<24)|(bytes[i+j*4+1]<<16)|(bytes[i+j*4+2]<<8)|bytes[i+j*4+3])>>>0;for(j=16;j<64;j++){var s0=rr(W[j-15],7)^rr(W[j-15],18)^(W[j-15]>>>3);var s1=rr(W[j-2],17)^rr(W[j-2],19)^(W[j-2]>>>10);W[j]=(W[j-16]+s0+W[j-7]+s1)>>>0;}var a=H0[0],b=H0[1],c=H0[2],d=H0[3],e=H0[4],f=H0[5],g=H0[6],h=H0[7];for(j=0;j<64;j++){var S1=rr(e,6)^rr(e,11)^rr(e,25),ch=(e&f)^((~e)&g),t1=(h+S1+ch+K[j]+W[j])>>>0;var S0=rr(a,2)^rr(a,13)^rr(a,22),maj=(a&b)^(a&c)^(b&c),t2=(S0+maj)>>>0;h=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=b;b=a;a=(t1+t2)>>>0;}H0[0]=(H0[0]+a)>>>0;H0[1]=(H0[1]+b)>>>0;H0[2]=(H0[2]+c)>>>0;H0[3]=(H0[3]+d)>>>0;H0[4]=(H0[4]+e)>>>0;H0[5]=(H0[5]+f)>>>0;H0[6]=(H0[6]+g)>>>0;H0[7]=(H0[7]+h)>>>0;}return H0.map(function(x){return('00000000'+x.toString(16)).slice(-8);}).join('');}async function sha(s){try{if(window.crypto&&crypto.subtle&&typeof TextEncoder!=='undefined'){var b=new TextEncoder().encode(s);var d=await crypto.subtle.digest('SHA-256',b);return Array.from(new Uint8Array(d)).map(function(x){return x.toString(16).padStart(2,'0');}).join('');}}catch(e){}return shaPure(s);}function lockDom(){window.__SHARD__=window.__IDX_BATCH__=window.__VISUAL_INDEX__=window.__VISUAL_WORKS__=window.apply=window.render=window.loadAll=function(){};document.querySelectorAll('script[src]').forEach(function(s){s.onload=s.onerror=null;if(s.parentNode)s.parentNode.removeChild(s);});if(!document.body){var b=document.createElement('body');document.documentElement.appendChild(b);}document.body.innerHTML='<div id="jt_lock_box" style="font:19pt/1.65 Microsoft YaHei,PingFang SC,sans-serif;padding:36px 24px;color:#1d3338;max-width:680px;margin:42px auto;background:#fff;border:2px solid #284b45;border-radius:14px;text-align:center;box-shadow:0 10px 28px rgba(0,0,0,.08)"><div style="font-size:23pt;font-weight:bold;color:#1d3338;margin-bottom:10px">金泰 AI · 中国历史文化图库</div><div style="font-size:15.5pt;color:#4a5d54;margin-bottom:22px">请输入内部访问口令进入检索系统（手机微信 / 浏览器验证一次即可自动记住）</div><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:500px;margin:0 auto"><input id="jt_pw_box" type="password" placeholder="请输入访问口令" autocomplete="current-password" style="flex:1;min-width:210px;font:17pt Microsoft YaHei,sans-serif;padding:11px 14px;border:1.5px solid #6f857b;border-radius:8px;background:#fff;color:#263a40"><button id="jt_pw_btn" type="button" style="font:bold 17pt Microsoft YaHei,sans-serif;padding:11px 26px;background:#284b45;color:#fff;border:none;border-radius:8px;cursor:pointer">验证进入</button></div><div id="jt_pw_err" style="font-size:15pt;color:#8a1c1c;min-height:28px;margin-top:12px"></div></div>';document.documentElement.setAttribute('data-jt-ok','1');document.documentElement.style.visibility='visible';var inp=document.getElementById('jt_pw_box'),btn=document.getElementById('jt_pw_btn'),err=document.getElementById('jt_pw_err');async function tryIn(){var v=(inp.value||'').trim();if(!v){err.textContent='请输入访问口令';return;}var h=await sha(v);if(h===H){saveOk();location.reload();}else{err.textContent='口令不正确，请核对后重试';inp.value='';inp.focus();}}if(btn)btn.onclick=tryIn;if(inp){inp.onkeydown=function(e){if(e.key==='Enter')tryIn();};setTimeout(function(){try{inp.focus();}catch(e){}},60);}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',lockDom,{once:true});}else{lockDom();}})();</script>
 <title>怪奇另类电影集锦 500 部 · 十大美学谱系与镜头提示词档案</title>
-<style>
+<style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
+
 html:not([data-jt-ok="1"]) body{display:none!important}
-:root{--bg:#f6f5f1;--card:#ffffff;--ink:#19231f;--muted:#5c6963;--line:#e3dfd6;--accent:#284b45;--cult:#8c2d19;--cult-soft:#faece8;--accent-soft:#eaf3ef}
+:root{
+  --paper:#FAFAF7; --ink:#1A1A18; --muted:#6E6C66; --line:#E7E4DD; --surface:#FFFFFF; --accent:#C8402A;
+  --bg:var(--paper); --card:var(--surface); --accent-soft:var(--paper); --warm:var(--accent);
+  --cult:var(--accent); --cult-soft:var(--paper);
+  --font-serif:"Noto Serif SC","Songti SC",serif;
+  --font-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",var(--font-sans),"Noto Sans SC",sans-serif;
+  --font-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
 *{box-sizing:border-box}
-body{margin:0;font:15.5pt/1.58 "Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:var(--ink)}
+body{margin:0;font:15.5pt/1.58 var(--font-sans);background:var(--bg);color:var(--ink)}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 header.topbar{max-width:1620px;margin:0 auto;padding:12px 26px 8px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
@@ -19,56 +27,71 @@ header.topbar{max-width:1620px;margin:0 auto;padding:12px 26px 8px;display:flex;
 .topnav{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5pt}
 .topnav a{color:var(--muted)}
 .topnav a:hover{color:var(--accent)}
-.sticky-search{position:sticky;top:0;z-index:20;background:rgba(246,245,241,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sticky-search{position:sticky;top:0;z-index:20;background:rgba(250,250,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .search-wrap{max-width:1620px;margin:0 auto;padding:10px 26px 10px}
-.search-row{display:flex;gap:10px;align-items:center;background:#fff;border:1.5px solid #c9c4b8;border-radius:12px;padding:6px 10px 6px 16px}
-.search-row:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(40,75,69,.12)}
+.search-row{display:flex;gap:10px;align-items:center;background:var(--surface);border:1.5px solid var(--line);border-radius:2px;padding:6px 10px 6px 16px}
+.search-row:focus-within{border-color:var(--accent);box-shadow:none}
 .search-row input{flex:1;min-width:180px;border:0;outline:0;font:inherit;font-size:16.5pt;padding:6px 0;background:transparent;color:var(--ink)}
-.search-row button{font:inherit;font-size:14pt;font-weight:600;padding:8px 18px;border-radius:9px;border:0;background:var(--accent);color:#fff;cursor:pointer;white-space:nowrap}
+.search-row button{font:inherit;font-size:14pt;font-weight:600;padding:8px 18px;border-radius:2px;border:0;background:var(--accent);color:var(--surface);cursor:pointer;white-space:nowrap}
 .pillar-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.ptab{font:13.5pt "Microsoft YaHei",sans-serif;padding:6px 13px;border-radius:999px;border:1px solid #d4cfc4;background:#fff;color:var(--ink);cursor:pointer;transition:.12s}
+.ptab{font:13.5pt var(--font-sans);padding:6px 13px;border-radius:2px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;transition:.12s}
 .ptab:hover{border-color:var(--cult)}
-.ptab.on{background:var(--cult);border-color:var(--cult);color:#fff;font-weight:700}
+.ptab.on{background:var(--cult);border-color:var(--cult);color:var(--surface);font-weight:700}
 details.chip-fold{margin-top:8px}
 details.chip-fold summary{cursor:pointer;font-size:13.5pt;color:var(--muted);user-select:none;padding:3px 0}
-.filters-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:10px}
-.filters-bar select,.filters-bar button{font:13.5pt "Microsoft YaHei",sans-serif;padding:7px 12px;border:1px solid #c9c4b8;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
-.filters-bar button.sec{background:var(--accent-soft);border-color:#b7d1c7;color:var(--accent);font-weight:600}
+.filters-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:2px}
+.filters-bar select,.filters-bar button{font:13.5pt var(--font-sans);padding:7px 12px;border:1px solid var(--line);border-radius:2px;background:var(--surface);color:var(--ink);cursor:pointer}
+.filters-bar button.sec{background:var(--accent-soft);border-color:var(--line);color:var(--accent);font-weight:600}
 main{max-width:1620px;margin:0 auto;padding:12px 26px 48px}
 .status-line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin:6px 2px 14px;font-size:14pt;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .grid.v2col{grid-template-columns:repeat(2,minmax(0,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s,box-shadow .12s,border-color .12s}
-.card:hover{transform:translateY(-2px);border-color:var(--cult);box-shadow:0 8px 20px rgba(30,20,18,.08)}
-.cover-box{position:relative;width:100%;aspect-ratio:16/9;background:#1a171c;overflow:hidden}
+.card{background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s,border-color .12s}
+.card:hover{transform:none;border-color:var(--cult);box-shadow:none}
+.cover-box{position:relative;width:100%;aspect-ratio:16/9;background:var(--ink);overflow:hidden}
 .cover-box img{width:100%;height:100%;object-fit:cover;display:block}
-.dna-poster{width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;color:#fff;position:relative}
+.dna-poster{width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;color:var(--surface);position:relative}
 .dna-strips{position:absolute;inset:0;display:flex}
 .dna-strips span{flex:1;height:100%}
-.dna-label{position:relative;z-index:2;background:rgba(15,15,18,.62);padding:5px 10px;border-radius:7px;font-size:12.5pt;display:inline-block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.badge-rank{position:absolute;top:8px;left:8px;z-index:3;background:rgba(20,18,22,.78);color:#fff;font-size:12pt;font-weight:700;padding:3px 9px;border-radius:6px}
-.badge-pil{position:absolute;top:8px;right:8px;z-index:3;background:rgba(140,45,25,.9);color:#fff;font-size:12pt;font-weight:600;padding:3px 9px;border-radius:6px}
+.dna-label{position:relative;z-index:2;background:rgba(26,26,24,.62);padding:5px 10px;border-radius:2px;font-size:12.5pt;display:inline-block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge-rank{position:absolute;top:8px;left:8px;z-index:3;background:rgba(26,26,24,.78);color:var(--surface);font-size:12pt;font-weight:700;padding:3px 9px;border-radius:2px}
+.badge-pil{position:absolute;top:8px;right:8px;z-index:3;background:rgba(200,64,42,.9);color:var(--surface);font-size:12pt;font-weight:600;padding:3px 9px;border-radius:2px}
 .card-body{padding:13px 15px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .c-title{font-size:15.5pt;font-weight:700;color:var(--ink);line-height:1.35}
 .c-sub{font-size:13pt;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.c-look{font-size:13.5pt;color:#3d4944;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
-.c-foot{margin-top:auto;padding-top:8px;border-top:1px solid #f0ece3;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5pt;color:var(--muted)}
+.c-look{font-size:13.5pt;color:var(--ink);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+.c-foot{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5pt;color:var(--muted)}
 .pal-dots{display:flex;gap:4px;align-items:center}
-.pal-dots i{display:inline-block;width:15px;height:15px;border-radius:4px;border:1px solid rgba(0,0,0,.15)}
-dialog#dlg{width:min(1040px,95vw);max-height:90vh;border:1px solid #c9c4b8;border-radius:16px;padding:0;background:#fff;color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.25)}
-dialog#dlg::backdrop{background:rgba(15,20,18,.58)}
-.dlg-head{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:16px 22px;display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.pal-dots i{display:inline-block;width:15px;height:15px;border-radius:2px;border:1px solid rgba(0,0,0,.15)}
+dialog#dlg{width:min(1040px,95vw);max-height:90vh;border:1px solid var(--line);border-radius:2px;padding:0;background:var(--surface);color:var(--ink);box-shadow:none}
+dialog#dlg::backdrop{background:rgba(26,26,24,.58)}
+.dlg-head{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding:16px 22px;display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
 .dlg-head h2{margin:0;font-size:19pt;color:var(--ink)}
-.dlg-close{font:bold 14.5pt "Microsoft YaHei",sans-serif;padding:7px 16px;border-radius:8px;border:1px solid #c9c4b8;background:#faf9f5;cursor:pointer}
+.dlg-close{font:bold 14.5pt var(--font-sans);padding:7px 16px;border-radius:2px;border:1px solid var(--line);background:var(--paper);cursor:pointer}
 .dlg-body{padding:18px 22px 26px;font-size:14.5pt;line-height:1.6}
-.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;background:#faf8f3;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
-.shot-card{background:#faf9f5;border:1px solid var(--line);border-radius:10px;padding:13px 15px;margin-top:12px}
+.meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:12px 14px;margin-bottom:14px}
+.shot-card{background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:13px 15px;margin-top:12px}
 .shot-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-.copy-btn{font:bold 13pt "Microsoft YaHei",sans-serif;padding:6px 14px;border-radius:7px;border:0;background:var(--accent);color:#fff;cursor:pointer}
-.prompt-box{width:100%;min-height:92px;font:13.5pt/1.55 "Microsoft YaHei",sans-serif;padding:9px 11px;border:1px solid #d5cfc2;border-radius:8px;background:#fff;color:var(--ink);resize:vertical}
-.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#19231f;color:#fff;padding:10px 22px;border-radius:999px;font-size:14pt;z-index:999;display:none}
+.copy-btn{font:bold 13pt var(--font-sans);padding:6px 14px;border-radius:2px;border:0;background:var(--accent);color:var(--surface);cursor:pointer}
+.prompt-box{width:100%;min-height:92px;font:13.5pt/1.55 var(--font-sans);padding:9px 11px;border:1px solid var(--line);border-radius:2px;background:var(--surface);color:var(--ink);resize:vertical}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:10px 22px;border-radius:2px;font-size:14pt;z-index:999;display:none}
 @media(max-width:1200px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){header.topbar,.search-wrap,main{padding-left:14px;padding-right:14px}.grid,.grid.v2col{grid-template-columns:1fr}}
+
+/* 图库站改版 2026-12-02：页头/标题/数据字体覆盖 */
+header.topbar{max-width:1400px;padding:24px 24px 16px}
+.search-wrap{max-width:1400px}
+main{max-width:1400px}
+.brand strong{font-family:var(--font-serif);font-weight:400}
+.c-title{font-family:var(--font-serif);font-weight:400}
+.dlg-head h2{font-family:var(--font-serif);font-weight:400}
+.status-line,.c-foot,.badge-rank,.badge-pil{font-family:var(--font-mono)}
+.search-row:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.search-row button{background:var(--ink)}
+.copy-btn{background:var(--ink)}
+.filters-bar button.sec{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.card:hover{transform:none}
+@media(max-width:700px){header.topbar,.search-wrap,main{padding-left:24px;padding-right:24px}}
 </style>
 </head>
 <body>
