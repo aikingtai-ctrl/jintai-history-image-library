@@ -1,36 +1,38 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
+<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
 <script>(function(){var H='6e95ff3e55611d24803014d9de77b401f191f198f9372577e58f9aa2e51771d3';var k='jt_gate';function getSaved(){try{if(location.hostname==='127.0.0.1'||location.hostname==='localhost'||location.protocol==='file:')return true;}catch(e){}try{if(localStorage.getItem(k)===H)return true;}catch(e){}try{if(sessionStorage.getItem(k)===H)return true;}catch(e){}return false;}function saveOk(){try{localStorage.setItem(k,H);}catch(e){}try{sessionStorage.setItem(k,H);}catch(e){}}if(getSaved()){document.documentElement.setAttribute('data-jt-ok','1');return;}var st=document.createElement('style');st.id='jt_gate_css';st.textContent='html:not([data-jt-ok="1"]) body{display:none!important}';document.documentElement.appendChild(st);document.documentElement.style.visibility='hidden';function shaPure(ascii){function rr(v,a){return(v>>>a)|(v<<(32-a));}var bytes=[],i,j;if(typeof TextEncoder!=='undefined'){bytes=Array.from(new TextEncoder().encode(ascii));}else{for(i=0;i<ascii.length;i++){var c=ascii.charCodeAt(i);if(c<128)bytes.push(c);else if(c<2048)bytes.push(192|(c>>6),128|(c&63));else bytes.push(224|(c>>12),128|((c>>6)&63),128|(c&63));}}var bitLen=bytes.length*8;bytes.push(0x80);while((bytes.length%64)!==56)bytes.push(0);var hi=Math.floor(bitLen/4294967296),lo=bitLen>>>0;bytes.push((hi>>>24)&255,(hi>>>16)&255,(hi>>>8)&255,hi&255,(lo>>>24)&255,(lo>>>16)&255,(lo>>>8)&255,lo&255);var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];var H0=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];for(i=0;i<bytes.length;i+=64){var W=new Array(64);for(j=0;j<16;j++)W[j]=((bytes[i+j*4]<<24)|(bytes[i+j*4+1]<<16)|(bytes[i+j*4+2]<<8)|bytes[i+j*4+3])>>>0;for(j=16;j<64;j++){var s0=rr(W[j-15],7)^rr(W[j-15],18)^(W[j-15]>>>3);var s1=rr(W[j-2],17)^rr(W[j-2],19)^(W[j-2]>>>10);W[j]=(W[j-16]+s0+W[j-7]+s1)>>>0;}var a=H0[0],b=H0[1],c=H0[2],d=H0[3],e=H0[4],f=H0[5],g=H0[6],h=H0[7];for(j=0;j<64;j++){var S1=rr(e,6)^rr(e,11)^rr(e,25),ch=(e&f)^((~e)&g),t1=(h+S1+ch+K[j]+W[j])>>>0;var S0=rr(a,2)^rr(a,13)^rr(a,22),maj=(a&b)^(a&c)^(b&c),t2=(S0+maj)>>>0;h=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=b;b=a;a=(t1+t2)>>>0;}H0[0]=(H0[0]+a)>>>0;H0[1]=(H0[1]+b)>>>0;H0[2]=(H0[2]+c)>>>0;H0[3]=(H0[3]+d)>>>0;H0[4]=(H0[4]+e)>>>0;H0[5]=(H0[5]+f)>>>0;H0[6]=(H0[6]+g)>>>0;H0[7]=(H0[7]+h)>>>0;}return H0.map(function(x){return('00000000'+x.toString(16)).slice(-8);}).join('');}async function sha(s){try{if(window.crypto&&crypto.subtle&&typeof TextEncoder!=='undefined'){var b=new TextEncoder().encode(s);var d=await crypto.subtle.digest('SHA-256',b);return Array.from(new Uint8Array(d)).map(function(x){return x.toString(16).padStart(2,'0');}).join('');}}catch(e){}return shaPure(s);}function lockDom(){window.__SH_SHARD__=window.applyFilters=function(){};if(!document.body){var b=document.createElement('body');document.documentElement.appendChild(b);}document.body.innerHTML='<div class="jt-lock"><div class="jt-lock-title">金泰 AI · 历史惊觉古怪事件特辑</div><div class="jt-lock-sub">请输入内部访问口令进入专题分馆（跨站已验证免重复输入）</div><div class="jt-lock-form"><input id="jt_pw_box" class="search-input" type="password" placeholder="请输入访问口令"><button id="jt_pw_btn" class="btn primary" type="button">验证进入</button></div><div id="jt_pw_err" class="jt-lock-err"></div></div>';document.documentElement.setAttribute('data-jt-ok','1');document.documentElement.style.visibility='visible';var inp=document.getElementById('jt_pw_box'),btn=document.getElementById('jt_pw_btn'),err=document.getElementById('jt_pw_err');async function tryIn(){var v=(inp.value||'').trim();if(!v){err.textContent='请输入访问口令';return;}var h=await sha(v);if(h===H){saveOk();location.reload();}else{err.textContent='口令不正确';inp.value='';inp.focus();}}if(btn)btn.onclick=tryIn;if(inp){inp.onkeydown=function(e){if(e.key==='Enter')tryIn();};}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',lockDom,{once:true});}else{lockDom();}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="中国历史惊觉古怪事件特辑 300 宗：横跨先秦至清末正史五行志、笔记实录与法医奇案，含十大门类、原典引文、科学释疑与中英双语 AI 绘图提示词。">
 <title>历史惊觉古怪事件特辑 · 300 宗正史古籍奇案总汇</title>
-<style>/* Hallmark · archival-vermilion-chronicle | floor | sloplint-clean */
+<style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
+/* Hallmark · archival-vermilion-chronicle | floor | sloplint-clean */
 :root {
-  --bg: #f3efe4;
-  --surface: #faf7ef;
-  --surface-alt: #f0eadc;
-  --ink: #1a1917;
-  --muted: #524e47;
-  --line: #c9bfa9;
-  --accent: #7c231c;
-  --accent-ink: #fbf8f1;
-  --slate: #2e4246;
-  --tag-bg: #ebe3d3;
-  --tag-ink: #362f29;
-  --grade-a-bg: #f4dfdb;
-  --grade-a-ink: #6a1a14;
-  --grade-b-bg: #e1eaeb;
-  --grade-b-ink: #1d3c42;
-  --grade-c-bg: #eae4d2;
-  --grade-c-ink: #4a3f1f;
-  --quote-bg: #f5efe0;
-  --code-bg: #ede7d8;
-  --err: #8a1c1c;
-  --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
-  --font-serif: "Source Han Serif SC", "Songti SC", "SimSun", serif;
-  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --paper: #FAFAF7;
+  --bg: #FAFAF7;
+  --surface: #FFFFFF;
+  --surface-alt: #F4F3EF;
+  --ink: #1A1A18;
+  --muted: #6E6C66;
+  --line: #E7E4DD;
+  --accent: #C8402A;
+  --accent-ink: #FFFFFF;
+  --slate: #1A1A18;
+  --tag-bg: #F1EFEA;
+  --tag-ink: #1A1A18;
+  --grade-a-bg: #F6E9E5;
+  --grade-a-ink: #C8402A;
+  --grade-b-bg: #F1EFEA;
+  --grade-b-ink: #1A1A18;
+  --grade-c-bg: #F1EFEA;
+  --grade-c-ink: #6E6C66;
+  --quote-bg: #FAFAF7;
+  --code-bg: #F4F3EF;
+  --err: #C8402A;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", var(--font-sans), "Noto Sans SC", sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
 }
 * { box-sizing: border-box; }
 html, body {
@@ -87,14 +89,14 @@ button, input, select { font-family: var(--font-sans); }
   color: var(--ink);
   background: var(--surface);
   border: 1.5px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
 }
 .btn {
   padding: 12px 20px;
   font-size: 16px;
   font-weight: 700;
   border: 1.5px solid var(--accent);
-  border-radius: 6px;
+  border-radius:2px;
   background: transparent;
   color: var(--accent);
   cursor: pointer;
@@ -117,7 +119,7 @@ button, input, select { font-family: var(--font-sans); }
   padding: 8px 12px;
   font-size: 15px;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
   background: var(--surface);
   color: var(--ink);
   cursor: pointer;
@@ -133,7 +135,7 @@ button, input, select { font-family: var(--font-sans); }
   padding: 8px 12px;
   font-size: 15px;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
   background: var(--surface);
   color: var(--ink);
 }
@@ -141,7 +143,7 @@ button, input, select { font-family: var(--font-sans); }
   margin: 16px 0 0;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
   padding: 12px 16px;
 }
 .sec-panel summary { cursor: pointer; font-weight: 700; font-size: 16px; color: var(--slate); }
@@ -160,7 +162,7 @@ button, input, select { font-family: var(--font-sans); }
 .item {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius:2px;
   padding: 20px;
   display: flex;
   flex-direction: column;
@@ -171,7 +173,7 @@ button, input, select { font-family: var(--font-sans); }
 .badge {
   font-size: 14px;
   padding: 4px 8px;
-  border-radius: 4px;
+  border-radius:2px;
   background: var(--tag-bg);
   color: var(--tag-ink);
   font-weight: 700;
@@ -196,7 +198,7 @@ button, input, select { font-family: var(--font-sans); }
   padding: 12px 16px;
   background: var(--quote-bg);
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius:2px;
   font-family: var(--font-serif);
   font-size: 17px;
   line-height: 1.6;
@@ -217,7 +219,7 @@ button, input, select { font-family: var(--font-sans); }
   padding: 12px 16px;
   background: var(--surface-alt);
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius:2px;
   font-size: 15.5px;
   color: var(--muted);
 }
@@ -226,7 +228,7 @@ button, input, select { font-family: var(--font-sans); }
   padding: 12px 16px;
   background: var(--surface-alt);
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius:2px;
   font-size: 17px;
   line-height: 1.62;
   color: var(--ink);
@@ -235,7 +237,7 @@ button, input, select { font-family: var(--font-sans); }
   margin: 0;
   padding: 12px 16px;
   background: var(--code-bg);
-  border-radius: 4px;
+  border-radius:2px;
   font-family: var(--font-mono);
   font-size: 14px;
   line-height: 1.5;
@@ -251,7 +253,7 @@ button, input, select { font-family: var(--font-sans); }
   padding: 36px 24px;
   background: var(--surface);
   border: 2px solid var(--accent);
-  border-radius: 8px;
+  border-radius:2px;
   text-align: center;
 }
 .jt-lock-title { font-size: 24px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
@@ -265,6 +267,24 @@ button, input, select { font-family: var(--font-sans); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 图库站改版 2026-12-02：页头/标题/数据字体覆盖 */
+.wrap{max-width:1400px;padding:32px 24px 64px}
+.brand-title{font-family:var(--font-serif);font-weight:400;color:var(--ink)}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{text-decoration:underline}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+.hero h1{font-family:var(--font-serif);font-weight:400;font-size:40px}
+.btn{border:1px solid var(--line);color:var(--ink);font-weight:400}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.slate{border-color:var(--ink);color:var(--ink)}
+.filter-label{font-family:var(--font-mono);font-size:13px;font-weight:400;letter-spacing:.12em}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:400}
+.badge{font-family:var(--font-mono);font-weight:400}
+.item h2{font-family:var(--font-serif);font-weight:400;font-size:24px}
+.status-bar{font-family:var(--font-mono);font-size:14px}
+.jt-lock{border:1px solid var(--line)}
+.jt-lock-title{font-family:var(--font-serif);font-weight:400;font-size:28px}
 </style>
 </head>
 <body>
