@@ -155,6 +155,12 @@ button, input, select { font-family: var(--font-sans); }
   cursor: zoom-in;
 }
 .item-img-link { display: block; }
+.thumb { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; }
+.modal[hidden] { display: none; }
+.modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-start; justify-content: center; padding: 32px 16px; }
+.modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.65); }
+.modal-panel { position: relative; background: var(--surface); border-radius: 8px; max-width: 860px; width: 100%; max-height: calc(100vh - 64px); overflow: auto; padding: 24px; }
+.modal-x { position: absolute; top: 12px; right: 12px; z-index: 2; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 16px; line-height: 1; cursor: pointer; }
 .sub-en { font-family: var(--font-mono); font-size: 14px; color: var(--muted); margin: 0; }
 .spec-line { font-size: 15px; color: var(--muted); margin: 0; padding-top: 8px; border-top: 1px solid var(--line); }
 .prompt-box {
@@ -269,6 +275,13 @@ button, input, select { font-family: var(--font-sans); }
   <noscript><p>请启用浏览器脚本以交互式检索 1,000 条砼核巨构提示词，或访问<a href="每日更新/每日成果/20261125/砼核巨构_Midjourney美学1000提示词/index.html">静态大字交付总览</a>。</p></noscript>
 </div>
 
+<div id="imgModal" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true">
+    <button type="button" class="modal-x" data-close aria-label="关闭">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
 <script src="concretecore_data/manifest.js"></script>
 <script>
 const ITEMS = [];
@@ -318,40 +331,9 @@ function render() {
 
   const grid = document.getElementById('listGrid');
   grid.innerHTML = slice.map(x => {
-    const mjBlock = (state.mode === 'both' || state.mode === 'mj') ? `<pre class="prompt-box">${esc(x.mj)}</pre>` : '';
-    const cnBlock = (state.mode === 'both' || state.mode === 'cn') ? `<p class="prompt-cn">${esc(x.cn)}</p>` : '';
-    return `<article class="item" data-id="${esc(x.i)}">
-      <div class="item-head">
-        <span class="badge">${esc(x.i)}</span>
-        <span class="badge">${esc(x.an)}</span>
-        <span class="badge">${esc(x.d)}</span>
-        <span class="badge">${esc(x.ar)}</span>
-      </div>
-      <a class="item-img-link" href="images/cc-01/${esc(x.i)}.jpg" target="_blank" rel="noopener"><img class="item-img" src="images/cc-01/${esc(x.i)}.jpg" alt="${esc(x.tc)}" loading="lazy" onerror="this.style.display='none'"></a>
-      <h2>${esc(x.tc)}</h2>
-      <p class="sub-en">${esc(x.te)}</p>
-      <p class="spec-line">光影：${esc(x.lc)} ｜ 尺度：${esc(x.kc)}</p>
-      ${mjBlock}
-      ${cnBlock}
-      <div class="card-actions">
-        <button type="button" class="btn primary copy-mj" data-id="${esc(x.i)}">复制 Midjourney 英文</button>
-        <button type="button" class="btn copy-cn" data-id="${esc(x.i)}">复制中文详版</button>
-      </div>
-    </article>`;
+    const img = 'images/' + x.i.slice(0, 5).toLowerCase() + '/' + x.i + '.jpg';
+    return `<button type="button" class="thumb" data-id="${esc(x.i)}"><img class="item-img" src="${img}" alt="${esc(x.tc)}" loading="lazy" onerror="this.closest('.thumb').style.display='none'"></button>`;
   }).join('');
-
-  grid.querySelectorAll('.copy-mj').forEach(btn => {
-    btn.onclick = () => {
-      const rec = ITEMS.find(r => r.i === btn.dataset.id);
-      if (rec) copyText(rec.mj, btn, '已复制英文');
-    };
-  });
-  grid.querySelectorAll('.copy-cn').forEach(btn => {
-    btn.onclick = () => {
-      const rec = ITEMS.find(r => r.i === btn.dataset.id);
-      if (rec) copyText(rec.cn, btn, '已复制中文');
-    };
-  });
 
   const pb = document.getElementById('pagerBar');
   const btns = [];
@@ -366,6 +348,52 @@ function render() {
     b.onclick = () => { state.page = Number(b.dataset.pg); render(); window.scrollTo({ top: 0, behavior: 'auto' }); };
   });
 }
+
+function openModal(id) {
+  const x = ITEMS.find(r => r.i === id);
+  if (!x) return;
+  const img = 'images/' + x.i.slice(0, 5).toLowerCase() + '/' + x.i + '.jpg';
+  const mjBlock = (state.mode === 'both' || state.mode === 'mj') ? `<pre class="prompt-box">${esc(x.mj)}</pre>` : '';
+  const cnBlock = (state.mode === 'both' || state.mode === 'cn') ? `<p class="prompt-cn">${esc(x.cn)}</p>` : '';
+  const body = document.getElementById('modalBody');
+  body.innerHTML = `<article class="item">
+    <div class="item-head">
+      <span class="badge">${esc(x.i)}</span>
+      <span class="badge">${esc(x.an)}</span>
+      <span class="badge">${esc(x.d)}</span>
+      <span class="badge">${esc(x.ar)}</span>
+    </div>
+    <img class="item-img" src="${img}" alt="${esc(x.tc)}">
+    <h2>${esc(x.tc)}</h2>
+    <p class="sub-en">${esc(x.te)}</p>
+    <p class="spec-line">光影：${esc(x.lc)} ｜ 尺度：${esc(x.kc)}</p>
+    ${mjBlock}
+    ${cnBlock}
+    <div class="card-actions">
+      <button type="button" class="btn primary copy-mj" data-id="${esc(x.i)}">复制 Midjourney 英文</button>
+      <button type="button" class="btn copy-cn" data-id="${esc(x.i)}">复制中文详版</button>
+      <a class="btn" href="${img}" target="_blank" rel="noopener">打开原图</a>
+    </div>
+  </article>`;
+  body.querySelector('.copy-mj').onclick = e => copyText(x.mj, e.currentTarget, '已复制英文');
+  body.querySelector('.copy-cn').onclick = e => copyText(x.cn, e.currentTarget, '已复制中文');
+  document.getElementById('imgModal').hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('imgModal').hidden = true;
+  document.body.style.overflow = '';
+}
+document.getElementById('listGrid').addEventListener('click', e => {
+  const t = e.target.closest('.thumb');
+  if (t) openModal(t.dataset.id);
+});
+document.getElementById('imgModal').addEventListener('click', e => {
+  if (e.target.closest('[data-close]')) closeModal();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeModal();
+});
 
 function bindGroup(rowId, key, attr) {
   document.getElementById(rowId).addEventListener('click', e => {
