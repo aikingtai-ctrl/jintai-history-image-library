@@ -123,7 +123,45 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
 .hlb-nav:hover{border-color:var(--paper);color:#fff}
 .hlb-nav.prev{left:16px}.hlb-nav.next{right:16px}
 .hlb-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:var(--ink);border-top:1px solid rgba(250,250,247,.18);font-size:13pt;color:var(--paper);flex-wrap:wrap;font-family:var(--font-mono)}
-</style></head>
+</style><style>/* 首页结构重做 2026-12-03：Hero / 数据条 / 朝代时间线 / 编号专题索引（方案 A） */
+.topbar{padding-top:18px;padding-bottom:14px}
+.hero{max-width:1400px;margin:0 auto;padding:52px 24px 4px}
+.hero-eyebrow{font-family:var(--font-mono);font-size:12pt;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;margin:0 0 18px}
+.hero-title{font-family:var(--font-serif);font-size:56pt;line-height:1.12;font-weight:400;color:var(--ink);margin:0 0 16px;letter-spacing:.01em}
+.hero-intro{font-size:15pt;line-height:1.7;color:var(--muted);margin:0 0 26px;max-width:760px}
+.search-shell .search-bar{padding-top:20px;padding-bottom:20px}
+.search-input-wrap{padding:4px 18px}
+#q{font-size:16pt;padding:12px 0}
+.quick-sel,.ghost-btn{font-size:14pt;padding:10px 14px}
+.data-strip{max-width:1400px;margin:0 auto;padding:18px 24px;display:flex;gap:28px;flex-wrap:wrap;align-items:baseline;border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:13.5pt;color:var(--ink)}
+.data-strip .ds-label{color:var(--muted);letter-spacing:.18em;font-size:12pt}
+.data-strip #count{font-weight:600}
+.dyn-timeline,.topic-index{max-width:1400px;margin:0 auto;padding:28px 24px 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.sec-head h2{font-family:var(--font-serif);font-size:24pt;font-weight:400;margin:0}
+.sec-head .sec-note{font-family:var(--font-mono);font-size:12pt;color:var(--muted);letter-spacing:.08em}
+.dyn-track{display:flex;gap:10px;overflow-x:auto;padding-bottom:10px}
+.dyn-item{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 16px;border:1px solid var(--line);border-radius:2px;background:var(--surface);cursor:pointer;text-align:left;font:inherit}
+.dyn-item b{font-family:var(--font-serif);font-size:16pt;font-weight:400}
+.dyn-item small{font-family:var(--font-mono);font-size:12pt;color:var(--muted)}
+.dyn-item:hover{border-color:var(--ink)}
+.dyn-item.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.dyn-item.on small{color:rgba(250,250,247,.75)}
+.topic-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+.topic-list li{border-bottom:1px solid var(--line)}
+.topic-list a{display:flex;align-items:baseline;gap:12px;padding:13px 2px;text-decoration:none;color:var(--ink)}
+.topic-list a:hover b{color:var(--accent)}
+.topic-list i{font-family:var(--font-mono);font-style:normal;font-size:12pt;color:var(--accent)}
+.topic-list b{font-family:var(--font-serif);font-size:16pt;font-weight:400}
+.topic-list span{margin-left:auto;font-family:var(--font-mono);font-size:12pt;color:var(--muted);text-align:right}
+@media (max-width:900px){
+.hero{padding:36px 24px 4px}
+.hero-title{font-size:34pt}
+.topic-list{grid-template-columns:1fr}
+.data-strip{gap:16px}
+}
+</style>
+</head>
 <body>
 <header class="topbar">
   <div class="brand">
@@ -138,6 +176,11 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
     <a href="更新记录.html">更新记录</a>
   </nav>
 </header>
+<section class="hero">
+  <p class="hero-eyebrow">中国历史文化图库 · CHINESE HISTORY IMAGE LIBRARY</p>
+  <h1 class="hero-title">中国历史文化图库</h1>
+  <p class="hero-intro">按朝代、人物、服饰、建筑、器物检索中国历史图像，搜索框支持多词空格组合。</p>
+</section>
 <div class="search-shell">
   <div class="search-bar">
     <div class="search-input-wrap">
@@ -159,6 +202,40 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
     <button type="button" id="reset" class="ghost-btn">清除</button>
   </div>
 </div>
+<section class="data-strip" aria-label="数据总览">
+  <span class="ds-label">数据总览</span>
+  <span id="count">加载中…</span>
+  <span id="threeProgress"></span>
+  <span id="yuanmingProgress"></span>
+  <span id="qingProgress"></span>
+</section>
+<section class="dyn-timeline" id="dynTimelineSec">
+  <div class="sec-head"><h2>朝代时间线</h2><span class="sec-note">点朝代筛选并展开细分</span></div>
+  <div class="dyn-track" id="dynTrack" role="list"></div>
+</section>
+<section class="topic-index" id="topicIndex">
+  <div class="sec-head"><h2>专集目录</h2><span class="sec-note">18 个专题 · 直达分卷</span></div>
+  <ol class="topic-list">
+    <li><a href="concretecore.html"><i>01</i><b>砼核巨构</b><span>1,000 提示词专集</span></a></li>
+    <li><a href="dynasty2000.html"><i>02</i><b>薄弱环节与工程配套</b><span>110,000 条总专集</span></a></li>
+    <li><a href="epics.html"><i>03</i><b>古典文学名著与民间史诗</b><span>4,200 组</span></a></li>
+    <li><a href="figures.html"><i>04</i><b>历代历史名人</b><span>41,000 人考证库</span></a></li>
+    <li><a href="machines.html"><i>05</i><b>古代复杂工具机器</b><span>三千件全集</span></a></li>
+    <li><a href="myth5000.html"><i>06</i><b>神话与传说</b><span>7,884 组</span></a></li>
+    <li><a href="hongloumeng.html"><i>07</i><b>红楼梦</b><span>276 组 · 2,457 条</span></a></li>
+    <li><a href="liaozhai.html"><i>08</i><b>聊斋志异</b><span>381 组 · 3,117 条</span></a></li>
+    <li><a href="aesthetic1000.html"><i>09</i><b>唯美电影专区</b><span>3,000 部</span></a></li>
+    <li><a href="arch5680.html"><i>10</i><b>历代建筑</b><span>10,038 座</span></a></li>
+    <li><a href="websearch5000.html"><i>11</i><b>全网搜索考证总馆藏</b><span>183,000 条</span></a></li>
+    <li><a href="weird500.html"><i>12</i><b>怪奇另类电影集锦</b><span>500 部</span></a></li>
+    <li><a href="zhiguai31.html"><i>13</i><b>古代志怪佛道仙传</b><span>57 部故事总集</span></a></li>
+    <li><a href="strange_history.html"><i>14</i><b>历史惊觉古怪事件</b><span>300 宗奇案</span></a></li>
+    <li><a href="film.html"><i>15</i><b>影视参考图集</b><span>金泰 AI 图库</span></a></li>
+    <li><a href="sources.html"><i>16</i><b>影视提示词与来源目录</b><span>金泰 AI 图库</span></a></li>
+    <li><a href="browser.html"><i>17</i><b>分卷浏览</b><span>中国历史文化图库</span></a></li>
+    <li><a href="history-batch.html"><i>18</i><b>2000 张 AI 图片</b><span>GPT Image 进度</span></a></li>
+  </ol>
+</section>
 <div class="adv-wrap">
   <div id="advDrawer" class="adv-drawer" hidden>
       <!-- Row 1: Main Era in strict chronological order -->
@@ -416,11 +493,7 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
 <main>
   <div class="result-bar">
     <div class="result-left">
-      <span id="count">加载中…</span>
       <span id="loadmsg"></span>
-      <span id="threeProgress"></span>
-      <span id="yuanmingProgress"></span>
-      <span id="qingProgress"></span>
       <div class="crumbs" id="crumbs"></div>
     </div>
     <div class="pager">
@@ -1710,5 +1783,51 @@ document.addEventListener('keydown',e=>{
 <script src="history-ai/page26-originals-manifest.js?v=20261130-page26-90" onload="if(typeof render==='function'&&window.DATA?.length)render()"></script>
 <script src="history-ai/specials-views-ui.js?v=20261126-4000"></script>
 <script src="qinhan-live.js?v=20261201-raw-manifest"></script>
-<script id="jt-original-modal-a11y-hlbRaw">(()=>{const link=document.getElementById("hlbRaw");if(!link)return;const sync=()=>{const label=(link.textContent||"").trim();if(label){link.setAttribute("aria-label",label);link.title=label;}const href=link.getAttribute("href");const active=!!href&&href!=="#"&&!/(加载失败|尺寸异常|暂不可用|解析失败|地址无效)/.test(label);link.classList.toggle("jt-original-action-icon",active);if(!href||href==="#")link.setAttribute("aria-disabled","true");else link.removeAttribute("aria-disabled");};sync();new MutationObserver(sync).observe(link,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:["href"]});})();</script></body>
+<script id="jt-original-modal-a11y-hlbRaw">(()=>{const link=document.getElementById("hlbRaw");if(!link)return;const sync=()=>{const label=(link.textContent||"").trim();if(label){link.setAttribute("aria-label",label);link.title=label;}const href=link.getAttribute("href");const active=!!href&&href!=="#"&&!/(加载失败|尺寸异常|暂不可用|解析失败|地址无效)/.test(label);link.classList.toggle("jt-original-action-icon",active);if(!href||href==="#")link.setAttribute("aria-disabled","true");else link.removeAttribute("aria-disabled");};sync();new MutationObserver(sync).observe(link,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:["href"]});})();</script><script>/* 首页朝代时间线 2026-12-03：复用既有筛选函数，不改原有逻辑 */
+(function(){
+  var track=document.getElementById('dynTrack');
+  if(!track) return;
+  function cleanName(chip){
+    var c=chip.cloneNode(true);
+    var sm=c.querySelector('small'); if(sm) sm.remove();
+    return c.textContent.replace(/^[\u2460-\u2468]\s*/,'').trim();
+  }
+  function build(){
+    var chips=document.querySelectorAll('#era-row .chip[data-f="era"]');
+    track.innerHTML='';
+    chips.forEach(function(ch){
+      var v=ch.dataset.v||'';
+      var b=document.createElement('button');
+      b.type='button'; b.className='dyn-item'; b.dataset.era=v;
+      var nm=document.createElement('b');
+      nm.textContent=(v==='')?'全部朝代':cleanName(ch);
+      var sm2=document.createElement('small');
+      var s=ch.querySelector('small'); sm2.textContent=s?s.textContent:'';
+      b.appendChild(nm); b.appendChild(sm2);
+      track.appendChild(b);
+    });
+    syncDyn();
+  }
+  function syncDyn(){
+    var cur=(typeof f!=='undefined'&&f)?(f.era||''):'';
+    track.querySelectorAll('.dyn-item').forEach(function(b){
+      b.classList.toggle('on', b.dataset.era===cur);
+    });
+  }
+  track.addEventListener('click',function(e){
+    var b=e.target.closest('.dyn-item'); if(!b) return;
+    var v=b.dataset.era||'';
+    f.era=(f.era===v&&v!=='')?'':v;
+    f.subdyn=''; showAllSubdyn=false;
+    updateSubdynVisibility(); rebuildStoryDropdown(); syncChipUI(); syncDyn(); apply();
+    setDrawerOpen(true);
+    var dr=document.getElementById('advDrawer');
+    if(dr) dr.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  document.getElementById('advDrawer').addEventListener('click',function(){ setTimeout(syncDyn,0); });
+  document.getElementById('eraSel').addEventListener('change',function(){ setTimeout(syncDyn,0); });
+  build();
+})();
+</script>
+</body>
 </html>
