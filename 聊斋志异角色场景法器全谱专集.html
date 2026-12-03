@@ -6,15 +6,16 @@
 <title>《聊斋志异》角色造型·奇幻场景·法器道具全谱考证专集（381组 · 3,117条提示词）</title>
 <style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
 :root{
-  --paper:#FAFAF7;
-  --ink:#1A1A18;
-  --muted:var(--muted);
-  --line:#E7E4DD;
-  --surface:var(--surface);
+  --paper:#0F0F0E;
+  --ink:#F4F3EE;
+  --muted:#A8A59C;
+  --line:#2B2A26;
+  --surface:#171716;
   --accent:#C8402A;
   --font-serif:"Noto Serif SC", serif;
   --font-sans:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme:dark;
 }
 
 html:not([data-jt-ok="1"]) body{display:none!important}
@@ -36,19 +37,19 @@ input,select,button{font:13.5pt "Microsoft YaHei";padding:8px 14px;border-radius
 input{flex:1;min-width:260px}
 button{cursor:pointer}
 button.primary{background:var(--ink);border-color:var(--ink);color:var(--surface);font-weight:600}
-button.gold{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:600}
+button.gold{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .chip{padding:6px 14px;border-radius:2px;background:var(--surface);border:1px solid var(--line);font-size:13pt;cursor:pointer;color:var(--ink)}
-.chip.on{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:bold}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:bold}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:none}
 .tag{display:inline-block;padding:3px 10px;border-radius:2px;background:var(--paper);color:var(--ink);font-size:12pt;margin-right:6px;margin-bottom:4px;font-weight:600}
-.tag.jade{background:#e3f1ec;color:#18473c}
-.tag.plum{background:#f9e8ec;color:var(--accent)}
-.tag.scn{background:#fff3cd;color:#7a4f01}
-.box{background:#f7faf8;border:1px solid #dce6e0;border-radius:2px;padding:11px;font-size:13pt;color:var(--ink)}
+.tag.jade{background:#1E3A32;color:#9FD4BC}
+.tag.plum{background:#3A232A;color:#E88A76}
+.tag.scn{background:#3A2F14;color:#E8C86A}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:11px;font-size:13pt;color:var(--ink)}
 .box b{color:var(--ink)}
-textarea{width:100%;min-height:215px;background:#fafcfb;color:var(--ink);border:1px solid #c5d3cb;border-radius:2px;padding:11px;font:12.5pt/1.58 "Microsoft YaHei";resize:vertical}
+textarea{width:100%;min-height:215px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:11px;font:12.5pt/1.58 "Microsoft YaHei";resize:vertical}
 .pager{display:flex;gap:14px;align-items:center;margin:18px 0;flex-wrap:wrap}
 @media(max-width:1100px){.grid{grid-template-columns:1fr}}
 
@@ -78,6 +79,19 @@ h1{font-weight:300}
 a{color:var(--ink)}
 a:hover{color:var(--accent)}
 header.top,.topbar{border-bottom:1px solid var(--line)}
+
+
+/* 黑底版 2026-12-03：只改配色 */
+::selection{background:var(--accent);color:#fff}
+/* 口令门（写在 gate script 里，不动 script，用 CSS 覆盖为深底可读） */
+[style*="background:#fff"][style*="border:2px solid #284b45"]{background:var(--surface)!important;border-color:var(--line)!important;color:var(--ink)!important}
+[style*="color:#1d3338"]{color:var(--ink)!important}
+[style*="color:#4a5d54"]{color:var(--muted)!important}
+[style*="border:1.5px solid #6f857b"]{background:var(--surface)!important;color:var(--ink)!important;border-color:var(--line)!important}
+[style*="color:#8a1c1c"]{color:#E8836B!important}
+[style*="background:#fff"]{background:var(--surface)!important}
+/* 卡片内 JS 内联写死的浅色 meta 文字（不动 script） */
+[style*="color:#54655f"]{color:var(--muted)!important}
 
 </style>
 </head>
@@ -128,7 +142,7 @@ header.top,.topbar{border-bottom:1px solid var(--line)}
       </select>
       <button onclick="resetG()">重置筛选</button>
     </div>
-    <div id="infoG" style="font-size:13.5pt;color:#475852;margin:6px 0"></div>
+    <div id="infoG" style="font-size:13.5pt;color:#9DB3A9;margin:6px 0"></div>
     <div class="pager" id="pgGTop"></div>
     <div class="grid" id="gridG"></div>
     <div class="pager" id="pgGBot"></div>
@@ -157,7 +171,7 @@ header.top,.topbar{border-bottom:1px solid var(--line)}
       <span class="chip" onclick="setVChip('纯建筑陈设空镜底图',this)">🖼️ 纯建筑陈设空镜底图 @SCN（200条）</span>
       <span class="chip" onclick="setVChip('道具',this)">🗡️ 法器信物与奇巧配套微距 @PRP（200条）</span>
     </div>
-    <div id="infoP" style="font-size:13.5pt;color:#475852;margin:6px 0"></div>
+    <div id="infoP" style="font-size:13.5pt;color:#9DB3A9;margin:6px 0"></div>
     <div class="pager" id="pgPTop"></div>
     <div class="grid" id="gridP"></div>
     <div class="pager" id="pgPBot"></div>
@@ -167,7 +181,7 @@ header.top,.topbar{border-bottom:1px solid var(--line)}
     <div class="bar">
       <input type="search" id="qL" placeholder="搜索全库既有 161 组《聊斋志异》考证条目（如：画皮、聂小倩、崂山道士、罗刹海市、蒲松龄）…">
     </div>
-    <div id="infoL" style="font-size:13.5pt;color:#475852;margin:6px 0"></div>
+    <div id="infoL" style="font-size:13.5pt;color:#9DB3A9;margin:6px 0"></div>
     <div class="grid" id="gridL"></div>
   </section>
 </main>

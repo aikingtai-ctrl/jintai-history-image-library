@@ -9,7 +9,7 @@
 
 html:not([data-jt-ok="1"]) body{display:none!important}
 :root{
-  --paper:#FAFAF7; --ink:#1A1A18; --muted:#6E6C66; --line:#E7E4DD; --surface:#FFFFFF; --accent:#C8402A;
+  --paper:#0F0F0E; --ink:#F4F3EE; --muted:#A8A59C; --line:#2B2A26; --surface:#171716; --accent:#C8402A; color-scheme:dark;
   --bg:var(--paper); --card:var(--surface); --accent-soft:var(--paper); --warm:var(--accent);
   --cult:var(--accent); --cult-soft:var(--paper);
   --font-serif:"Noto Serif SC","Songti SC",serif;
@@ -27,7 +27,7 @@ header.topbar{max-width:1620px;margin:0 auto;padding:12px 26px 8px;display:flex;
 .topnav{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5pt}
 .topnav a{color:var(--muted)}
 .topnav a:hover{color:var(--accent)}
-.sticky-search{position:sticky;top:0;z-index:20;background:rgba(250,250,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sticky-search{position:sticky;top:0;z-index:20;background:rgba(15,15,14,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .search-wrap{max-width:1620px;margin:0 auto;padding:10px 26px 10px}
 .search-row{display:flex;gap:10px;align-items:center;background:var(--surface);border:1.5px solid var(--line);border-radius:2px;padding:6px 10px 6px 16px}
 .search-row:focus-within{border-color:var(--accent);box-shadow:none}
@@ -36,7 +36,7 @@ header.topbar{max-width:1620px;margin:0 auto;padding:12px 26px 8px;display:flex;
 .pillar-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .ptab{font:13.5pt var(--font-sans);padding:6px 13px;border-radius:2px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;transition:.12s}
 .ptab:hover{border-color:var(--cult)}
-.ptab.on{background:var(--cult);border-color:var(--cult);color:var(--surface);font-weight:700}
+.ptab.on{background:var(--cult);border-color:var(--cult);color:#fff;font-weight:700}
 details.chip-fold{margin-top:8px}
 details.chip-fold summary{cursor:pointer;font-size:13.5pt;color:var(--muted);user-select:none;padding:3px 0}
 .filters-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:2px}
@@ -48,23 +48,23 @@ main{max-width:1620px;margin:0 auto;padding:12px 26px 48px}
 .grid.v2col{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s,border-color .12s}
 .card:hover{transform:none;border-color:var(--cult);box-shadow:none}
-.cover-box{position:relative;width:100%;aspect-ratio:16/9;background:var(--ink);overflow:hidden}
+.cover-box{position:relative;width:100%;aspect-ratio:16/9;background:#0F0F0E;overflow:hidden}
 .cover-box img{width:100%;height:100%;object-fit:cover;display:block}
-.dna-poster{width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;color:var(--surface);position:relative}
+.dna-poster{width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;color:#F4F3EE;position:relative}
 .dna-strips{position:absolute;inset:0;display:flex}
 .dna-strips span{flex:1;height:100%}
-.dna-label{position:relative;z-index:2;background:rgba(26,26,24,.62);padding:5px 10px;border-radius:2px;font-size:12.5pt;display:inline-block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.badge-rank{position:absolute;top:8px;left:8px;z-index:3;background:rgba(26,26,24,.78);color:var(--surface);font-size:12pt;font-weight:700;padding:3px 9px;border-radius:2px}
-.badge-pil{position:absolute;top:8px;right:8px;z-index:3;background:rgba(200,64,42,.9);color:var(--surface);font-size:12pt;font-weight:600;padding:3px 9px;border-radius:2px}
+.dna-label{position:relative;z-index:2;background:rgba(15,15,14,.62);padding:5px 10px;border-radius:2px;font-size:12.5pt;display:inline-block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge-rank{position:absolute;top:8px;left:8px;z-index:3;background:rgba(15,15,14,.78);color:#F4F3EE;font-size:12pt;font-weight:700;padding:3px 9px;border-radius:2px}
+.badge-pil{position:absolute;top:8px;right:8px;z-index:3;background:rgba(200,64,42,.9);color:#F4F3EE;font-size:12pt;font-weight:600;padding:3px 9px;border-radius:2px}
 .card-body{padding:13px 15px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .c-title{font-size:15.5pt;font-weight:700;color:var(--ink);line-height:1.35}
 .c-sub{font-size:13pt;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .c-look{font-size:13.5pt;color:var(--ink);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
 .c-foot{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5pt;color:var(--muted)}
 .pal-dots{display:flex;gap:4px;align-items:center}
-.pal-dots i{display:inline-block;width:15px;height:15px;border-radius:2px;border:1px solid rgba(0,0,0,.15)}
+.pal-dots i{display:inline-block;width:15px;height:15px;border-radius:2px;border:1px solid rgba(244,243,238,.25)}
 dialog#dlg{width:min(1040px,95vw);max-height:90vh;border:1px solid var(--line);border-radius:2px;padding:0;background:var(--surface);color:var(--ink);box-shadow:none}
-dialog#dlg::backdrop{background:rgba(26,26,24,.58)}
+dialog#dlg::backdrop{background:rgba(0,0,0,.72)}
 .dlg-head{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding:16px 22px;display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
 .dlg-head h2{margin:0;font-size:19pt;color:var(--ink)}
 .dlg-close{font:bold 14.5pt var(--font-sans);padding:7px 16px;border-radius:2px;border:1px solid var(--line);background:var(--paper);cursor:pointer}
@@ -92,6 +92,23 @@ main{max-width:1400px}
 .filters-bar button.sec{background:var(--paper);border-color:var(--line);color:var(--ink)}
 .card:hover{transform:none}
 @media(max-width:700px){header.topbar,.search-wrap,main{padding-left:24px;padding-right:24px}}
+</style>
+
+<style>/* 黑底版 2026-12-03：只换配色，结构/功能/JS 不动 */
+
+/* 黑底版：密码门 #jt_lock_box（JS 内联浅色，不动 script，纯 CSS 覆盖） */
+#jt_lock_box{background:#171716!important;color:#F4F3EE!important;border-color:#3f8f7e!important;box-shadow:0 10px 28px rgba(0,0,0,.45)!important}
+#jt_lock_box div[style*="color:#1d3338"]{color:#F4F3EE!important}
+#jt_lock_box div[style*="color:#4a5d54"]{color:#A8A59C!important}
+#jt_lock_box #jt_pw_box{background:#0F0F0E!important;color:#F4F3EE!important;border-color:#3c424f!important}
+#jt_lock_box #jt_pw_box::placeholder{color:#A8A59C!important}
+#jt_lock_box #jt_pw_btn{background:#2e6b5e!important;color:#fff!important}
+#jt_lock_box #jt_pw_err{color:#E0785F!important}
+
+/* JS 注入的详情分析文字深绿（script 不动，CSS 覆盖） */
+#dlg [style*="color:#41504a"]{color:var(--muted)!important}
+
+::selection{background:var(--accent,#C8402A);color:#fff}
 </style>
 </head>
 <body>

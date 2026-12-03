@@ -2,8 +2,8 @@
 <title>中国历史文化图库 · 分卷浏览</title>
 <style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
 
-:root{
-  --paper:#FAFAF7; --ink:#1A1A18; --muted:#6E6C66; --line:#E7E4DD; --surface:#FFFFFF; --accent:#C8402A;
+:root{color-scheme:dark;
+  --paper:#0F0F0E; --ink:#F4F3EE; --muted:#A8A59C; --line:#2B2A26; --surface:#171716; --accent:#C8402A;
   --bg:var(--paper); --card:var(--surface); --accent-soft:var(--paper); --warm:var(--accent);
   --font-serif:"Noto Serif SC","Songti SC",serif;
   --font-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",var(--font-sans),"Noto Sans SC",sans-serif;
@@ -20,7 +20,7 @@ a:hover{text-decoration:underline}
 .topnav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:13.5pt}
 .topnav a{color:var(--muted)}
 .topnav a:hover{color:var(--accent);text-decoration:none}
-.filters{position:sticky;top:0;z-index:30;background:rgba(250,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 26px 12px}
+.filters{position:sticky;top:0;z-index:30;background:rgba(15,15,14,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 26px 12px}
 .filters-inner{max-width:1640px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .search-wrap{flex:1 1 380px;display:flex;align-items:center;background:var(--surface);border:1.5px solid var(--line);border-radius:2px;padding:0 14px}
 .search-wrap:focus-within{border-color:var(--accent);box-shadow:none}
@@ -66,13 +66,25 @@ main{max-width:1400px}
 .card h3{font-family:var(--font-serif);font-weight:400}
 .modal-head h2{font-family:var(--font-serif);font-weight:400}
 .result-bar,.card-foot,.pager{font-family:var(--font-mono)}
-.view-tabs button.active{background:var(--ink);border-color:var(--ink)}
+.view-tabs button.active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .modal-actions button{background:var(--ink);border-color:var(--ink)}
 .modal-actions button.sec{background:var(--surface);color:var(--ink)}
 .ghost-btn:hover{border-color:var(--ink);color:var(--ink)}
 .search-wrap:focus-within{outline:2px solid var(--accent);outline-offset:2px}
 .card:hover{transform:none}
 @media (max-width:760px){.topbar,.filters,main{padding-left:24px;padding-right:24px}}
+</style>
+<style>
+/* 黑底版 2026-12-03（A 组）：口令门禁盒由 JS 内联写死浅色，用 CSS 覆盖为深底可读色（不动 script） */
+#jt_lock_box{background:#171716!important;border-color:#2B2A26!important;color:#F4F3EE!important;box-shadow:0 10px 28px rgba(0,0,0,.45)!important}
+#jt_lock_box [style*="color:#1d3338"]{color:#F4F3EE!important}
+#jt_lock_box [style*="color:#4a5d54"]{color:#A8A59C!important}
+#jt_pw_err{color:#E8705A!important}
+#jt_lock_box input#jt_pw_box{background:#0F0F0E!important;border-color:#A8A59C!important;color:#F4F3EE!important}
+#jt_lock_box button#jt_pw_btn{background:#F4F3EE!important;color:#0F0F0E!important}
+
+/* 黑底版 2026-12-03（A 组）：JS 生成的空态提示由内联 background:#fff 写死，用 CSS 覆盖（不动 script） */
+#grid p[style*="background:#fff"]{background:var(--surface)!important}
 </style>
 </head>
 <body>

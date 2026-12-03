@@ -2,20 +2,20 @@
 <title>影视提示词与来源目录 · 金泰AI 图库</title>
 <style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
 
-:root{color-scheme:light;
-  --bg:#FAFAF7;
+:root{color-scheme:dark;
+  --bg:#0F0F0E;
   --p1:var(--surface);
   --p2:var(--surface);
-  --p3:#FAFAF7;
-  --line:#E7E4DD;
-  --tx:#1A1A18;
+  --p3:#0F0F0E;
+  --line:#2B2A26;
+  --tx:#F4F3EE;
   --mu:var(--muted);
   --ac:#C8402A;
   --ac2:#C8402A;
-  --paper:#FAFAF7;
-  --ink:#1A1A18;
-  --muted:var(--muted);
-  --surface:var(--surface);
+  --paper:#0F0F0E;
+  --ink:#F4F3EE;
+  --muted:#A8A59C;
+  --surface:#171716;
   --accent:#C8402A;
   --font-serif:"Noto Serif SC", serif;
   --font-sans:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -30,7 +30,7 @@ input,select,button{font:inherit;border:1px solid var(--line);border-radius:2px;
 button{cursor:pointer;transition:border-color .14s,background .14s}
 button:disabled{opacity:.4;cursor:not-allowed}
 button:hover{border-color:var(--ac)}
-button.pri{background:var(--ac);color:var(--surface);border-color:var(--ac);font-weight:700}
+button.pri{background:var(--ac);color:#fff;border-color:var(--ac);font-weight:700}
 button.ghost{background:transparent;color:var(--mu)}button.ghost:hover{color:var(--tx)}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 a.button{display:inline-block;border:1px solid var(--line);border-radius:2px;padding:6px 12px;text-decoration:none;margin:3px 6px 3px 0;font-size:17px;background:var(--p2)}
@@ -84,12 +84,12 @@ details.filter-drawer:not([open]){display:none}
 /* GPT Image covers on source work cards, v2 */
 .card .work-cover{position:relative;display:block;margin:-18px -20px 8px;background:#101215;border-bottom:1px solid var(--line);overflow:hidden}
 .card .work-cover img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
-.card .work-cover span{position:absolute;left:10px;bottom:10px;padding:4px 9px;border-radius:2px;background:rgba(13,15,18,.88);color:var(--surface);font-size:14px;font-weight:700}
+.card .work-cover span{position:absolute;left:10px;bottom:10px;padding:4px 9px;border-radius:2px;background:rgba(13,15,18,.88);color:var(--ink);font-size:14px;font-weight:700}
 .card .work-cover:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 
 /* Source cover open triangle, v1 */
 .card .work-cover::before{content:"";position:absolute;right:10px;bottom:10px;z-index:1;width:26px;height:26px;border-radius:2px;background:rgba(26,26,24,.82);pointer-events:none}
-.card .work-cover::after{content:"";position:absolute;right:19px;bottom:18px;z-index:2;width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid var(--surface);pointer-events:none}
+.card .work-cover::after{content:"";position:absolute;right:19px;bottom:18px;z-index:2;width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid #fff;pointer-events:none}
 .card .work-cover:hover::before,.card .work-cover:focus-visible::before{background:rgba(26,26,24,.96)}
 
 /* === Uniform, Crisp Film Cards === */
@@ -99,7 +99,7 @@ details.filter-drawer:not([open]){display:none}
 .card h3{font-size:22px;margin:0;line-height:1.35;color:var(--tx)}
 .card h3.clickable{cursor:pointer}.card h3.clickable:hover{color:var(--ac)}
 .card h3 .yr{font-size:17px;font-weight:400;color:var(--mu);margin-left:4px}
-.en-sub{font-size:15.5px;color:#88847c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.en-sub{font-size:15.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .meta-line{margin:0;font-size:17.5px;color:#c9c4ba;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta-sub{font-size:16px;color:var(--mu)}
 details.ev-fold{margin:0}
@@ -114,12 +114,12 @@ details.ev-fold summary::-webkit-details-marker{display:none}
 .card-acts .ghost{padding:8px 12px;font-size:16.5px}
 
 .pager{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:28px 0 18px}
-.page-nums{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}.pnum{min-width:44px;padding:6px 12px;text-align:center}.pnum.on{background:var(--ac);color:var(--surface);border-color:var(--ac);font-weight:700}.pdots{color:var(--mu);padding:0 4px}.page-jump{display:inline-flex;gap:6px;align-items:center;color:var(--mu);font-size:17px}.page-jump select{min-width:150px;font-size:17px;padding:6px 10px}.page-jump input[type="number"]{flex:0 0 auto;width:90px;min-width:0;text-align:center;font-size:17px;padding:6px 8px}
+.page-nums{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap}.pnum{min-width:44px;padding:6px 12px;text-align:center}.pnum.on{background:var(--ac);color:#fff;border-color:var(--ac);font-weight:700}.pdots{color:var(--mu);padding:0 4px}.page-jump{display:inline-flex;gap:6px;align-items:center;color:var(--mu);font-size:17px}.page-jump select{min-width:150px;font-size:17px;padding:6px 10px}.page-jump input[type="number"]{flex:0 0 auto;width:90px;min-width:0;text-align:center;font-size:17px;padding:6px 8px}
 .empty{padding:48px;text-align:center;color:var(--mu);font-size:20px;grid-column:1/-1}
 
 /* === Collapsed Footer Library Metadata === */
 details.meta-fold{margin-top:28px;border-top:1px solid #262a2f;padding-top:12px;color:var(--mu);font-size:16px}
-details.meta-fold summary{cursor:pointer;user-select:none;color:#7f848a;font-size:15.5px}
+details.meta-fold summary{cursor:pointer;user-select:none;color:var(--muted);font-size:15.5px}
 details.meta-fold .stats{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
 details.meta-fold .stats b{font-size:20px}
 details.meta-fold p{margin:6px 0;font-size:16px}
@@ -150,7 +150,16 @@ header.top,.topbar{border-bottom:1px solid var(--line)}
 
 header.top{background:var(--paper)}
 
-</style></head><body>
+</style><style>
+/* 黑底版 2026-12-03（A 组）：口令门禁盒由 JS 内联写死浅色，用 CSS 覆盖为深底可读色（不动 script） */
+#jt_lock_box{background:#171716!important;border-color:#2B2A26!important;color:#F4F3EE!important;box-shadow:0 10px 28px rgba(0,0,0,.45)!important}
+#jt_lock_box [style*="color:#1d3338"]{color:#F4F3EE!important}
+#jt_lock_box [style*="color:#4a5d54"]{color:#A8A59C!important}
+#jt_pw_err{color:#E8705A!important}
+#jt_lock_box input#jt_pw_box{background:#0F0F0E!important;border-color:#A8A59C!important;color:#F4F3EE!important}
+#jt_lock_box button#jt_pw_btn{background:#F4F3EE!important;color:#0F0F0E!important}
+</style>
+</head><body>
 <header class="top">
  <div class="topbar">
   <div class="brand">

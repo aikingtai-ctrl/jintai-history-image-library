@@ -9,19 +9,19 @@
 
 /* Hallmark · 古代复杂工具机器3000特辑 */
 :root{
-  --paper:#FAFAF7; --ink:#1A1A18; --muted:#6E6C66; --line:#E7E4DD; --surface:#FFFFFF; --accent:#C8402A;
+  --paper:#0F0F0E; --ink:#F4F3EE; --muted:#A8A59C; --line:#2B2A26; --surface:#171716; --accent:#C8402A;
   --bg:var(--paper); --surface-alt:var(--paper); --surface-chip:var(--surface);
   --ink-muted:var(--muted); --ink-soft:var(--muted);
   --border:var(--line); --border-strong:var(--ink);
-  --accent-hover:#A83522; --accent-soft:var(--surface);
+  --accent-hover:#D95F45; --accent-soft:var(--surface);
   --ok-bg:var(--paper); --ok-ink:var(--ink);
   --world-bg:var(--paper); --world-ink:var(--ink);
-  --backdrop:rgba(26,26,24,.56);
+  --backdrop:rgba(0,0,0,.66);
   --shadow-sm:none; --shadow-md:none;
   --font-sans:-apple-system,"PingFang SC",var(--font-sans);
   --font-serif:"Noto Serif SC",serif;
   --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-}
+  color-scheme:dark;}
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -561,7 +561,7 @@ header .brand strong{font-family:var(--font-serif);font-weight:400}
 .stats span,.tag,.pager,.result-status,.card-code{font-family:var(--font-mono)}
 .tag{border:1px solid var(--line)}
 .stats span{border:1px solid var(--line)}
-.chip.on,.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.on,.tab.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .tab{color:var(--ink)}
 .box b{color:var(--ink)}
 a{color:var(--ink)}
@@ -571,12 +571,15 @@ header.min-topbar .topnav a:hover,header.min-topbar .brand a:hover{color:var(--a
 .search-top input:focus,.toolbar input:focus,.bar input:focus,.search-input:focus{outline:2px solid var(--accent);outline-offset:2px}
 .m-card:hover{border-color:var(--ink);transform:none}
 .chip:hover,.v-btn:hover,.btn-secondary:hover{border-color:var(--ink);background-color:var(--surface)}
-.chip.is-active,.v-btn.is-active{background-color:var(--ink);border-color:var(--ink);color:#fff}
+.chip.is-active,.v-btn.is-active{background-color:var(--ink);border-color:var(--ink);color:var(--paper)}
 .btn-primary{background-color:var(--ink);border-color:var(--ink)}
 .btn-primary:hover{background-color:var(--ink);opacity:.85}
 .nav-links a:hover{background-color:var(--surface);border-color:var(--ink)}
 .spec-label{color:var(--ink)}
 
+
+/* 黑底版 2026-12-03：只换配色 */
+::selection{background:var(--accent);color:#fff}
 </style>
 </head>
 <body>

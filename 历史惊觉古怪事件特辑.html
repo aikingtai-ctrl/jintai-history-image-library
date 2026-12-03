@@ -9,27 +9,27 @@
 <style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
 /* Hallmark · archival-vermilion-chronicle | floor | sloplint-clean */
 :root {
-  --paper: #FAFAF7;
-  --bg: #FAFAF7;
-  --surface: #FFFFFF;
-  --surface-alt: #F4F3EF;
-  --ink: #1A1A18;
-  --muted: #6E6C66;
-  --line: #E7E4DD;
+  --paper: #0F0F0E; color-scheme:dark;
+  --bg: #0F0F0E;
+  --surface: #171716;
+  --surface-alt: #1E1E1C;
+  --ink: #F4F3EE;
+  --muted: #A8A59C;
+  --line: #2B2A26;
   --accent: #C8402A;
   --accent-ink: #FFFFFF;
-  --slate: #1A1A18;
-  --tag-bg: #F1EFEA;
-  --tag-ink: #1A1A18;
-  --grade-a-bg: #F6E9E5;
-  --grade-a-ink: #C8402A;
-  --grade-b-bg: #F1EFEA;
-  --grade-b-ink: #1A1A18;
-  --grade-c-bg: #F1EFEA;
-  --grade-c-ink: #6E6C66;
-  --quote-bg: #FAFAF7;
-  --code-bg: #F4F3EF;
-  --err: #C8402A;
+  --slate: #F4F3EE;
+  --tag-bg: #262622;
+  --tag-ink: #F4F3EE;
+  --grade-a-bg: #2E1F1B;
+  --grade-a-ink: #E0785F;
+  --grade-b-bg: #262622;
+  --grade-b-ink: #F4F3EE;
+  --grade-c-bg: #262622;
+  --grade-c-ink: #A8A59C;
+  --quote-bg: #171716;
+  --code-bg: #1E1E1C;
+  --err: #E0785F;
   --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", var(--font-sans), "Noto Sans SC", sans-serif;
   --font-serif: "Noto Serif SC", "Songti SC", "SimSun", serif;
   --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
@@ -276,15 +276,20 @@ button, input, select { font-family: var(--font-sans); }
 .hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
 .hero h1{font-family:var(--font-serif);font-weight:400;font-size:40px}
 .btn{border:1px solid var(--line);color:var(--ink);font-weight:400}
-.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .btn.slate{border-color:var(--ink);color:var(--ink)}
 .filter-label{font-family:var(--font-mono);font-size:13px;font-weight:400;letter-spacing:.12em}
-.chip.on{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:400}
+.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:400}
 .badge{font-family:var(--font-mono);font-weight:400}
 .item h2{font-family:var(--font-serif);font-weight:400;font-size:24px}
 .status-bar{font-family:var(--font-mono);font-size:14px}
 .jt-lock{border:1px solid var(--line)}
 .jt-lock-title{font-family:var(--font-serif);font-weight:400;font-size:28px}
+</style>
+
+<style>/* 黑底版 2026-12-03：只换配色，结构/功能/JS 不动 */
+
+::selection{background:var(--accent,#C8402A);color:#fff}
 </style>
 </head>
 <body>

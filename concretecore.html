@@ -11,19 +11,19 @@
 <title>砼核巨构 Concretecore Megastructure 1,000 提示词专集</title>
 <style>/* Hallmark · brutalist-concretecore | floor | sloplint-clean */
 :root {
-  --paper: #FAFAF7;
-  --bg: #FAFAF7;
-  --surface: #FFFFFF;
-  --surface-muted: #F4F3EF;
-  --ink: #1A1A18;
-  --muted: #6E6C66;
-  --line: #E7E4DD;
+  --paper: #0F0F0E; color-scheme:dark;
+  --bg: #0F0F0E;
+  --surface: #171716;
+  --surface-muted: #1E1E1C;
+  --ink: #F4F3EE;
+  --muted: #A8A59C;
+  --line: #2B2A26;
   --accent: #C8402A;
-  --accent-ink: #FFFFFF;
-  --tag-bg: #F1EFEA;
-  --tag-ink: #1A1A18;
-  --code-bg: #F4F3EF;
-  --err: #C8402A;
+  --accent-ink: #0F0F0E;
+  --tag-bg: #262622;
+  --tag-ink: #F4F3EE;
+  --code-bg: #1E1E1C;
+  --err: #E0785F;
   --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --font-serif: "Noto Serif SC", "Songti SC", "STSong", serif;
   --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
@@ -176,7 +176,7 @@ button, input, select { font-family: var(--font-sans); }
 .thumb .item-img { height: 100%; object-fit: cover; }
 .modal[hidden] { display: none; }
 .modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-start; justify-content: center; padding: 32px 16px; }
-.modal-backdrop { position: absolute; inset: 0; background: rgba(26,26,24,.62); }
+.modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.72); }
 .modal-panel { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 2px; max-width: 860px; width: 100%; max-height: calc(100vh - 64px); overflow: auto; padding: 32px; }
 .modal-x { position: absolute; top: 12px; right: 12px; z-index: 2; width: 32px; height: 32px; border-radius: 2px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 16px; line-height: 1; cursor: pointer; }
 .sub-en { font-family: var(--font-mono); font-size: 14px; color: var(--muted); margin: 0; }
@@ -225,6 +225,11 @@ button, input, select { font-family: var(--font-sans); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+</style>
+
+<style>/* 黑底版 2026-12-03：只换配色，结构/功能/JS 不动 */
+
+::selection{background:var(--accent,#C8402A);color:#fff}
 </style>
 </head>
 <body>

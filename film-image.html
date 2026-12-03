@@ -6,18 +6,19 @@
 <title>查看图片原文件</title>
 <style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
 :root{
-  --paper:#FAFAF7;
-  --ink:#1A1A18;
-  --muted:var(--muted);
-  --line:#E7E4DD;
-  --surface:var(--surface);
+  --paper:#0F0F0E;
+  --ink:#F4F3EE;
+  --muted:#A8A59C;
+  --line:#2B2A26;
+  --surface:#171716;
   --accent:#C8402A;
   --font-serif:"Noto Serif SC", serif;
   --font-sans:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme:dark;
 }
 
-body{margin:0;background:#111;color:#eee;font:16px system-ui,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px system-ui,sans-serif}
 header{padding:12px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 a{color:var(--accent)}
 img{display:block;max-width:100%;height:auto;margin:auto}
@@ -33,6 +34,10 @@ header.top,.topbar{border-bottom:1px solid var(--line)}
 
 body{background:var(--paper);color:var(--ink)}
 a{color:var(--accent)}
+
+
+/* 黑底版 2026-12-03：只改配色 */
+::selection{background:var(--accent);color:#fff}
 
 </style>
 </head>

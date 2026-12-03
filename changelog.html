@@ -19,12 +19,12 @@
 <title>金泰 AI · 全站更新记录与扩容台账（最新倒序）</title>
 
 <style>/* 图库站改版 2026-12-02：纸白/墨色设计系统 */
-:root{
-  --paper:#FAFAF7;
-  --ink:#1A1A18;
-  --muted:var(--muted);
-  --line:#E7E4DD;
-  --surface:var(--surface);
+:root{color-scheme:dark;
+  --paper:#0F0F0E;
+  --ink:#F4F3EE;
+  --muted:#A8A59C;
+  --line:#2B2A26;
+  --surface:#171716;
   --accent:#C8402A;
   --font-serif:"Noto Serif SC", serif;
   --font-sans:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -80,9 +80,9 @@ header p{margin:6px 0;font-size:18pt;color:var(--muted)}
 
 .fbtn.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 
-#kw{flex:1;min-width:280px;font:19pt "Microsoft YaHei",sans-serif;padding:10px 16px;border:1.5px solid #8c9c95;border-radius:2px;background:var(--surface);color:var(--ink)}
+#kw{flex:1;min-width:280px;font:19pt "Microsoft YaHei",sans-serif;padding:10px 16px;border:1.5px solid #5C665F;border-radius:2px;background:var(--surface);color:var(--ink)}
 
-.rec-card{background:var(--surface);border:2px solid #d6cebe;border-radius:2px;padding:24px 28px;margin-bottom:20px;box-shadow:none}
+.rec-card{background:var(--surface);border:2px solid #4A463A;border-radius:2px;padding:24px 28px;margin-bottom:20px;box-shadow:none}
 
 .rec-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:10px}
 
@@ -92,17 +92,17 @@ header p{margin:6px 0;font-size:18pt;color:var(--muted)}
 
 .pill-sm{font-size:15pt;padding:2px 10px;margin-top:4px}
 
-.cat-tag.crimson,.pill-sm.crimson{background:#fae6e6;color:var(--accent)}
+.cat-tag.crimson,.pill-sm.crimson{background:rgba(200,64,42,.16);color:#E8705A}
 
-.cat-tag.red,.pill-sm.red{background:#fff0db;color:#944d00}
+.cat-tag.red,.pill-sm.red{background:rgba(212,141,0,.16);color:#E0A83C}
 
-.cat-tag.green,.pill-sm.green{background:#e4f0ea;color:#1b4d3e}
+.cat-tag.green,.pill-sm.green{background:rgba(47,138,90,.16);color:#7BC9A3}
 
-.cat-tag.purple,.pill-sm.purple{background:#efe7fa;color:#54287d}
+.cat-tag.purple,.pill-sm.purple{background:rgba(120,80,180,.18);color:#B79CED}
 
-.rec-card h3{margin:6px 0 14px;font-size:22.5pt;color:#162b30;line-height:1.42}
+.rec-card h3{margin:6px 0 14px;font-size:22.5pt;color:var(--ink);line-height:1.42}
 
-.rec-metrics{background:#f9f7f2;border-left:6px solid var(--ink);padding:12px 18px;border-radius:0 2px 2px 0;font-size:18.5pt;margin-bottom:14px}
+.rec-metrics{background:var(--paper);border-left:6px solid var(--ink);padding:12px 18px;border-radius:0 2px 2px 0;font-size:18.5pt;margin-bottom:14px}
 
 .rec-metrics div{margin:4px 0}
 
@@ -116,7 +116,7 @@ header p{margin:6px 0;font-size:18pt;color:var(--muted)}
 
 .act-btn:hover{opacity:.9}
 
-footer{font-size:17pt;color:#5a6864;padding-bottom:48px}
+footer{font-size:17pt;color:var(--muted);padding-bottom:48px}
 
 @media(max-width:900px){
 
@@ -143,7 +143,7 @@ header.top,.topbar{border-bottom:1px solid var(--line)}
 header{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line);border-radius:0}
 header p{color:var(--muted)}
 .top-nav a{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
-.top-nav a:hover,.top-nav a.gold{background:var(--ink);color:#fff;border-color:var(--ink)}
+.top-nav a:hover,.top-nav a.gold{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .kpi-box{background:var(--paper);border:1px solid var(--line)}
 .kpi-box b{color:var(--accent)}
 .kpi-box span{color:var(--muted)}
@@ -154,6 +154,15 @@ header p{color:var(--muted)}
 
 </style>
 
+<style>
+/* 黑底版 2026-12-03（A 组）：口令门禁盒由 JS 内联写死浅色，用 CSS 覆盖为深底可读色（不动 script） */
+#jt_lock_box{background:#171716!important;border-color:#2B2A26!important;color:#F4F3EE!important;box-shadow:0 10px 28px rgba(0,0,0,.45)!important}
+#jt_lock_box [style*="color:#1d3338"]{color:#F4F3EE!important}
+#jt_lock_box [style*="color:#4a5d54"]{color:#A8A59C!important}
+#jt_pw_err{color:#E8705A!important}
+#jt_lock_box input#jt_pw_box{background:#0F0F0E!important;border-color:#A8A59C!important;color:#F4F3EE!important}
+#jt_lock_box button#jt_pw_btn{background:#F4F3EE!important;color:#0F0F0E!important}
+</style>
 </head>
 
 <body>

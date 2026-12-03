@@ -39,39 +39,39 @@ else lockDom();
 /* Hallmark · gallery-ivory-aesthetic3000 | floor | sloplint-clean */
 :root{
 
-  --bg:#FAFAF7;
+  --bg:#0F0F0E;
 
-  --surface:var(--surface);
+  --surface:#171716;
 
-  --surface-muted:#FAFAF7;
+  --surface-muted:#1E1E1D;
 
-  --surface-warm:#FAFAF7;
+  --surface-warm:#1A1A19;
 
-  --ink:#1A1A18;
+  --ink:#F4F3EE;
 
-  --muted:var(--muted);
+  --muted:#A8A59C;
 
-  --line:#E7E4DD;
+  --line:#2B2A26;
 
-  --line-strong:#E7E4DD;
+  --line-strong:#3A3935;
 
   --accent:#C8402A;
 
   --accent-hover:#C8402A;
 
-  --accent-ink:var(--surface);
+  --accent-ink:#FFFFFF;
 
-  --tag-bg:#FAFAF7;
+  --tag-bg:#2A1D19;
 
-  --tag-ink:#C8402A;
+  --tag-ink:#E0785F;
 
-  --code-bg:#FAFAF7;
+  --code-bg:#171716;
 
   --shadow-modal:none;
 
-  --backdrop:rgba(26,26,24,.48);
+  --backdrop:rgba(0,0,0,.66);
 
-  --err:#C8402A;
+  --err:#E0785F;
 
   --font-serif:"Noto Serif SC", serif;
 
@@ -79,8 +79,11 @@ else lockDom();
 
   --font-mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --paper:#FAFAF7;
-}
+  --paper:#0F0F0E;
+
+  --accent:#C8402A;
+  --accent-hover:#C8402A;
+  color-scheme:dark;}
 *, *::before, *::after { box-sizing: border-box; }
 html { background: var(--bg); color: var(--ink); overflow-x: clip; }
 body {
@@ -306,7 +309,7 @@ button:disabled, .btn:disabled, .btn-sm:disabled, .tab-btn:disabled { opacity: 0
   padding: 4px 8px;
   border-radius:2px;
   background: var(--ink);
-  color: var(--accent-ink);
+  color: var(--paper);
   font-size: 12px;
   font-weight: 700;
 }
@@ -572,6 +575,10 @@ a{color:var(--ink)}
 a:hover{color:var(--accent)}
 header.top,.topbar{border-bottom:1px solid var(--line)}
 
+
+/* 黑底版 2026-12-03：只换配色 */
+::selection{background:var(--accent);color:#fff}
+.jt-lock-form input{background:#0F0F0E;color:#F4F3EE}
 </style>
 </head>
 <body>
