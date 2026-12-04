@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T06:50:16.103167+08:00",
+  "updated_at": "2026-12-05T07:25:04.074850+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9781,6 +9781,13 @@
       "sha256": "a5de64af1526f2c4a2e15c9c2a3239f9c6274193bb6f9127d87cecc547a5b916",
       "reason": "哭泣女子被男子拥抱的画面中女性与图1外貌差异明显，不能认作 Maria 与 Sigmund 的另一个场次。",
       "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "north-by-northwest-1959",
+      "src": "film-ai/north-by-northwest-1959.jpg",
+      "sha256": "c0ca6745fd0c520f59383f64d8ef0cb1cc7dd98d478ca76ee5e001b0bae0cc1c",
+      "reason": "旧图仅呈现写有 Thomas Greene 的包裹收件标签；AFI 片目主线为 Roger Thornhill 被误认为 George Kaplan，旧图缺乏可核实的本片关联。以五张已审 GPT Image 原创概念图替换。",
+      "evidence": "固定 Git blob a19af9a0ddbf5c7a143808c02722e664c42bf848 与原字节 SHA-256；AFI 1959《North by Northwest》片目及剧情"
     }
   ]
 }
