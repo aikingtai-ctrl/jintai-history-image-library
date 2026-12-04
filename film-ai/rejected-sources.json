@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T02:57:48.463138+08:00",
+  "updated_at": "2026-12-05T04:34:02.463646+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9515,6 +9515,13 @@
       "sha256": "c9475ecbe070df7a1d3251f5f90432948fd99568eb1ee44e17b761b06d828263",
       "reason": "原工作图为黑白男子近景，与 AFI 记载的本片彩色影像不符；片目关联未证，不进入五图画廊。",
       "evidence": "2026-12-05 原 Git 字节 PNG 及目视审查；固定历史提交 c7ee584bf143a69d5d63825ec30e64ad6654f808"
+    },
+    {
+      "wid": "the-truman-show-1998",
+      "src": "film-ai/representatives-20261127-b20/the-truman-show-1998.jpg",
+      "sha256": "366590b3b970851c3f46aaf15d810077240670a2829d91aa9db5f416b46d3b42",
+      "reason": "旧图为撕纸孔后人物眼部特写；仅凭画面无法证实与 1998 年《楚门的世界》成人主角故事的关联，来源及片目对应未证。以五张已审 GPT Image 原创概念图替换。",
+      "evidence": "固定 Git blob 051182331744ba18057ba04f3c52545f628e274b 与原字节 SHA-256；Paramount 官方剧情和 AFI 片目"
     }
   ]
 }
