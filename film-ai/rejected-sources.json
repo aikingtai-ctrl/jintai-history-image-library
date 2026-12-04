@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T21:16:08.694267+08:00",
+  "updated_at": "2026-12-04T23:19:24.776294+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9221,6 +9221,13 @@
       "sha256": "20b50f4970dbbbf67b0c9098bd633a6278523b35bde3c76ae6279554dc4662d3",
       "reason": "旧片目年份1985与Criterion 1986冲突，已并入src-efa74c98365be9cf规范ID；旧路径不再独立展示。",
       "evidence": "第十一批原图审计；第76批新旧原图SHA与同片别名校验"
+    },
+    {
+      "wid": "src-3394e85171c12c18",
+      "src": "film-ai/src-3394e85171c12c18.jpg",
+      "sha256": "50f167c8f576c03150caf0bf021e06727803c2694f7a086944abfc6dc3a26be0",
+      "reason": "1985《紫色》两条同片 WID 共用同一旧 JPG，来源与模型未证；已由五张不同的 GPT Image 概念图替换。",
+      "evidence": "2026-12-04 下一部选题只读审计；网页两卡同图及 Git 原始字节 SHA"
     }
   ]
 }
