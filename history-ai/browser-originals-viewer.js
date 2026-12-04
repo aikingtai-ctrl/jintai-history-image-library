@@ -5,7 +5,7 @@
 (() => {
   'use strict';
   const DIRECT_FILES = [
-    'browser-originals-manifest.js', 'three-manifest.js',
+    'browser-originals-manifest.js', 'gemini-originals-manifest.js', 'three-manifest.js',
     'architecture-gpt-manifest.js', 'architecture-manifest.js',
     'people-manifest.js', 'southern-song-manifest.js',
     'southern-song-gpt-manifest.js', 'minguo-folk16-manifest.js',
@@ -19,7 +19,7 @@
     'gpt-image-manifest.js', 'yuanming-manifest.js'
   ];
   const MAPS = [
-    'JINTAI_BROWSER_IMAGES', 'JINTAI_THREE_IMAGES',
+    'JINTAI_BROWSER_IMAGES', 'JINTAI_GEMINI_IMAGES', 'JINTAI_THREE_IMAGES',
     'JINTAI_ARCH_GPT_IMAGES', 'JINTAI_ARCH_IMAGES',
     'JINTAI_PEOPLE_IMAGES', 'JINTAI_SHANHAIJING_GPT_IMAGES',
     'JINTAI_SOUTHERN_SONG_IMAGES', 'JINTAI_MINGUO_FOLK16_IMAGES',
