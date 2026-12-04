@@ -182,7 +182,13 @@ jobs:
           assert "history-ai/myth-originals-manifest.js" in idx_html and "JINTAI_MYTH_IMAGES?.[id]" in idx_html, "Myth original mapping missing"
           assert "full.onload" in idx_html and "native.width" in idx_html, "Original lightbox dimension gate missing"
           assert "history-ai/browser-originals-manifest.js" in idx_html and "window.JINTAI_BROWSER_IMAGES?.[id]||" in idx_html, "Accepted browser originals missing from index"
-          assert "history-ai/browser-originals-viewer.js" in brw_html, "Browser original viewer missing"
+          viewer_source = git_bytes("show", "HEAD:history-ai/browser-originals-viewer.js").decode("utf-8").replace("\r\n", "\n").strip()
+          browser_normalized = brw_html.replace("\r\n", "\n")
+          inline_viewer = 'data-jintai-browser-viewer-inline="20261204"' in brw_html
+          assert ("history-ai/browser-originals-viewer.js" in brw_html or
+                  (inline_viewer and viewer_source in browser_normalized)), "Browser original viewer missing or stale"
+          if inline_viewer:
+              subprocess.run(["node", "--check", "-"], input=viewer_source.encode("utf-8"), check=True)
           browser_js = git_bytes("show", "HEAD:history-ai/browser-originals-manifest.js").decode("utf-8")
           assert browser_js.startswith("window.JINTAI_BROWSER_IMAGES="), "Browser original manifest invalid"
           browser_images = json.loads(browser_js.split("=", 1)[1].rstrip(";\n"))
