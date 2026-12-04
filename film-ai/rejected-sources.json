@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T16:19:23.396584+08:00",
+  "updated_at": "2026-12-04T14:58:15.950809+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -8479,6 +8479,237 @@
       "sha256": "1e6100720816bdd4e565ebc075438ec13bbb628af391b773a8d844917e09a440",
       "reason": "黑白家庭餐桌四人镜头可为战争时期日常，但身份和独立场次未核。",
       "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e35042d2bcd53dc6",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-e35042d2bcd53dc6.webp",
+      "sha256": "e92c920f41c196cd6a325465ba670e19cde3d87d0e7564a94977e4910640ef0a",
+      "reason": "与已准入规范片图1原始SHA及pHash和dHash完全相同，不可再次计作新剧照。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e35042d2bcd53dc6",
+      "src": "film-ai/src-e35042d2bcd53dc6.jpg",
+      "sha256": "51081dff5cd7cc2517e96d670343ea9ec856e8f4556e09d34b41ef2116562a20",
+      "reason": "乘象远景虽符合印度背景，但不能核实人物或剧情场次；须归到规范片再核。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e36c24b6d0df189b",
+      "src": "film-ai/quality-reviewed/src-e36c24b6d0df189b.png",
+      "sha256": "8ec788e9e2810489412e8c0f55fe02370ce7009f9d8c91a55b4f3f4c3631cf93",
+      "reason": "黑白餐桌两人有年代感，但缺可核人物和具体场次锚点。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e36c24b6d0df189b",
+      "src": "film-ai/src-e36c24b6d0df189b.jpg",
+      "sha256": "a7192016cb5e3341d780eb62254475520a7c049778cc9e4acfdcc6ade03e356f",
+      "reason": "上部拥抱照下部纯黄块，是拼接海报式图像，不是可用的独立场景。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e3eeca2343150807",
+      "src": "film-ai/src-e3eeca2343150807.jpg",
+      "sha256": "210285933958a695b4f9638bf58cc1aadc07d3874bd0df420c7deec6a2fdd8da",
+      "reason": "搬运袋装货物或可暗示零工，但来源无该职业或场次证据，人物亦未核。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e4223a1a46a87375",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-noirs-matins-2025-gpt.webp",
+      "sha256": "c1bde577a9f958597ea7fbd7e23b1442bc39a49dc36d9d01c959737bf23c5889",
+      "reason": "空屋可联想到搬家，但缺人物和事件锚点。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e4223a1a46a87375",
+      "src": "film-ai/src-e4223a1a46a87375.jpg",
+      "sha256": "5d374abc8d465e3ee1b8f81a085d07344dede42dd17eec920d78bbf192dc7776",
+      "reason": "受伤女子水边特写与片方描述的两兄弟及搬家主线无从相连。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e4276481c2635cee",
+      "src": "film-ai/src-e4276481c2635cee.jpg",
+      "sha256": "43fd9a6bff224226f8ffdaa2988c5c9c80d7be1eb306839c4770a6c67309e6b1",
+      "reason": "战争群像与军旅前史相关但无Bob或Phil身份和具体场次证据。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e4614e43aa19594b",
+      "src": "film-ai/src-e4614e43aa19594b.jpg",
+      "sha256": "2f6a2f4627aa9ed8427d6361ccc242243ae3dd8d27a012fb1e8760f1d635ab44",
+      "reason": "画面内含影片片名字样与海报式摆拍，不是独立剧照场景。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e476d2475dd2e705",
+      "src": "film-ai/src-e476d2475dd2e705.jpg",
+      "sha256": "05a528daa6e81c2d6bde2b6c40698d0b6cf877bc658be3000b33f4062d644d2c",
+      "reason": "白底窄条眼部拼贴是抽象平面设计，缺完整电影场景。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e4a3097a243ca70d",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-e4a3097a243ca70d.webp",
+      "sha256": "c5daf372870c04ca2a659b827b8b1eec31177fa93c84e425a1fd4a1620349d4b",
+      "reason": "雾山武侠人物过远，无法识别本片角色或独特事件。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e50353494fa02d1a",
+      "src": "film-ai/quality-reviewed/src-e50353494fa02d1a.png",
+      "sha256": "e55b1d9e43ec696349e6192b3a693f618f271006c0d4a711d1152e680a6724fa",
+      "reason": "停车场里的年轻东亚面孔无法对应官方主演与主角，容易误导身份。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e50353494fa02d1a",
+      "src": "film-ai/src-e50353494fa02d1a.jpg",
+      "sha256": "28b33dec1655886aee2ceaf4a44cee8e578b5b98a550f0df81be426103089cdd",
+      "reason": "玻璃楼体上叠片名是标题图，不是剧情画面。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e53017e5ba410ee4",
+      "src": "film-ai/src-e53017e5ba410ee4.jpg",
+      "sha256": "5a634bb7080427a5ff3a42a83de0768ebfd19fc0e64abaf377f5c3775452bc68",
+      "reason": "紫色签名墙前单人宣传照缺纪录片叙事场次，而且人物身份未证。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e55a87c80e7ee648",
+      "src": "film-ai/shots/YS-20261106F4-CL68-src-e55a87c80e7ee648-006.webp",
+      "sha256": "4381f93582db7c369ce6b44814d04739908d9e67cebd34854a15bc2ba2cffd36",
+      "reason": "雨夜站台的人物背影只表现泛化逃亡，缺六号或影片事件锚点。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e55a87c80e7ee648",
+      "src": "film-ai/src-e55a87c80e7ee648.jpg",
+      "sha256": "76d2cf90bed9f4b4118f50f20ffa6bafce393a012e5b36823ecee5aca707da59",
+      "reason": "地道胡须男性近景无法对应官方核心人物造型，极易错认。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e5a1ba2f3d30dca0",
+      "src": "film-ai/src-e5a1ba2f3d30dca0.jpg",
+      "sha256": "1976d5f6c194de0c0228c2b18d3fd317ab47af601d594cc8469b22c5426bc5bd",
+      "reason": "树旁对峙沿用通用短片造型，缺1993年长片独有情节锚点。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e5d50450f0ee3235",
+      "src": "film-ai/quality-reviewed/src-e5d50450f0ee3235.png",
+      "sha256": "2bbdc83b559cc59cd9200177f4ae2397d8d323e7b705f4ed618ec5082cfa2396",
+      "reason": "少年、树林造型接近泛化童话插画，和官方3D角色及世界设定有明显差异。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e5d50450f0ee3235",
+      "src": "film-ai/src-e5d50450f0ee3235.jpg",
+      "sha256": "c961189ac7c7b34dc5c77e80b5b4a281f4c345b72cdf85fdeccf3feab1317b62",
+      "reason": "真人配音棚与画中画角色头像是幕后宣传拼贴，并非动画内场景。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e66ab5f9b139a52f",
+      "src": "film-ai/src-e66ab5f9b139a52f.jpg",
+      "sha256": "d07adf25e5c7a92de7615d068f36006e1860c628998aa99f7dc80e947a16570a",
+      "reason": "黑白远处风车建筑与彩色石像磨坊的作品视觉不符，缺人物身份。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e6c059eb3c4bb657",
+      "src": "film-ai/src-e6c059eb3c4bb657.jpg",
+      "sha256": "4ac0e8f520bcaf7839e3a77eea072a04868d2b67c061538f2c337888c553d196",
+      "reason": "红发女子窗边特写缺对应角色、场次与年代锚点。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e6eb9bd229303c75",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-mary-anning-2025-gpt.webp",
+      "sha256": "a926b4d07bbe8081156585b1b3b4b58742068bbf6e004e9215975b258a8754e3",
+      "reason": "纯写实海岸化石照片与影片2D动画媒介不符，且无角色。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e7890861abfdf449",
+      "src": "film-ai/src-e7890861abfdf449.jpg",
+      "sha256": "0c1461baba390e5fd1465397867db2c38c766c3b04fa7bf9caa70d3d7c55ee9a",
+      "reason": "霓虹光下全员正面列队更像宣传肖像，缺具体剧情动作。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e7e48013b2c070e1",
+      "src": "film-ai/decks/film-src-e7e48013b2c070e1.webp",
+      "sha256": "7479f183d31c2d18b930c78fce4cbcd04650a933996e51c54ea74ffd1353659b",
+      "reason": "投影、巨影属于实验影像语汇，但未找到本片逐镜来源核对。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e7e48013b2c070e1",
+      "src": "film-ai/src-e7e48013b2c070e1.jpg",
+      "sha256": "6b330633229aeaec754d52831b61cd71cee9aa21be6652d8fc13a6665c979a8f",
+      "reason": "暗场白衣女子形象缺该短片角色或场次证据。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e7ee6819110d16df",
+      "src": "film-ai/src-e7ee6819110d16df.jpg",
+      "sha256": "24a7960e47f54a6c791bd88d26fe27126437235e3343baffa28fcdf85ce3bdbf",
+      "reason": "蛇袭击图右上有醒目黄色遮挡块，无法作完整场景图。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e807fb4efc68333c",
+      "src": "film-ai/src-e807fb4efc68333c.jpg",
+      "sha256": "330d7472d2efd09934e9dbbac3ba24ea2bee7ab0d0e6ca2e89c1a519d0e0b7f6",
+      "reason": "金发女子单人近景无乐队、人物身份和独立事件证据。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e817a7cc1befb0ba",
+      "src": "film-ai/shots/YS-20261118-GR-src-e817a7cc1befb0ba-01.webp",
+      "sha256": "735e0a2651c2fcc967be3984a6de70fba8070cabede5543e40542e27187f7c3d",
+      "reason": "战地群像年代与题材相符，但无法核实具体战役和人物。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e817a7cc1befb0ba",
+      "src": "film-ai/src-e817a7cc1befb0ba.jpg",
+      "sha256": "beee13fa8846888f11273a0e93ae9c164883d199fff0d376e5eeffd354b9d15c",
+      "reason": "现代废弃厂房中的老人和朝鲜战争年代片设明显脱节。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e81e74f1698dbc86",
+      "src": "film-ai/src-e81e74f1698dbc86.jpg",
+      "sha256": "12debe25a8af20bfc1cb1b2d805ac5af94e7962a74c510e53c2e6ea1a62f683f",
+      "reason": "金发歌手特写未核为Carlo，且与图1同为演唱表演，场面多样性不足。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e87056298890ac64",
+      "src": "film-ai/src-e87056298890ac64.jpg",
+      "sha256": "8392bebb930a96d3301ea8965b53691ebfcfa87cd62a63bbee0ecb9259cc87d4",
+      "reason": "几乎全黑的野地远景缺人物、行动和可读细节。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e8bf4b4038138c9c",
+      "src": "film-ai/src-e8bf4b4038138c9c.jpg",
+      "sha256": "77f054f959c991a9011a52b33de1f5b13044272f276e007055c95fe12aab69c2",
+      "reason": "竖幅两名金发女孩可能是姐妹，但缺可核身份且横向画面留大黑边。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e8cf02c49989de22",
+      "src": "film-ai/src-e8cf02c49989de22.jpg",
+      "sha256": "7fb472a71ab66b11d56888d1ece9ba09a8eaf23a872ba07cfae34b330cd96a51",
+      "reason": "雾中轨道和远人缺李斯特身份及具体叙事锚点。",
+      "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
