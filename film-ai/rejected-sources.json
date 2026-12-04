@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T15:03:57.511363+08:00",
+  "updated_at": "2026-12-02T16:19:23.396584+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -8276,6 +8276,209 @@
       "sha256": "3d140e0a00d910eecc4cd726f1375b652bae9a98ed75a7f1b18a8286b6a2f568",
       "reason": "彩色西装男子对麦克风讲话，与1956年黑白孟加拉故事人物和制式冲突。",
       "evidence": "第七十批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-ce73aaad4c92697b",
+      "src": "film-ai/src-ce73aaad4c92697b.jpg",
+      "sha256": "0e7975928dabaaeafed6fd15021ed4db0d8a4888e00100ef9f76c732ecf19918",
+      "reason": "墨镜皮衣白人男子站在现代热带夜街，与1982年上海青年工人电影的人物和地点冲突，疑串片。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf0084f6604677b9",
+      "src": "film-ai/src-cf0084f6604677b9.jpg",
+      "sha256": "7b3428e4543aef71a454d0fbc5e4aebfb3644647209d0c5da8d252f6a94ddea4",
+      "reason": "破衣青年独处绿色走廊，无哥斯拉、核危机或可核角色身份，不能作为第二场的可靠依据。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf1b3e4f3ae06b8e",
+      "src": "film-ai/src-cf1b3e4f3ae06b8e.jpg",
+      "sha256": "068467493d11d17e26d6c362728eae53e01b807b257b1cad5fb827b6fff41899",
+      "reason": "彩色旋涡前的杂志女明星肖像缺可核的Becky、Rebeca或案件动作，或只是宣传平面物。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf2c0001bdbaef65",
+      "src": "film-ai/src-cf2c0001bdbaef65.jpg",
+      "sha256": "3fabde4ca909ccb1da454991fc7d9649da696406e320916b50474fcaa1e0c4e8",
+      "reason": "真实摄影斑点狗抢礼帽是真人影像，与1961动画电影制式冲突，疑混入后续真人版。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf53fa62c7218859",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-chain-reactions-2024-gpt.webp",
+      "sha256": "4e45f098ed0926d4e299814449184a388f78e9d977de363fefa819f743399ab8",
+      "reason": "戴眼镜女子在电影剪辑台看胶片可表影评研究，但无法核为五位受访者或纪录片片段。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf53fa62c7218859",
+      "src": "film-ai/src-cf53fa62c7218859.jpg",
+      "sha256": "4a2eb2786c066fd60166b37784786ac830c36c33bf93e1fb4bb6bf89fb75bc06",
+      "reason": "黑白旧式女性证件肖像无可辨受访者、电影史素材来源或1974年影片关联，疑从泛旧影像误配。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf54fa840ba88c20",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-cf54fa840ba88c20.webp",
+      "sha256": "fc7462b8d92644c1ade2048803501119d23450d77cd986ae3c98e0f5a514f3d2",
+      "reason": "雪豹原图SHA-256与第七批已审规范片born-in-china-2016图1完全相同；来源别名不应再建一张影片卡。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf54fa840ba88c20",
+      "src": "film-ai/src-cf54fa840ba88c20.jpg",
+      "sha256": "76a134c6735494aa3ab17381e68db90aed30d7817e1d493bb25a51e5d088e59b",
+      "reason": "丹顶鹤湿地日落符合迪士尼片目提到的串联意象，但必须转规范片目核对而非在来源别名下上架。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf7b6ae79f0188d4",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-sound-of-metal-2020-gpt.webp",
+      "sha256": "adb8dcf68483ec19b50d958bc8fd95496b795347c3cbcab3036118495bd7e28f",
+      "reason": "空排练室只有鼓组和军鼓，虽对应职业却无Ruben、失聪变化或独立叙事事件。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cf7b6ae79f0188d4",
+      "src": "film-ai/src-cf7b6ae79f0188d4.jpg",
+      "sha256": "f71d97234ff1c75a2b5327939158aad5abcddbf6126a6cf472ea33c018b96b9e",
+      "reason": "金发青年在教室手语交流可能处于聋人社群，但不可核为Ruben或具体配角，不能冒充演员原片镜头。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-cfc3dc9f16cd10ad",
+      "src": "film-ai/src-cfc3dc9f16cd10ad.jpg",
+      "sha256": "d46a34776e9c950c85ece7564dd33c65e815412e3a470ccf1716c7abcc2e8881",
+      "reason": "同样是绷带男子独立摆姿，虽制式相符但缺与图1不同的明确事件，防语义近重。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d08619860a966e41",
+      "src": "film-ai/src-d08619860a966e41.jpg",
+      "sha256": "4b31d9847edceb19e8e5a6222a656591e9a38082de0adef9d1d1b61727e4d942",
+      "reason": "草帽女子单人微笑肖像无Marcia身份或广播事业动作，不能凭年代气质补第二场。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d0e6f0b445727d9b",
+      "src": "film-ai/src-d0e6f0b445727d9b.jpg",
+      "sha256": "a88a830532e4d751c69ee90461596927c7e1b3eed517d8867df725f168b3d139",
+      "reason": "健康站立男子和女子在山坡合影式摆姿，无法核为郑丰喜及具体人生阶段。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d123945d1e31eb80",
+      "src": "film-ai/src-d123945d1e31eb80.jpg",
+      "sha256": "1d00f36dd422c0ed1a1b4f8acf77fd00496ca100e66e80cd2f0c2a19f2b4c378",
+      "reason": "夜晚公寓阳台单个人影只有居所气氛，未核为两位女主或独立事件。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d15f51d12246f2af",
+      "src": "film-ai/shots/WORKCONCEPT-20261123-the-naked-gun-2025-gpt.webp",
+      "sha256": "a3443feeeb25a938c13a23a3a13956cb658a265a89f93929af26cd8c1123e027",
+      "reason": "警署男子研究微缩城市场景有荒诞侦查意味，但主角面貌不符Liam Neeson，须核具体角色或重作。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d15f51d12246f2af",
+      "src": "film-ai/src-d15f51d12246f2af.jpg",
+      "sha256": "a34504bfa72b85562b8cd4742824c6fa9728bd06b82f277756cda87bfc8b5703",
+      "reason": "办公室三人交谈缺主角、可核角色与独特喜剧动作，不足构成第二场。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d1610a0c1561adcd",
+      "src": "film-ai/src-d1610a0c1561adcd.jpg",
+      "sha256": "0812f473cbfaf90f633215ca502d0fc6b973d3af2369c05b491f6d409d1b5ec9",
+      "reason": "碧色水面叠加“le lac”文字是片名字卡，不能充作另一张叙事剧照。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d174580f574e9883",
+      "src": "film-ai/src-d174580f574e9883.jpg",
+      "sha256": "f039049d8839ba82b3739d761d0a48d309684445826fe9e0ef63244563cbdba1",
+      "reason": "三张女子肖像拼贴成宣传组合，无单一场景动作或可证独立故事时点。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d17930816f0d5fb8",
+      "src": "film-ai/src-d17930816f0d5fb8.jpg",
+      "sha256": "5ecbfafb466294a3ae17cb8c38f8c262fe9f87cec2b013d4b4ecbcbe238fabc4",
+      "reason": "戴金属头盔的科幻战士脸部特写与Hammer记载的Margaret/Tera双重角色及埃及古墓造型不符。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d18115db626101dc",
+      "src": "film-ai/src-d18115db626101dc.jpg",
+      "sha256": "bd507363b636ce6225fa0eb3452010b7d1d8791cf5830bb7944b3a59b8e7e4ff",
+      "reason": "教堂天使湿壁画只是宗教美术素材，缺Ripley、游艇、骗局或影片事件，疑串图。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d18d01768963e309",
+      "src": "film-ai/src-d18d01768963e309.jpg",
+      "sha256": "779e41f7778988d49806e6aa86202c449738cca0df7aedd71b6c162e9c49986d",
+      "reason": "留胡子中年男子在涂鸦墙前摆姿，明显不像Joel/Dylan O’Brien，也无怪物或独立情节证据。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d1cca7d737e25d1d",
+      "src": "film-ai/src-d1cca7d737e25d1d.jpg",
+      "sha256": "65aaea46d979d1b811447c159ce22af0576214d6e609df62318668849f6eb734",
+      "reason": "狙击瞄准镜下的真人追踪是将英文Crosshairs误作枪击题材，和片目的超能力校园故事不符。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d2341d87f0f0a2b7",
+      "src": "film-ai/src-d2341d87f0f0a2b7.jpg",
+      "sha256": "c4d15e987d0b6bf12d2fe33ab465d277669402672a183e4cc16fdb83f0adf850",
+      "reason": "白衣女子与男子在卧室近身交谈，未核为Constance/Milady或本片独立事件；先校正目录年份。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d23674e4e84980d3",
+      "src": "film-ai/src-d23674e4e84980d3.jpg",
+      "sha256": "2b1b9a755acd56ed2ec80752c9d40a19ef779ec024cb6013c1ba0e01b21571ef",
+      "reason": "黑轿车停在豪宅外，缺Mathieu、Conchita或欲望关系事件，不能仅凭豪华环境入选。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d3282bc4fa547e31",
+      "src": "film-ai/decks/film-src-d3282bc4fa547e31.webp",
+      "sha256": "9bd9d8858abc258cd411af5384cd90e6c5ee0997760a09195915432ed721892c",
+      "reason": "红发女子在清空的巴黎公寓回望，虽对应Reggie回家情节，外貌与Audrey Hepburn不符，需核或重作。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d3282bc4fa547e31",
+      "src": "film-ai/src-d3282bc4fa547e31.jpg",
+      "sha256": "fd9820cd91b66c1d239d97e3af5440f796e467b952a5e6c11cbae666bb628d5c",
+      "reason": "亚洲女子现代冬装情绪特写与Audrey Hepburn饰演的Reggie及1963巴黎情境明显不符。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d35ba67acfd631ac",
+      "src": "film-ai/decks/film-src-d35ba67acfd631ac.webp",
+      "sha256": "66b5db2fefc20df2b80ff1f6f118b6948864e54f57e335506ab453a13a732cd4",
+      "reason": "哥特宅邸走廊中孤身男子仅有时代与类型氛围，未核为Baron Zorn或家庭病症场面。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d35ba67acfd631ac",
+      "src": "film-ai/src-d35ba67acfd631ac.jpg",
+      "sha256": "18fbb502adaeff38548011ed1ac115f16de80e3bbdd49f9b09f0941bc8a2b182",
+      "reason": "乡村女子、孩童与披斗篷人同框，缺Baron Zorn及家庭囚禁主线锚点，人物关系待核。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-d366070678808664",
+      "src": "film-ai/src-d366070678808664.jpg",
+      "sha256": "1e6100720816bdd4e565ebc075438ec13bbb628af391b773a8d844917e09a440",
+      "reason": "黑白家庭餐桌四人镜头可为战争时期日常，但身份和独立场次未核。",
+      "evidence": "第七十一批30部来源ID电影/逐图建议与联系表"
     }
   ]
 }
