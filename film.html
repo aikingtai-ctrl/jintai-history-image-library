@@ -949,14 +949,14 @@ function filmCardSummary(w,fallback,hero){
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()
   :summary;
 }
-function filmCard(g){const w=g.w,items=filmStillItems(g),hero=items[0],r=hero?.r||g.rows[0],inD=DECKS.cur&&deckHas(r.id),inC=CMP.includes(r.id),label=hero?((window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||hero.kind):'暂无已接画面',native=hero&&(window.filmNativeOriginalForPreview?.(hero.src)||(/\.png(?:[?#]|$)/i.test(hero.src)?hero.src:''));
+function filmCard(g){const w=g.w,items=filmStillItems(g),hero=items[0],r=hero?.r||g.rows[0],inD=DECKS.cur&&deckHas(r.id),inC=CMP.includes(r.id),label=hero?((window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||hero.kind):'暂无已接画面',native=hero&&window.filmNativeOriginalForPreview?.(hero.src);
  return`<div class="card film-card" data-film-key="${esc(g.key)}"><div class="thumb${hero?' opens-image':''}" data-film-open="${esc(g.key)}" role="button" tabindex="0" aria-label="查看《${esc(w.t)}》最多 5 张不同参考画面">${hero?`<img loading="lazy" src="${esc(hero.src)}" alt="${esc(w.t)} ${esc(label)}">`:visual(r,560)}<span class="badge${hero?.kind==='真实截帧'?' fr':''}">${esc(label)}</span></div>${palHTML(r)}
  <div class="cap" data-film-open="${esc(g.key)}" role="button" tabindex="0"><b>${esc(w.t)}</b> <span class="y">${esc(w.y||'年份待核')}</span><p>${esc(filmCardSummary(w,r.sc,hero))}</p></div>
  <div class="tg">${g.rows.length.toLocaleString()} 个匹配镜头 · ${items.length} 张不同画面（上限 5）</div>
- <div class="acts"><button data-film-open="${esc(g.key)}">查看画面 ${items.length}</button>${native?`<button data-film-native-download="${esc(g.key)}">下载原图</button>`:''}<button data-add="${r.id}" class="${inD?'in':''}">${inD?'✓ 主图已入集':'＋主图入集'}</button><button data-cmp="${r.id}" class="${inC?'in':''}">${inC?'✓ 对照中':'对照'}</button></div></div>`;}
+ <div class="acts"><button data-film-open="${esc(g.key)}">查看画面 ${items.length}</button>${native?`<button data-film-native-download="${esc(g.key)}">下载原图</button>`:hero?'<span class="muted" title="仅有网页预览">暂无原图</span>':''}<button data-add="${r.id}" class="${inD?'in':''}">${inD?'✓ 主图已入集':'＋主图入集'}</button><button data-cmp="${r.id}" class="${inC?'in':''}">${inC?'✓ 对照中':'对照'}</button></div></div>`;}
 async function downloadFilmCardOriginal(key,button){
  const group=FIND_FILM_GROUPS.get(key),preview=group&&filmStillItems(group)[0]?.src;
- const source=preview&&(window.filmNativeOriginalForPreview?.(preview)||(/\.png(?:[?#]|$)/i.test(preview)?preview:''));
+ const source=preview&&window.filmNativeOriginalForPreview?.(preview);
  if(!source)return;
  button.disabled=true;button.textContent='下载中…';
  try{
@@ -1834,7 +1834,7 @@ function renderLightboxItem(){
  if(it.src){
   const native=window.filmNativeOriginalForPreview?.(it.src)||'';
   rawLink.href=native?(window.filmNativeOriginalHref?.(native)||native):it.src;rawLink.hidden=false;
-  rawLink.textContent=native?'打开原生 PNG ↗':'打开网页预览 ↗';
+  rawLink.textContent=native?'打开原生 PNG ↗':'暂无原图 · 打开网页预览 ↗';
   $('lbContent').innerHTML=`<img id="lbImg" src="${esc(it.src)}" alt="${esc(it.title||'')}">`;
   const img=$('lbImg'),baseSub=$('lbSub').textContent,baseDesc=$('lbFootDesc').textContent;
   const showResolution=()=>{
@@ -2113,7 +2113,7 @@ document.addEventListener('click',async event=>{
  event.preventDefault();event.stopImmediatePropagation();
  const wid=button.getAttribute('data-download-film-original'),preview=(window.FILM_AI_IMAGES||{})[wid];
  if(typeof preview!=='string'||!preview.startsWith('film-ai/firstshot-20261127/'))return;
- const source=(window.FILM_PREVIEW_NATIVE_MAP||{})[preview];if(!source)return;
+ const source=window.filmNativeOriginalForPreview?.(preview);if(!source)return;
  button.disabled=true;button.textContent='下载中…';
  try{
   const response=await fetch(source);if(!response.ok)throw Error('download');
@@ -2123,4 +2123,4 @@ document.addEventListener('click',async event=>{
  }catch{button.textContent='下载失败，请重试';}finally{button.disabled=false;}
 },true);
 </script>
-<script id="jt-original-modal-a11y-lbOpenRaw">(()=>{const link=document.getElementById("lbOpenRaw");if(!link)return;const sync=()=>{const label=(link.textContent||"").trim();if(label){link.setAttribute("aria-label",label);link.title=label;}const href=link.getAttribute("href");const active=!!href&&href!=="#"&&!/(加载失败|尺寸异常|暂不可用|解析失败|地址无效)/.test(label);link.classList.toggle("jt-original-action-icon",active);if(!href||href==="#")link.setAttribute("aria-disabled","true");else link.removeAttribute("aria-disabled");};sync();new MutationObserver(sync).observe(link,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:["href"]});})();</script></body></html>
+<script id="jt-original-modal-a11y-lbOpenRaw">(()=>{const link=document.getElementById("lbOpenRaw");if(!link)return;const sync=()=>{const label=(link.textContent||"").trim();if(label){link.setAttribute("aria-label",label);link.title=label;}const href=link.getAttribute("href");const active=!!href&&href!=="#"&&/^打开原生 PNG/.test(label);link.classList.toggle("jt-original-action-icon",active);if(!href||href==="#")link.setAttribute("aria-disabled","true");else link.removeAttribute("aria-disabled");};sync();new MutationObserver(sync).observe(link,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:["href"]});})();</script></body></html>
