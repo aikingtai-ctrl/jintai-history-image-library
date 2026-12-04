@@ -306,18 +306,311 @@ main{max-width:1400px}
 <script src="source-correction-tan-shao-0322.js?v=20261201-songshu45"></script>
 <script src="source-correction-du-sengming-0368.js?v=20261201-chenshu8"></script>
 <script src="source-correction-xiao-luan-0346.js?v=20261201-nanqishu6"></script>
-<script src="source-correction-chen-tingjing-0965.js?v=20261201-ms1710-print1716"></script>
 <script src="source-correction-yuan-yu-0375.js?v=20261201-weishu22"></script>
 <script src="source-correction-hu-zeng-0520.js?v=20261201-tangcaizi8"></script>
-<script src="source-correction-duoduo-0938.js?v=20261201-bordered-white-1645"></script>
 <script src="source-correction-tang-yanqian-0522.js?v=20261202-tang-dual-source"></script>
 <script src="source-correction-nie-yizhong-0518.js?v=20261202-nie-dual-source"></script>
-<script src="source-correction-qing-0995-1000.js?v=20261202-six-source-notes"></script>
-<script src="source-correction-qing-ls0001.js?v=20261202-loc-reconstruction"></script>
 <script src="source-correction-xu-hun-0513.js?v=20261202-xu-three-source"></script>
-<script src="source-correction-qing-20261020-0931-0936.js?v=20261202-hf20261020-six-notes"></script>
-<script src="source-correction-qing-20261020-0937-0942.js?v=20261202-hf20261020-0937-0942-notes"></script>
 <script src="source-correction-zhao-gu-0514.js?v=20261202-zhao-three-book"></script>
+<script data-jintai-qing-source-inline="20261204">
+/* source-correction-chen-tingjing-0965.js */
+/* Display correction for a Qing prompt whose printed book postdates its subject. */
+(()=>{
+  const id='HF-20261015-0965';
+  const note='史料校正：故宫博物院记陈廷敬（1639—1712）于1710年受命总阅《康熙字典》，该书至1716年才刊刻。原提示词所写“翻看刚刚刻印的《康熙字典》”不可能发生于陈廷敬生前；本图呈现他校阅尚未刊刻的字书稿页。人物容貌、衣冠和现场细节仍属待专家终审的影视复原。';
+  const sources='故宫博物院《康熙字典》、陈廷敬人物条目：https://www.dpm.org.cn/ancient/mingqing/148562.html https://www.dpm.org.cn/lemmas/243587.html';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record||record.id!==id)return record;
+    record.anchor=note;
+    record.brief=note;
+    record.src=sources;
+    record.review_status='已校正刊刻年代；原冻结提示词作为历史版本留存';
+    record._sourceWarning=note;
+    for(const view of record.variants||[]){
+      if(view._chenTingjing0965CorrectionApplied)continue;
+      if(typeof view.prompt==='string')view.prompt=note+'\n\n以下为原始冻结提示词，包含上述年代错误，仅作追溯：\n'+view.prompt;
+      view._chenTingjing0965CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-duoduo-0938.js */
+/* Correct the 1645 banner identity while preserving the frozen source prompt. */
+(()=>{
+  const id='HF-20261016-0938';
+  const note='史料校正：中国人民大学清史研究指出，多铎于顺治初年统领镶白旗；其宗支转入正蓝旗是身后变动。原提示词把 1645 年江南战役的多铎写成正蓝旗甲胄，与当时旗籍不符。本图按镶白旗重生成影视复原，人物容貌、甲胄细节及场景仍待专家终审。';
+  const sources='中国人民大学清史研究所：https://iqh.ruc.edu.cn/old/qdzzsyj/jshd/f1a730eaba9c4a43ae1596263bb51701.htm https://iqh.ruc.edu.cn/old/qdzzsyj/jshd/508f96759d254b5c80c0532eebb96435.htm';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record||record.id!==id)return record;
+    record.anchor=note;
+    record.brief=note;
+    record.src=sources;
+    record.review_status='已校正 1645 年旗籍；原冻结提示词作为历史版本留存';
+    record._sourceWarning=note;
+    for(const view of record.variants||[]){
+      if(view._duoduo0938CorrectionApplied)continue;
+      if(typeof view.prompt==='string')view.prompt=note+'\n\n以下为原始冻结提示词，包含上述旗籍错误，仅作追溯：\n'+view.prompt;
+      view._duoduo0938CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-0995-1000.js */
+/* Local display corrections for six Qing GPT Image candidates; frozen source prompts remain visible. */
+(()=>{
+  const changes={
+    'HF-20261016-0995':{
+      note:'史料校正：中国科学院大学近代科学史研究记李善兰于1868年入京师同文馆任算学教习；《代微积拾级》1859年序已记译成。原提示词把任教期写为五十岁、把译书写成刚出版，并具体化三品冠服，均不宜当作该场景实录。本图示约五十八岁的素服教习；容貌与课堂陈设仍属视觉复原。',
+      src:'中国科学院大学研究论文：https://jdn.ucas.ac.cn/images/emp/201812001.pdf 《代微积拾级·序》（1859）：https://zh.wikisource.org/zh-hans/%E4%BB%A3%E5%BE%AE%E7%A9%8D%E6%8B%BE%E7%B4%9A/%E5%BA%8F'
+    },
+    'HF-20261016-0996':{
+      note:'史料校正：中国机械工程数字博物馆记安庆内军械所1864年迁南京，徐寿等在南京继续试造木壳明轮蒸汽船。原提示词将黄鹄号置于安庆江边的铁质甲板，与迁厂和木壳记载不符。本图改为南京江岸的木壳明轮船示意；船上机械布局不是黄鹄号实物精确复原。',
+      src:'中国机械工程数字博物馆：https://museum.cmes.org/machinery/search/detail/c3b1e868ec304fa99e5c5b2faf40b982'
+    },
+    'HF-20261016-0997':{
+      note:'史料校正：故宫博物院藏品与研究确认朱耷以水墨花鸟著称，并在中晚年使用“八大山人”号。原提示词把青云谱古殿、破竹笠和某次当场绘白眼鸟写成确定场景，这些具体细节未获所引馆藏证明。本图仅示南昌未指名书斋中的花鸟创作；人物容貌与作画现场均为视觉推想。',
+      src:'故宫博物院朱耷藏品与研究：https://www.dpm.org.cn/collection/paint/228172.html https://www.dpm.org.cn/paints/talk/253469.html'
+    },
+    'HF-20261016-0998':{
+      note:'史料校正：中国国家博物馆记石涛早年在皖南览黄山烟云，晚年寓居扬州作画。原提示词所写五十岁在黄山始信峰绝壁即席挥笔，未见所引史料证实。本图将晚年扬州书斋与黄山山水题材合成视觉场景，属于推想，不是有据可考的某次作画事件。',
+      src:'中国国家博物馆石涛作品介绍：https://m.chnmuseum.cn/Portals/0/web/zt/20161105painting/'
+    },
+    'HF-20261016-0999':{
+      note:'史料校正：故宫博物院资料记郑板桥1753年去官，随后重返扬州卖画。原提示词把退官后的他写成五十岁，年代不合；墙上即席画竹也未见所引资料证明。本图示约六十岁退官后在扬州案上画竹，容貌与具体房舍仍为复原。',
+      src:'故宫博物院郑板桥研究：https://www.dpm.org.cn/Uploads/pdf/1953/T00047_00.pdf https://www.dpm.org.cn/explode/others/260131.html'
+    },
+    'HF-20261016-1000':{
+      note:'史料校正：故宫博物院资料记金农客居扬州，并以截豪秃笔创出厚重的“漆书”。原提示词指定西方寺僧舍、紫檀大案及某次现场挥写，所引资料不足以证成这些细节。本图只示晚年扬州书斋中的漆书创作；画内笔迹不是金农真迹。',
+      src:'故宫博物院金农资料：https://www.dpm.org.cn/Uploads/wenhua/E30/wenwu/E30b.htm'
+    }
+  };
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const change=changes[record.id];
+    if(!change)return record;
+    record.anchor=change.note;
+    record.brief=change.note;
+    record.src=change.src;
+    record.review_status='已附史料校正；原冻结提示词作为历史版本留存';
+    record._sourceWarning=change.note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view._qing0995to1000CorrectionApplied||view.prompt.includes(marker)){
+        view._qing0995to1000CorrectionApplied=true;
+        continue;
+      }
+      view._frozenPrompt=view.prompt;
+      view.prompt=change.note+'\n\n'+marker+view.prompt;
+      view._qing0995to1000CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-20261020-0931-0936.js */
+/* Qing 0931–0936 public source notes; frozen prompts remain intact below each note. */
+(()=>{
+  const changes={
+    'HF-20261020-0931':{
+      note:'史料校正：故宫博物院记溥仪1908年在太和殿即位；1912年退位诏由隆裕皇太后在养心殿签发。原提示词把六岁溥仪、太和殿宝座与退位诏书并置，混合了两个时空。本图仅示1912年初的幼帝宫内静坐，不声称记录签诏现场；容貌与陈设为视觉复原。',
+      src:'故宫博物院溥仪与退位史料：https://www.dpm.org.cn/explode/others/209663.html https://www.dpm.org.cn/Uploads/pdf/1943/T00023_00.pdf'
+    },
+    'HF-20261020-0932':{
+      note:'史料校正：《清史稿》卷220记雍正四年允祥奏请将直隶水利分局治理，其中包括永定河。原提示词指定某处河工高台及双眼花翎，所引传记不能证实这些现场细节。本图以1726年前后书房审阅河图概括其水利工作，河图并非史存原图，容貌亦待考。',
+      src:'《清史稿》卷220：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7220'
+    },
+    'HF-20261020-0933':{
+      note:'史料校正：《清史稿》记李光地参与校理《周易折中》《朱子全书》；故宫记现存清宫文渊阁1776年建成，晚于其生前。原提示词将他置于该阁内值房并同时审河务奏折，场所与事件拼接不妥。本图改为康熙朝未指名书房阅稿；稿页及容貌为视觉复原。',
+      src:'《清史稿》卷262：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7262 故宫博物院文渊阁与《朱子全书》资料：https://www.dpm.org.cn/explore/building/236513.html https://www.dpm.org.cn/ancient/hall/163985.html'
+    },
+    'HF-20261020-0934':{
+      note:'史料校正：《清史稿》卷265记陆陇其于康熙十四年（1675）任嘉定知县，时约四十五岁。原提示词用六旬形象描述嘉定任所送别，并在现场放置特定文集，年代和场景均缺确证。本图改为中年县令阅诉状的概括性画面，不指某一具体案件；容貌仍为推想。',
+      src:'《清史稿》卷265：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7265'
+    },
+    'HF-20261020-0935':{
+      note:'史料校正：《清史稿》卷265记张伯行康熙四十八年（1709）调任江苏巡抚并赈淮、扬、徐三府饥。原提示词把《馈送檄》木榜、特定书卷与苏州衙门仪门组成同一现场，所引传记不足以证明这次布置。本图改为赈粮仓库审册的视觉概括，不是可考的某次查仓记录。',
+      src:'《清史稿》卷265：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7265'
+    },
+    'HF-20261020-0936':{
+      note:'史料校正：《清史稿》卷289记朱轼康熙五十六年（1717）任浙江巡抚，次年奏请修筑海塘。原提示词把其后大学士、太傅时期的服饰与浙江工地合成一景，并预设完工鱼鳞石塘。本图改为巡抚时期土石海塘工程示意；确切巡工现场、形貌与堤岸断面均待考。',
+      src:'《清史稿》卷289：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7289'
+    }
+  };
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const change=changes[record.id];
+    if(!change)return record;
+    record.anchor=change.note;
+    record.brief=change.note;
+    record.src=change.src;
+    record.review_status='已附史料校正；原冻结提示词作为历史版本留存';
+    record._sourceWarning=change.note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view._qing20261020_0931to0936CorrectionApplied||view.prompt.includes(marker)){
+        view._qing20261020_0931to0936CorrectionApplied=true;
+        continue;
+      }
+      view._frozenPrompt=view.prompt;
+      view.prompt=change.note+'\n\n'+marker+view.prompt;
+      view._qing20261020_0931to0936CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-ls0001.js */
+/* The archived source is unchanged; this public note distinguishes the AI reconstruction from a historical photograph. */
+(()=>{
+  const id='HL-QING-LS-0001';
+  const note='史料说明：原条目只写“晚清北京前门大街照片”，没有锁定一张可逐像素复原的母照片。美国国会图书馆约1900年前门大街馆藏图可证黄包车、车辆、行人等街景。本图由 GPT Image 按描述生成晚清街景；人物、店铺、秋色和取景位置均为视觉复原，不是馆藏照片，也不是正阳门建筑测绘。';
+  const citation='美国国会图书馆《Ch\'ien Men Street》（约1900）：https://www.loc.gov/item/2006691460/';
+  const marker='以下为原始冻结提示词（参考照片未锁定，视觉复原细节仅供追溯）：\n';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record||record.id!==id)return record;
+    record.anchor=note;
+    record.brief=note;
+    record.src=citation;
+    record.review_status='已附史料说明；AI 复原非馆藏照片';
+    record._sourceWarning=note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view._qingLs0001CorrectionApplied||view.prompt.includes(marker)){
+        view._qingLs0001CorrectionApplied=true;
+        continue;
+      }
+      view._frozenPrompt=view.prompt;
+      view.prompt=note+'\n\n'+marker+view.prompt;
+      view._qingLs0001CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-20261020-0937-0942.js */
+/* Qing 0937–0942 public source notes; frozen prompts remain intact below each note. */
+(()=>{
+  const changes={
+    'HF-20261020-0937':{
+      note:'史料校正：《清史稿》卷307记陈宏谋在陕西推广蚕桑，晚年历任督抚。原提示词把七十岁两江总督、江南水利与陕西蚕桑奏折并置于一次办公现场，跨越任职时期。本图仅作乾隆年间陕西劝桑的视觉复原；人物容貌、桑圃地点和现场动作无原始图像可核。',
+      src:'《清史稿》卷307：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7307 人大清史研究资料：https://iqh.ruc.edu.cn/kxyj/kydt/5c7a02f297b84705b5b09022e4efc527.htm'
+    },
+    'HF-20261020-0938':{
+      note:'史料校正：《清史稿》卷340记朱珪乾隆四十年入上书房教皇十五子，乾隆四十五年赴福建学政前进《五箴》；嘉庆朝大学士、太傅等身份属于更晚阶段。原提示词把七旬大学士向在位嘉庆帝讲授《五箴》并成同一现场。本图改作约1780年整理箴言文稿的解释性复原，稿页与容貌并非史存原件。',
+      src:'《清史稿》卷340：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7340'
+    },
+    'HF-20261020-0939':{
+      note:'史料校正：《清史稿》卷340记王杰任军机大臣、东阁大学士，并曾与和珅力争。原提示词指定军机处正席和查抄贪墨清册，所引本传没有证明这幅具体现场。本图以持公文立于宫廊概括其朝廷任职；公文内容、地点细节与容貌均为推想。',
+      src:'《清史稿》卷340：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7340'
+    },
+    'HF-20261020-0940':{
+      note:'史料校正：《清史稿》卷340记董诰善书画、长期入值军机，故宫博物院有其传世绘画资料。原提示词将晚年官服、双眼花翎、军机战图及《全唐文》总目校订并置于一刻，缺少对应史料。本图仅示私室画梅的解释性复原，不是董诰真迹、肖像或可考的作画现场。',
+      src:'《清史稿》卷340：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7340 故宫博物院董诰绘画资料：https://www.dpm.org.cn/Uploads/File/2020/12/29/u5feadf743a4d9.pdf'
+    },
+    'HF-20261020-0941':{
+      note:'史料校正：《清史稿》卷363记曹振镛道光初入军机，道光八年晋太傅，十一年才获双眼花翎。原提示词把这些不同时点的官阶、花翎、首席座次和放大镜合为一次审奏现场；座次和器物缺乏本传依据。本图改作道光初年阅公文的概括性复原，非存世肖像或某次会议实录。',
+      src:'《清史稿》卷363：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7363'
+    },
+    'HF-20261020-0942':{
+      note:'史料校正：《清史稿》卷363记潘世恩1793年中状元、道光二十八年八十寿晋太傅、咸丰初获准退休。原提示词将早年殿试卷、晚年官阶、特定御赐匾与赐袍，以及大盂鼎、大克鼎等陈设并置一室，所引本传不能证明该场景。本图仅作退休后园居读书的视觉复原；园所、容貌与书册均未认定为史存原件。',
+      src:'《清史稿》卷363：https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7363'
+    }
+  };
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const change=changes[record.id];
+    if(!change)return record;
+    record.anchor=change.note;
+    record.brief=change.note;
+    record.src=change.src;
+    record.review_status='已附史料校正；原冻结提示词作为历史版本留存';
+    record._sourceWarning=change.note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view._qing20261020_0937to0942CorrectionApplied||view.prompt.includes(marker)){
+        view._qing20261020_0937to0942CorrectionApplied=true;
+        continue;
+      }
+      view._frozenPrompt=view.prompt;
+      view.prompt=change.note+'\n\n'+marker+view.prompt;
+      view._qing20261020_0937to0942CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-20261020-0943-0948.js */
+/* Qing 0943–0948 source notes. Frozen prompts remain appended for traceability. */
+(()=>{
+  const changes={
+    'HF-20261020-0943':{
+      note:'史料校正：《清史稿》卷385记祁寯藻在文宗即位后拜体仁阁大学士，同治元年直弘德殿授穆宗读；“太保”为同治五年身后追赠。原提示把七旬讲读、太保身份、特定书法题字和数种案头古籍并成一刻。本图仅以独自习书概括其文教活动；字幅、陈设和容貌均非存世原件或可考现场。',
+      src:'《清史稿》卷385：https://zh.wikisource.org/wiki/清史稿/卷385'
+    },
+    'HF-20261020-0944':{
+      note:'史料校正：王鼎本传实际见《清史稿》卷363，冻结来源误写卷364。本传记道光二十一年祥符河决，王鼎督河工、翌年二月工竣；支持林则徐与禁烟属其后政治经历。原提示将黄河合龙现场、保举林则徐奏折及林则徐共同修河并置，未获本传支持。本图只作其督视河工的代表性复原，堤位、工人、图纸和容貌均为推想。',
+      src:'《清史稿》卷363：https://zh.wikisource.org/wiki/清史稿/卷363'
+    },
+    'HF-20261020-0945':{
+      note:'史料校正：《清史稿》卷386记文祥入军机、参与总理各国事务衙门及晚年晋武英殿大学士。原提示把总理衙门与军机处合为同一室，并指定拍案支持左宗棠西征、手握同文馆章程及双眼花翎；所引本传未证这次具体会议和器物。本图仅是晚清官员阅议公文的解释性复原，文书内容、地点和容貌未被史料或原像确认。',
+      src:'《清史稿》卷386：https://zh.wikisource.org/wiki/清史稿/卷386'
+    },
+    'HF-20261020-0946':{
+      note:'史料校正：《清史稿》卷447记丁宝桢光绪二年到四川后修都江堤；“太子少保”是卒后追赠，不能视作河工时期在任官衔。原提示指定分水鱼嘴、铁锸、条石铁锭与具体指挥动作，本传未证这一现场。本图为清代治水工程督视的视觉复原，山川、堤形、工人、服饰细节和容貌均不指认为都江堰实景或存世肖像。',
+      src:'《清史稿》卷447：https://zh.wikisource.org/wiki/清史稿/卷447'
+    },
+    'HF-20261020-0947':{
+      note:'史料校正：《清史稿》卷443记张百熙主持京师大学堂兴学；1902年《钦定学堂章程》由其主持，1904年《奏定学堂章程》由张百熙、张之洞和荣庆共同修订。原提示将两部异年章程、马神庙校门及特定藏书楼和格致实验室并成一景，所引本传未证这幅现场。本图仅示晚清新式学堂的代表性教学情景，学生、课堂、书册和容貌均为推拟。',
+      src:'《清史稿》卷443：https://zh.wikisource.org/wiki/清史稿/卷443 北京师范大学校史：https://sdxs.bnu.edu.cn/xsyj/147153.html'
+    },
+    'HF-20261020-0948':{
+      note:'史料校正：《清史稿》卷271记王鸿绪康熙五十三年奏呈《明史》列传二百八卷稿，未证原提示中的“三百一十卷总目”即其当时进呈文书，也未证与万斯同同室校稿。本传另记其曾被弹劾结党受贿，人物评价不宜只取颂扬面向。本图仅以康熙年间整理史稿作解释性复原，人物容貌、稿页和书房皆非传世原件。',
+      src:'《清史稿》卷271：https://zh.wikisource.org/wiki/清史稿/卷271'
+    }
+  };
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const change=changes[record.id];
+    if(!change)return record;
+    record.anchor=change.note;
+    record.brief=change.note;
+    record.src=change.src;
+    record.review_status='已附史料校正；原冻结提示词作为历史版本留存';
+    record._sourceWarning=change.note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view._qing20261020_0943to0948CorrectionApplied||view.prompt.includes(marker)){
+        view._qing20261020_0943to0948CorrectionApplied=true;
+        continue;
+      }
+      view._frozenPrompt=view.prompt;
+      view.prompt=change.note+'\n\n'+marker+view.prompt;
+      view._qing20261020_0943to0948CorrectionApplied=true;
+    }
+    return record;
+  };
+})();
+</script>
 <script>
 const JIMENG='https://chatgpt.com/';
 const DATA_DIR='d2';const ALT_DIR=(DATA_DIR==='d2'?'提示词浏览器_Claude版_V0.1_data':'d2');const SHARDS=[{"era":"一 先秦","file":"00.js","n":65,"np":383},{"era":"一 先秦（器物建筑风貌）","file":"01.js","n":31,"np":144},{"era":"一 先秦（分期补空）","file":"02.js","n":30,"np":175},{"era":"二 秦汉","file":"03.js","n":66,"np":405},{"era":"二 秦汉（器物建筑风貌）","file":"04.js","n":29,"np":130},{"era":"二 秦汉（分期补空）","file":"05.js","n":28,"np":165},{"era":"三 三国两晋南北朝","file":"06.js","n":67,"np":411},{"era":"三 三国两晋南北朝（器物建筑风貌）","file":"07.js","n":29,"np":139},{"era":"三 三国两晋南北朝（分期补空）","file":"08.js","n":30,"np":188},{"era":"四 隋唐五代","file":"09.js","n":67,"np":413},{"era":"四 隋唐五代（器物建筑风貌）","file":"10.js","n":30,"np":148},{"era":"四 隋唐五代（分期补空）","file":"11.js","n":32,"np":200},{"era":"五 宋辽金西夏","file":"12.js","n":70,"np":433},{"era":"五 宋辽金西夏（器物建筑风貌）","file":"13.js","n":33,"np":155},{"era":"五 宋辽金西夏（分期补空）","file":"14.js","n":31,"np":195},{"era":"六 元明","file":"15.js","n":68,"np":419},{"era":"六 元明（器物建筑风貌）","file":"16.js","n":28,"np":135},{"era":"六 元明（分期补空）","file":"17.js","n":28,"np":178},{"era":"七 清","file":"18.js","n":64,"np":391},{"era":"七 清（器物建筑风貌）","file":"19.js","n":28,"np":142},{"era":"七 清（分期补空）","file":"20.js","n":29,"np":183},{"era":"八 民国","file":"21.js","n":66,"np":405},{"era":"八 民国（器物建筑风貌）","file":"22.js","n":29,"np":150},{"era":"八 民国（分期补空）","file":"23.js","n":30,"np":191},{"era":"九 类型扩充（264类）","file":"24.js","n":264,"np":1636},{"era":"九 薄弱朝代补空","file":"25.js","n":38,"np":212},{"era":"九 节庆礼俗与百工","file":"26.js","n":66,"np":427},{"era":"神话 神话与传说·创世与上古帝王","file":"27.js","n":60,"np":380},{"era":"神话 神话与传说·山海经神兽与异人","file":"28.js","n":60,"np":388},{"era":"神话 神话与传说·道教神仙体系","file":"29.js","n":60,"np":380},{"era":"神话 神话与传说·佛教形象与冥界","file":"30.js","n":60,"np":380},{"era":"神话 神话与传说·西游封神神魔","file":"31.js","n":60,"np":384},{"era":"神话 神话与传说·民间传说、志怪与楚辞九歌","file":"32.js","n":60,"np":380},{"era":"神话 神话与传说·少数民族神话与史诗","file":"33.js","n":60,"np":380},{"era":"神话 神话与传说·神器法宝","file":"34.js","n":70,"np":280},{"era":"神话 神话与传说·仙宫神域与神话地理","file":"35.js","n":80,"np":400},{"era":"日增 每日扩容 20260923","file":"36.js","n":160,"np":900},{"era":"日增 每日扩容 20260923（先秦至南北朝）","file":"37.js","n":51,"np":318},{"era":"日增 每日扩容 20260923（隋唐至宋辽金夏）","file":"38.js","n":51,"np":311},{"era":"日增 每日扩容 20260923（元至民国）","file":"39.js","n":50,"np":298},{"era":"日增 每日扩容 20260924（人民军队专项A：1912—1949 前史·红军·八路军新四军·解放战争）","file":"40.js","n":72,"np":446},{"era":"日增 每日扩容 20260924（人民军队专项B：1949—1985 50式·55式军衔·65式）","file":"41.js","n":60,"np":365},{"era":"日增 每日扩容 20260924（人民军队专项C：1985—2007 85式·87式军衔恢复）","file":"42.js","n":36,"np":213},{"era":"日增 每日扩容 20260924（人民军队专项D：2007—至今 07式·21式）","file":"43.js","n":66,"np":392},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"44.js","n":1594,"np":9940},{"era":"日增 每日扩容 20260924（元代专项补充）","file":"45.js","n":61,"np":354},{"era":"日增 每日扩容 20260924（元代专项补充二）","file":"46.js","n":88,"np":538},{"era":"日增 每日扩容 20260924","file":"47.js","n":163,"np":953},{"era":"日增 每日扩容 20260924（西夏专项补充）","file":"48.js","n":44,"np":257},{"era":"日增 每日扩容 20260924（西夏专项补充二）","file":"49.js","n":64,"np":387},{"era":"日增 每日扩容 20260924（辽代专项补充）","file":"50.js","n":37,"np":220},{"era":"日增 每日扩容 20260924（辽代专项补充二）","file":"51.js","n":56,"np":339},{"era":"日增 每日扩容 20260924（金代专项补充）","file":"52.js","n":39,"np":230},{"era":"日增 每日扩容 20260924（金代专项补充二）","file":"53.js","n":55,"np":337},{"era":"日增 每日扩容 20260925","file":"54.js","n":163,"np":907},{"era":"日增 每日扩容 20260926","file":"55.js","n":161,"np":901},{"era":"日增 每日扩容 20260927","file":"56.js","n":155,"np":875},{"era":"日增 每日扩容 20260928","file":"57.js","n":167,"np":942},{"era":"日增 每日扩容 20260929","file":"58.js","n":170,"np":958},{"era":"日增 每日扩容 20260930","file":"59.js","n":171,"np":958},{"era":"十 容貌范型派生","file":"60.js","n":2200,"np":11000},{"era":"十 容貌范型派生","file":"61.js","n":2200,"np":11000},{"era":"十 容貌范型派生","file":"62.js","n":1302,"np":6510},{"era":"十一 场景时辰天气派生","file":"63.js","n":2200,"np":13200},{"era":"十一 场景时辰天气派生","file":"64.js","n":2200,"np":13200},{"era":"十一 场景时辰天气派生","file":"65.js","n":1956,"np":11736},{"era":"十二 人物年龄派生","file":"66.js","n":2200,"np":15400},{"era":"十二 人物年龄派生","file":"67.js","n":1131,"np":7917},{"era":"十三 器物建筑状态派生","file":"68.js","n":887,"np":3548},{"era":"十四 人物冬装派生","file":"69.js","n":2127,"np":14889},{"era":"六 元明","file":"nightly_20261012_001.js","n":1,"np":1},{"era":"六 元明（器物建筑风貌）","file":"nightly_20261012_002.js","n":2,"np":2},{"era":"七 清","file":"nightly_20261012_003.js","n":5,"np":5},{"era":"一 先秦（器物建筑风貌）","file":"nightly_20261012_004.js","n":1,"np":1},{"era":"四 隋唐五代（器物建筑风貌）","file":"nightly_20261012_005.js","n":2,"np":2},{"era":"六 元明（器物建筑风貌）","file":"nightly_20261012_006.js","n":3,"np":3},{"era":"七 清（器物建筑风貌）","file":"nightly_20261012_007.js","n":1,"np":1},{"era":"七 清（器物建筑风貌）","file":"nightly_20261012_008.js","n":2,"np":2},{"era":"二 秦汉","file":"nightly_20261013_001.js","n":1,"np":1},{"era":"四 隋唐五代","file":"nightly_20261013_002.js","n":2,"np":2},{"era":"四 隋唐五代（器物建筑风貌）","file":"nightly_20261013_003.js","n":2,"np":2},{"era":"一 先秦","file":"nightly_20261015_001.js","n":162,"np":162},{"era":"二 秦汉","file":"nightly_20261015_002.js","n":167,"np":167},{"era":"三 三国两晋南北朝","file":"nightly_20261015_003.js","n":161,"np":161},{"era":"四 隋唐五代","file":"nightly_20261015_004.js","n":172,"np":172},{"era":"五 宋辽金西夏","file":"nightly_20261015_005.js","n":165,"np":165},{"era":"六 元明","file":"nightly_20261015_006.js","n":115,"np":115},{"era":"七 清","file":"nightly_20261015_007.js","n":58,"np":58},{"era":"一 先秦","file":"nightly_20261016_001.js","n":100,"np":100},{"era":"二 秦汉","file":"nightly_20261016_002.js","n":133,"np":430},{"era":"三 三国两晋南北朝","file":"nightly_20261016_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261016_004.js","n":268,"np":880},{"era":"五 宋辽金西夏","file":"nightly_20261016_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261016_006.js","n":130,"np":130},{"era":"七 清","file":"nightly_20261016_007.js","n":70,"np":70},{"era":"一 先秦","file":"nightly_20261019_001.js","n":79,"np":790},{"era":"二 秦汉","file":"nightly_20261019_002.js","n":75,"np":750},{"era":"三 三国两晋南北朝","file":"nightly_20261019_003.js","n":51,"np":510},{"era":"四 隋唐五代","file":"nightly_20261019_004.js","n":104,"np":1040},{"era":"五 宋辽金西夏","file":"nightly_20261019_005.js","n":28,"np":280},{"era":"六 元明","file":"nightly_20261019_006.js","n":151,"np":1510},{"era":"七 清","file":"nightly_20261019_007.js","n":212,"np":2120},{"era":"一 先秦","file":"nightly_20261020_001.js","n":80,"np":80},{"era":"二 秦汉","file":"nightly_20261020_002.js","n":120,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261020_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261020_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261020_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261020_006.js","n":130,"np":130},{"era":"七 清","file":"nightly_20261020_007.js","n":70,"np":70},{"era":"一 先秦（器物建筑风貌）","file":"nightly_20261020_008.js","n":840,"np":3360},{"era":"二 秦汉（器物建筑风貌）","file":"nightly_20261020_009.js","n":560,"np":2240},{"era":"三 三国两晋南北朝（器物建筑风貌）","file":"nightly_20261020_010.js","n":800,"np":3200},{"era":"四 隋唐五代（器物建筑风貌）","file":"nightly_20261020_011.js","n":500,"np":2000},{"era":"五 宋辽金西夏（器物建筑风貌）","file":"nightly_20261020_012.js","n":1020,"np":4080},{"era":"六 元明（器物建筑风貌）","file":"nightly_20261020_013.js","n":540,"np":2160},{"era":"七 清（器物建筑风貌）","file":"nightly_20261020_014.js","n":240,"np":960},{"era":"八 民国（器物建筑风貌）","file":"nightly_20261020_015.js","n":200,"np":800},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261020_016.js","n":180,"np":720},{"era":"神话 神话与传说·仙宫神域与神话地理","file":"nightly_20261020_017.js","n":800,"np":3200},{"era":"一 先秦","file":"nightly_20261020_018.js","n":39,"np":390},{"era":"二 秦汉","file":"nightly_20261020_019.js","n":19,"np":190},{"era":"三 三国两晋南北朝","file":"nightly_20261020_020.js","n":50,"np":500},{"era":"四 隋唐五代","file":"nightly_20261020_021.js","n":17,"np":170},{"era":"五 宋辽金西夏","file":"nightly_20261020_022.js","n":25,"np":250},{"era":"六 元明","file":"nightly_20261020_023.js","n":25,"np":250},{"era":"七 清","file":"nightly_20261020_024.js","n":25,"np":250},{"era":"一 先秦","file":"nightly_20261021_001.js","n":80,"np":80},{"era":"二 秦汉","file":"nightly_20261021_002.js","n":120,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261021_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261021_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261021_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261021_006.js","n":130,"np":130},{"era":"七 清","file":"nightly_20261021_007.js","n":70,"np":70},{"era":"一 先秦（器物建筑风貌）","file":"nightly_20261021_008.js","n":200,"np":800},{"era":"二 秦汉（器物建筑风貌）","file":"nightly_20261021_009.js","n":200,"np":800},{"era":"三 三国两晋南北朝（器物建筑风貌）","file":"nightly_20261021_010.js","n":200,"np":800},{"era":"四 隋唐五代（器物建筑风貌）","file":"nightly_20261021_011.js","n":200,"np":800},{"era":"五 宋辽金西夏（器物建筑风貌）","file":"nightly_20261021_012.js","n":200,"np":800},{"era":"六 元明（器物建筑风貌）","file":"nightly_20261021_013.js","n":200,"np":800},{"era":"七 清（器物建筑风貌）","file":"nightly_20261021_014.js","n":200,"np":800},{"era":"八 民国（器物建筑风貌）","file":"nightly_20261021_015.js","n":200,"np":800},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261021_016.js","n":200,"np":800},{"era":"神话 神话与传说·仙宫神域与神话地理","file":"nightly_20261021_017.js","n":200,"np":800},{"era":"神话 神话与传说·创世与上古帝王","file":"nightly_20261021_018.js","n":600,"np":3600},{"era":"神话 神话与传说·山海经神兽与异人","file":"nightly_20261021_019.js","n":700,"np":4200},{"era":"神话 神话与传说·道教神仙体系","file":"nightly_20261021_020.js","n":600,"np":3600},{"era":"神话 神话与传说·佛教形象与冥界","file":"nightly_20261021_021.js","n":500,"np":3000},{"era":"神话 神话与传说·西游封神神魔","file":"nightly_20261021_022.js","n":600,"np":3600},{"era":"神话 神话与传说·民间传说、志怪与楚辞九歌","file":"nightly_20261021_023.js","n":600,"np":3600},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261021_024.js","n":500,"np":3000},{"era":"神话 神话与传说·仙宫神域与神话地理","file":"nightly_20261021_025.js","n":500,"np":3000},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261021_026.js","n":400,"np":2400},{"era":"一 先秦","file":"nightly_20261021_027.js","n":16,"np":160},{"era":"二 秦汉","file":"nightly_20261021_028.js","n":19,"np":190},{"era":"三 三国两晋南北朝","file":"nightly_20261021_029.js","n":40,"np":400},{"era":"四 隋唐五代","file":"nightly_20261021_030.js","n":25,"np":250},{"era":"五 宋辽金西夏","file":"nightly_20261021_031.js","n":20,"np":200},{"era":"六 元明","file":"nightly_20261021_032.js","n":40,"np":400},{"era":"七 清","file":"nightly_20261021_033.js","n":40,"np":400},{"era":"一 先秦","file":"nightly_20261022_001.js","n":80,"np":80},{"era":"二 秦汉","file":"nightly_20261022_002.js","n":120,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261022_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261022_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261022_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261022_006.js","n":130,"np":130},{"era":"七 清","file":"nightly_20261022_007.js","n":70,"np":70},{"era":"一 先秦","file":"nightly_20261022_008.js","n":20,"np":200},{"era":"二 秦汉","file":"nightly_20261022_009.js","n":20,"np":200},{"era":"三 三国两晋南北朝","file":"nightly_20261022_010.js","n":12,"np":120},{"era":"四 隋唐五代","file":"nightly_20261022_011.js","n":20,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261022_012.js","n":20,"np":200},{"era":"六 元明","file":"nightly_20261022_013.js","n":40,"np":400},{"era":"七 清","file":"nightly_20261022_014.js","n":68,"np":680},{"era":"一 先秦","file":"nightly_20261023_001.js","n":80,"np":80},{"era":"二 秦汉","file":"nightly_20261023_002.js","n":120,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261023_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261023_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261023_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261023_006.js","n":130,"np":130},{"era":"七 清","file":"nightly_20261023_007.js","n":70,"np":70},{"era":"一 先秦","file":"nightly_20261023_008.js","n":35,"np":350},{"era":"二 秦汉","file":"nightly_20261023_009.js","n":35,"np":350},{"era":"三 三国两晋南北朝","file":"nightly_20261023_010.js","n":25,"np":250},{"era":"四 隋唐五代","file":"nightly_20261023_011.js","n":30,"np":300},{"era":"五 宋辽金西夏","file":"nightly_20261023_012.js","n":35,"np":350},{"era":"六 元明","file":"nightly_20261023_013.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261023_014.js","n":20,"np":200},{"era":"一 先秦","file":"nightly_20261024_008.js","n":35,"np":350},{"era":"二 秦汉","file":"nightly_20261024_009.js","n":35,"np":350},{"era":"三 三国两晋南北朝","file":"nightly_20261024_010.js","n":25,"np":250},{"era":"四 隋唐五代","file":"nightly_20261024_011.js","n":30,"np":300},{"era":"五 宋辽金西夏","file":"nightly_20261024_012.js","n":35,"np":350},{"era":"六 元明","file":"nightly_20261024_013.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261024_014.js","n":20,"np":200},{"era":"一 先秦","file":"nightly_20261025_008.js","n":35,"np":350},{"era":"二 秦汉","file":"nightly_20261025_009.js","n":35,"np":350},{"era":"三 三国两晋南北朝","file":"nightly_20261025_010.js","n":25,"np":250},{"era":"四 隋唐五代","file":"nightly_20261025_011.js","n":30,"np":300},{"era":"五 宋辽金西夏","file":"nightly_20261025_012.js","n":35,"np":350},{"era":"六 元明","file":"nightly_20261025_013.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261025_014.js","n":20,"np":200},{"era":"一 先秦","file":"nightly_20261024_001.js","n":135,"np":135},{"era":"二 秦汉","file":"nightly_20261024_002.js","n":105,"np":105},{"era":"三 三国两晋南北朝","file":"nightly_20261024_003.js","n":238,"np":238},{"era":"四 隋唐五代","file":"nightly_20261024_004.js","n":131,"np":131},{"era":"五 宋辽金西夏","file":"nightly_20261024_005.js","n":191,"np":191},{"era":"六 元明","file":"nightly_20261024_006.js","n":125,"np":125},{"era":"七 清","file":"nightly_20261024_007.js","n":75,"np":75},{"era":"一 先秦","file":"nightly_20261025_001.js","n":116,"np":116},{"era":"二 秦汉","file":"nightly_20261025_002.js","n":84,"np":84},{"era":"三 三国两晋南北朝","file":"nightly_20261025_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261025_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261025_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261025_006.js","n":178,"np":178},{"era":"七 清","file":"nightly_20261025_007.js","n":22,"np":22},{"era":"一 先秦","file":"nightly_20261026_001.js","n":20,"np":20},{"era":"二 秦汉","file":"nightly_20261026_002.js","n":180,"np":180},{"era":"三 三国两晋南北朝","file":"nightly_20261026_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261026_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261026_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261026_006.js","n":36,"np":36},{"era":"七 清","file":"nightly_20261026_007.js","n":164,"np":164},{"era":"一 先秦","file":"nightly_20261026_008.js","n":35,"np":350},{"era":"二 秦汉","file":"nightly_20261026_009.js","n":35,"np":350},{"era":"三 三国两晋南北朝","file":"nightly_20261026_010.js","n":25,"np":250},{"era":"四 隋唐五代","file":"nightly_20261026_011.js","n":30,"np":300},{"era":"五 宋辽金西夏","file":"nightly_20261026_012.js","n":35,"np":350},{"era":"六 元明","file":"nightly_20261026_013.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261026_014.js","n":20,"np":200},{"era":"一 先秦","file":"nightly_20261027_001.js","n":80,"np":80},{"era":"二 秦汉","file":"nightly_20261027_002.js","n":120,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261027_003.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261027_004.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261027_005.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261027_006.js","n":112,"np":112},{"era":"七 清","file":"nightly_20261027_007.js","n":88,"np":88},{"era":"一 先秦","file":"nightly_20261027_008.js","n":18,"np":180},{"era":"二 秦汉","file":"nightly_20261027_009.js","n":42,"np":420},{"era":"三 三国两晋南北朝","file":"nightly_20261027_010.js","n":46,"np":460},{"era":"四 隋唐五代","file":"nightly_20261027_011.js","n":30,"np":300},{"era":"五 宋辽金西夏","file":"nightly_20261027_012.js","n":24,"np":240},{"era":"六 元明","file":"nightly_20261027_013.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261027_014.js","n":20,"np":200},{"era":"一 先秦","file":"nightly_20261027_015.js","n":18,"np":180},{"era":"二 秦汉","file":"nightly_20261027_016.js","n":36,"np":360},{"era":"三 三国两晋南北朝","file":"nightly_20261027_017.js","n":38,"np":380},{"era":"四 隋唐五代","file":"nightly_20261027_018.js","n":30,"np":300},{"era":"五 宋辽金西夏","file":"nightly_20261027_019.js","n":14,"np":140},{"era":"六 元明","file":"nightly_20261027_020.js","n":32,"np":320},{"era":"七 清","file":"nightly_20261027_021.js","n":32,"np":320},{"era":"一 先秦","file":"nightly_20261028_001.js","n":28,"np":280},{"era":"二 秦汉","file":"nightly_20261028_002.js","n":42,"np":420},{"era":"三 三国两晋南北朝","file":"nightly_20261028_003.js","n":54,"np":540},{"era":"四 隋唐五代","file":"nightly_20261028_004.js","n":36,"np":360},{"era":"五 宋辽金西夏","file":"nightly_20261028_005.js","n":20,"np":200},{"era":"六 元明","file":"nightly_20261028_006.js","n":10,"np":100},{"era":"七 清","file":"nightly_20261028_007.js","n":10,"np":100},{"era":"一 先秦","file":"nightly_20261028_008.js","n":6,"np":60},{"era":"二 秦汉","file":"nightly_20261028_009.js","n":7,"np":70},{"era":"三 三国两晋南北朝","file":"nightly_20261028_010.js","n":49,"np":490},{"era":"四 隋唐五代","file":"nightly_20261028_011.js","n":37,"np":370},{"era":"五 宋辽金西夏","file":"nightly_20261028_012.js","n":13,"np":130},{"era":"六 元明","file":"nightly_20261028_013.js","n":45,"np":450},{"era":"七 清","file":"nightly_20261028_014.js","n":43,"np":430},{"era":"一 先秦","file":"nightly_20261028_015.js","n":11,"np":110},{"era":"二 秦汉","file":"nightly_20261028_016.js","n":7,"np":70},{"era":"三 三国两晋南北朝","file":"nightly_20261028_017.js","n":44,"np":440},{"era":"四 隋唐五代","file":"nightly_20261028_018.js","n":37,"np":370},{"era":"五 宋辽金西夏","file":"nightly_20261028_019.js","n":13,"np":130},{"era":"六 元明","file":"nightly_20261028_020.js","n":45,"np":450},{"era":"七 清","file":"nightly_20261028_021.js","n":43,"np":430},{"era":"一 先秦","file":"nightly_20261028_022.js","n":30,"np":300},{"era":"二 秦汉","file":"nightly_20261028_023.js","n":30,"np":300},{"era":"三 三国两晋南北朝","file":"nightly_20261028_024.js","n":30,"np":300},{"era":"四 隋唐五代","file":"nightly_20261028_025.js","n":35,"np":350},{"era":"五 宋辽金西夏","file":"nightly_20261028_026.js","n":40,"np":400},{"era":"六 元明","file":"nightly_20261028_027.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261028_028.js","n":15,"np":150},{"era":"一 先秦","file":"nightly_20261028_029.js","n":30,"np":300},{"era":"二 秦汉","file":"nightly_20261028_030.js","n":30,"np":300},{"era":"三 三国两晋南北朝","file":"nightly_20261028_031.js","n":30,"np":300},{"era":"四 隋唐五代","file":"nightly_20261028_032.js","n":35,"np":350},{"era":"五 宋辽金西夏","file":"nightly_20261028_033.js","n":40,"np":400},{"era":"六 元明","file":"nightly_20261028_034.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261028_035.js","n":15,"np":150},{"era":"一 先秦","file":"nightly_20261028_036.js","n":36,"np":36},{"era":"二 秦汉","file":"nightly_20261028_037.js","n":164,"np":164},{"era":"三 三国两晋南北朝","file":"nightly_20261028_038.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261028_039.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261028_040.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261028_041.js","n":166,"np":166},{"era":"七 清","file":"nightly_20261028_042.js","n":34,"np":34},{"era":"一 先秦","file":"nightly_20261029_001.js","n":30,"np":300},{"era":"二 秦汉","file":"nightly_20261029_002.js","n":30,"np":300},{"era":"三 三国两晋南北朝","file":"nightly_20261029_003.js","n":30,"np":300},{"era":"四 隋唐五代","file":"nightly_20261029_004.js","n":35,"np":350},{"era":"五 宋辽金西夏","file":"nightly_20261029_005.js","n":40,"np":400},{"era":"六 元明","file":"nightly_20261029_006.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261029_007.js","n":15,"np":150},{"era":"一 先秦","file":"nightly_20261029_008.js","n":10,"np":100},{"era":"二 秦汉","file":"nightly_20261029_009.js","n":17,"np":170},{"era":"三 三国两晋南北朝","file":"nightly_20261029_010.js","n":49,"np":490},{"era":"四 隋唐五代","file":"nightly_20261029_011.js","n":93,"np":930},{"era":"五 宋辽金西夏","file":"nightly_20261029_012.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261029_013.js","n":0,"np":0},{"era":"七 清","file":"nightly_20261029_014.js","n":16,"np":160},{"era":"一 先秦","file":"nightly_20261029_015.js","n":26,"np":260},{"era":"二 秦汉","file":"nightly_20261029_016.js","n":35,"np":350},{"era":"三 三国两晋南北朝","file":"nightly_20261029_017.js","n":40,"np":400},{"era":"四 隋唐五代","file":"nightly_20261029_018.js","n":55,"np":550},{"era":"五 宋辽金西夏","file":"nightly_20261029_019.js","n":33,"np":330},{"era":"六 元明","file":"nightly_20261029_020.js","n":9,"np":90},{"era":"七 清","file":"nightly_20261029_021.js","n":2,"np":20},{"era":"一 先秦","file":"nightly_20261029_022.js","n":10,"np":100},{"era":"二 秦汉","file":"nightly_20261029_023.js","n":24,"np":240},{"era":"三 三国两晋南北朝","file":"nightly_20261029_024.js","n":40,"np":400},{"era":"四 隋唐五代","file":"nightly_20261029_025.js","n":83,"np":830},{"era":"五 宋辽金西夏","file":"nightly_20261029_026.js","n":12,"np":120},{"era":"六 元明","file":"nightly_20261029_027.js","n":10,"np":100},{"era":"七 清","file":"nightly_20261029_028.js","n":21,"np":210},{"era":"一 先秦","file":"nightly_20261029_029.js","n":30,"np":300},{"era":"二 秦汉","file":"nightly_20261029_030.js","n":41,"np":410},{"era":"三 三国两晋南北朝","file":"nightly_20261029_031.js","n":37,"np":370},{"era":"四 隋唐五代","file":"nightly_20261029_032.js","n":40,"np":400},{"era":"五 宋辽金西夏","file":"nightly_20261029_033.js","n":22,"np":220},{"era":"六 元明","file":"nightly_20261029_034.js","n":4,"np":40},{"era":"七 清","file":"nightly_20261029_035.js","n":26,"np":260},{"era":"一 先秦","file":"nightly_20261029_036.js","n":19,"np":190},{"era":"二 秦汉","file":"nightly_20261029_037.js","n":7,"np":70},{"era":"三 三国两晋南北朝","file":"nightly_20261029_038.js","n":18,"np":180},{"era":"四 隋唐五代","file":"nightly_20261029_039.js","n":22,"np":220},{"era":"五 宋辽金西夏","file":"nightly_20261029_040.js","n":39,"np":390},{"era":"六 元明","file":"nightly_20261029_041.js","n":44,"np":440},{"era":"七 清","file":"nightly_20261029_042.js","n":51,"np":510},{"era":"一 先秦","file":"nightly_20261029_043.js","n":32,"np":320},{"era":"二 秦汉","file":"nightly_20261029_044.js","n":53,"np":530},{"era":"三 三国两晋南北朝","file":"nightly_20261029_045.js","n":30,"np":300},{"era":"四 隋唐五代","file":"nightly_20261029_046.js","n":48,"np":480},{"era":"五 宋辽金西夏","file":"nightly_20261029_047.js","n":17,"np":170},{"era":"六 元明","file":"nightly_20261029_048.js","n":2,"np":20},{"era":"七 清","file":"nightly_20261029_049.js","n":18,"np":180},{"era":"一 先秦","file":"nightly_20261029_050.js","n":30,"np":300},{"era":"二 秦汉","file":"nightly_20261029_051.js","n":24,"np":240},{"era":"三 三国两晋南北朝","file":"nightly_20261029_052.js","n":36,"np":360},{"era":"四 隋唐五代","file":"nightly_20261029_053.js","n":44,"np":440},{"era":"五 宋辽金西夏","file":"nightly_20261029_054.js","n":29,"np":290},{"era":"六 元明","file":"nightly_20261029_055.js","n":12,"np":120},{"era":"七 清","file":"nightly_20261029_056.js","n":25,"np":250},{"era":"一 先秦","file":"nightly_20261029_057.js","n":20,"np":200},{"era":"二 秦汉","file":"nightly_20261029_058.js","n":11,"np":110},{"era":"三 三国两晋南北朝","file":"nightly_20261029_059.js","n":17,"np":170},{"era":"四 隋唐五代","file":"nightly_20261029_060.js","n":23,"np":230},{"era":"五 宋辽金西夏","file":"nightly_20261029_061.js","n":25,"np":250},{"era":"六 元明","file":"nightly_20261029_062.js","n":50,"np":500},{"era":"七 清","file":"nightly_20261029_063.js","n":54,"np":540},{"era":"一 先秦","file":"nightly_20261029_064.js","n":22,"np":220},{"era":"二 秦汉","file":"nightly_20261029_065.js","n":14,"np":140},{"era":"三 三国两晋南北朝","file":"nightly_20261029_066.js","n":15,"np":150},{"era":"四 隋唐五代","file":"nightly_20261029_067.js","n":20,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261029_068.js","n":28,"np":280},{"era":"六 元明","file":"nightly_20261029_069.js","n":33,"np":330},{"era":"七 清","file":"nightly_20261029_070.js","n":68,"np":680},{"era":"一 先秦","file":"nightly_20261029_071.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261029_072.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261029_073.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261029_074.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261029_075.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261029_076.js","n":120,"np":120},{"era":"七 清","file":"nightly_20261029_077.js","n":80,"np":80},{"era":"一 先秦","file":"nightly_20261030_001.js","n":7,"np":70},{"era":"二 秦汉","file":"nightly_20261030_002.js","n":9,"np":90},{"era":"三 三国两晋南北朝","file":"nightly_20261030_003.js","n":5,"np":50},{"era":"四 隋唐五代","file":"nightly_20261030_004.js","n":5,"np":50},{"era":"五 宋辽金西夏","file":"nightly_20261030_005.js","n":7,"np":70},{"era":"六 元明","file":"nightly_20261030_006.js","n":11,"np":110},{"era":"七 清","file":"nightly_20261030_007.js","n":6,"np":60},{"era":"八 民国","file":"nightly_20261030_008.js","n":150,"np":1500},{"era":"一 先秦","file":"nightly_20261030_009.js","n":4,"np":40},{"era":"二 秦汉","file":"nightly_20261030_010.js","n":4,"np":40},{"era":"三 三国两晋南北朝","file":"nightly_20261030_011.js","n":10,"np":100},{"era":"四 隋唐五代","file":"nightly_20261030_012.js","n":4,"np":40},{"era":"五 宋辽金西夏","file":"nightly_20261030_013.js","n":8,"np":80},{"era":"六 元明","file":"nightly_20261030_014.js","n":35,"np":350},{"era":"七 清","file":"nightly_20261030_015.js","n":25,"np":250},{"era":"八 民国","file":"nightly_20261030_016.js","n":30,"np":300},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261030_017.js","n":80,"np":800},{"era":"一 先秦","file":"nightly_20261030_018.js","n":5,"np":50},{"era":"二 秦汉","file":"nightly_20261030_019.js","n":2,"np":20},{"era":"三 三国两晋南北朝","file":"nightly_20261030_020.js","n":21,"np":210},{"era":"四 隋唐五代","file":"nightly_20261030_021.js","n":2,"np":20},{"era":"五 宋辽金西夏","file":"nightly_20261030_022.js","n":7,"np":70},{"era":"六 元明","file":"nightly_20261030_023.js","n":19,"np":190},{"era":"七 清","file":"nightly_20261030_024.js","n":8,"np":80},{"era":"八 民国","file":"nightly_20261030_025.js","n":64,"np":640},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261030_026.js","n":47,"np":470},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261030_027.js","n":25,"np":250},{"era":"一 先秦","file":"nightly_20261030_028.js","n":11,"np":110},{"era":"二 秦汉","file":"nightly_20261030_029.js","n":8,"np":80},{"era":"三 三国两晋南北朝","file":"nightly_20261030_030.js","n":8,"np":80},{"era":"四 隋唐五代","file":"nightly_20261030_031.js","n":8,"np":80},{"era":"五 宋辽金西夏","file":"nightly_20261030_032.js","n":14,"np":140},{"era":"六 元明","file":"nightly_20261030_033.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261030_034.js","n":18,"np":180},{"era":"八 民国","file":"nightly_20261030_035.js","n":34,"np":340},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261030_036.js","n":42,"np":420},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261030_037.js","n":37,"np":370},{"era":"一 先秦","file":"nightly_20261030_038.js","n":30,"np":300},{"era":"二 秦汉","file":"nightly_20261030_039.js","n":5,"np":50},{"era":"三 三国两晋南北朝","file":"nightly_20261030_040.js","n":11,"np":110},{"era":"四 隋唐五代","file":"nightly_20261030_041.js","n":26,"np":260},{"era":"五 宋辽金西夏","file":"nightly_20261030_042.js","n":40,"np":400},{"era":"六 元明","file":"nightly_20261030_043.js","n":63,"np":630},{"era":"七 清","file":"nightly_20261030_044.js","n":25,"np":250},{"era":"一 先秦","file":"nightly_20261030_045.js","n":3,"np":30},{"era":"二 秦汉","file":"nightly_20261030_046.js","n":2,"np":20},{"era":"三 三国两晋南北朝","file":"nightly_20261030_047.js","n":2,"np":20},{"era":"四 隋唐五代","file":"nightly_20261030_048.js","n":4,"np":40},{"era":"五 宋辽金西夏","file":"nightly_20261030_049.js","n":2,"np":20},{"era":"六 元明","file":"nightly_20261030_050.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261030_051.js","n":45,"np":450},{"era":"八 民国","file":"nightly_20261030_052.js","n":66,"np":660},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261030_053.js","n":3,"np":30},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261030_054.js","n":53,"np":530},{"era":"七 清","file":"nightly_20261030_055.js","n":100,"np":1000},{"era":"七 清","file":"nightly_20261030_056.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261030_057.js","n":26,"np":260},{"era":"二 秦汉","file":"nightly_20261030_058.js","n":72,"np":720},{"era":"三 三国两晋南北朝","file":"nightly_20261030_059.js","n":25,"np":250},{"era":"四 隋唐五代","file":"nightly_20261030_060.js","n":5,"np":50},{"era":"五 宋辽金西夏","file":"nightly_20261030_061.js","n":20,"np":200},{"era":"六 元明","file":"nightly_20261030_062.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261030_063.js","n":5,"np":50},{"era":"八 民国","file":"nightly_20261030_064.js","n":29,"np":290},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261030_065.js","n":7,"np":70},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261030_066.js","n":6,"np":60},{"era":"一 先秦","file":"nightly_20261030_067.js","n":24,"np":240},{"era":"二 秦汉","file":"nightly_20261030_068.js","n":17,"np":170},{"era":"三 三国两晋南北朝","file":"nightly_20261030_069.js","n":46,"np":460},{"era":"四 隋唐五代","file":"nightly_20261030_070.js","n":23,"np":230},{"era":"五 宋辽金西夏","file":"nightly_20261030_071.js","n":26,"np":260},{"era":"六 元明","file":"nightly_20261030_072.js","n":9,"np":90},{"era":"七 清","file":"nightly_20261030_073.js","n":6,"np":60},{"era":"八 民国","file":"nightly_20261030_074.js","n":28,"np":280},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261030_075.js","n":19,"np":190},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261030_076.js","n":2,"np":20},{"era":"一 先秦","file":"nightly_20261030_077.js","n":71,"np":71},{"era":"二 秦汉","file":"nightly_20261030_078.js","n":228,"np":228},{"era":"三 三国两晋南北朝","file":"nightly_20261030_079.js","n":261,"np":261},{"era":"四 隋唐五代","file":"nightly_20261030_080.js","n":160,"np":160},{"era":"五 宋辽金西夏","file":"nightly_20261030_081.js","n":150,"np":150},{"era":"六 元明","file":"nightly_20261030_082.js","n":80,"np":80},{"era":"七 清","file":"nightly_20261030_083.js","n":50,"np":50},{"era":"一 先秦","file":"nightly_20261031_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261031_002.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261031_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261031_004.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261031_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261031_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261031_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261031_008.js","n":29,"np":290},{"era":"二 秦汉","file":"nightly_20261031_009.js","n":22,"np":220},{"era":"三 三国两晋南北朝","file":"nightly_20261031_010.js","n":49,"np":490},{"era":"四 隋唐五代","file":"nightly_20261031_011.js","n":20,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261031_012.js","n":60,"np":600},{"era":"六 元明","file":"nightly_20261031_013.js","n":10,"np":100},{"era":"七 清","file":"nightly_20261031_014.js","n":4,"np":40},{"era":"八 民国","file":"nightly_20261031_015.js","n":2,"np":20},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261031_016.js","n":2,"np":20},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261031_017.js","n":2,"np":20},{"era":"一 先秦","file":"nightly_20261031_018.js","n":73,"np":73},{"era":"二 秦汉","file":"nightly_20261031_019.js","n":194,"np":194},{"era":"三 三国两晋南北朝","file":"nightly_20261031_020.js","n":242,"np":242},{"era":"四 隋唐五代","file":"nightly_20261031_021.js","n":181,"np":181},{"era":"五 宋辽金西夏","file":"nightly_20261031_022.js","n":135,"np":135},{"era":"六 元明","file":"nightly_20261031_023.js","n":96,"np":96},{"era":"七 清","file":"nightly_20261031_024.js","n":79,"np":79},{"era":"一 先秦","file":"nightly_20261101_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261101_002.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261101_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261101_004.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261101_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261101_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261101_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261101_008.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261101_009.js","n":6,"np":60},{"era":"三 三国两晋南北朝","file":"nightly_20261101_010.js","n":19,"np":190},{"era":"四 隋唐五代","file":"nightly_20261101_011.js","n":9,"np":90},{"era":"五 宋辽金西夏","file":"nightly_20261101_012.js","n":16,"np":160},{"era":"六 元明","file":"nightly_20261101_013.js","n":19,"np":190},{"era":"七 清","file":"nightly_20261101_014.js","n":17,"np":170},{"era":"八 民国","file":"nightly_20261101_015.js","n":58,"np":580},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261101_016.js","n":42,"np":420},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261101_017.js","n":1,"np":10},{"era":"一 先秦","file":"nightly_20261101_018.js","n":79,"np":79},{"era":"二 秦汉","file":"nightly_20261101_019.js","n":190,"np":190},{"era":"三 三国两晋南北朝","file":"nightly_20261101_020.js","n":240,"np":240},{"era":"四 隋唐五代","file":"nightly_20261101_021.js","n":181,"np":181},{"era":"五 宋辽金西夏","file":"nightly_20261101_022.js","n":135,"np":135},{"era":"六 元明","file":"nightly_20261101_023.js","n":96,"np":96},{"era":"七 清","file":"nightly_20261101_024.js","n":79,"np":79},{"era":"一 先秦","file":"nightly_20261102_001.js","n":12,"np":120},{"era":"二 秦汉","file":"nightly_20261102_002.js","n":30,"np":300},{"era":"三 三国两晋南北朝","file":"nightly_20261102_003.js","n":7,"np":70},{"era":"四 隋唐五代","file":"nightly_20261102_004.js","n":9,"np":90},{"era":"五 宋辽金西夏","file":"nightly_20261102_005.js","n":6,"np":60},{"era":"六 元明","file":"nightly_20261102_006.js","n":7,"np":70},{"era":"七 清","file":"nightly_20261102_007.js","n":5,"np":50},{"era":"八 民国","file":"nightly_20261102_008.js","n":5,"np":50},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261102_009.js","n":30,"np":300},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261102_010.js","n":40,"np":400},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261102_011.js","n":49,"np":490},{"era":"七 清","file":"nightly_20261102_012.js","n":100,"np":1000},{"era":"七 清","file":"nightly_20261102_013.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261102_014.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261102_015.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261102_016.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261102_017.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261102_018.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261102_019.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261102_020.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261102_021.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261102_022.js","n":7,"np":70},{"era":"三 三国两晋南北朝","file":"nightly_20261102_023.js","n":23,"np":230},{"era":"四 隋唐五代","file":"nightly_20261102_024.js","n":14,"np":140},{"era":"五 宋辽金西夏","file":"nightly_20261102_025.js","n":30,"np":300},{"era":"六 元明","file":"nightly_20261102_026.js","n":26,"np":260},{"era":"七 清","file":"nightly_20261102_027.js","n":13,"np":130},{"era":"八 民国","file":"nightly_20261102_028.js","n":41,"np":410},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261102_029.js","n":12,"np":120},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261102_030.js","n":20,"np":200},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261102_031.js","n":1,"np":10},{"era":"一 先秦","file":"nightly_20261102_032.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261102_033.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261102_034.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261102_035.js","n":230,"np":230},{"era":"五 宋辽金西夏","file":"nightly_20261102_036.js","n":225,"np":225},{"era":"六 元明","file":"nightly_20261102_037.js","n":95,"np":95},{"era":"七 清","file":"nightly_20261102_038.js","n":50,"np":50},{"era":"一 先秦","file":"nightly_20261103_001.js","n":10,"np":100},{"era":"二 秦汉","file":"nightly_20261103_002.js","n":10,"np":100},{"era":"三 三国两晋南北朝","file":"nightly_20261103_003.js","n":20,"np":200},{"era":"四 隋唐五代","file":"nightly_20261103_004.js","n":10,"np":100},{"era":"五 宋辽金西夏","file":"nightly_20261103_005.js","n":19,"np":190},{"era":"六 元明","file":"nightly_20261103_006.js","n":20,"np":200},{"era":"七 清","file":"nightly_20261103_007.js","n":14,"np":140},{"era":"八 民国","file":"nightly_20261103_008.js","n":30,"np":300},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261103_009.js","n":20,"np":200},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261103_010.js","n":24,"np":240},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261103_011.js","n":23,"np":230},{"era":"一 先秦","file":"nightly_20261103_012.js","n":16,"np":160},{"era":"二 秦汉","file":"nightly_20261103_013.js","n":10,"np":100},{"era":"三 三国两晋南北朝","file":"nightly_20261103_014.js","n":18,"np":180},{"era":"四 隋唐五代","file":"nightly_20261103_015.js","n":9,"np":90},{"era":"五 宋辽金西夏","file":"nightly_20261103_016.js","n":18,"np":180},{"era":"六 元明","file":"nightly_20261103_017.js","n":18,"np":180},{"era":"七 清","file":"nightly_20261103_018.js","n":18,"np":180},{"era":"八 民国","file":"nightly_20261103_019.js","n":27,"np":270},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261103_020.js","n":18,"np":180},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261103_021.js","n":19,"np":190},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261103_022.js","n":29,"np":290},{"era":"一 先秦","file":"nightly_20261103_023.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261103_024.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261103_025.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261103_026.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261103_027.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261103_028.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261103_029.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261103_030.js","n":16,"np":160},{"era":"二 秦汉","file":"nightly_20261103_031.js","n":9,"np":90},{"era":"三 三国两晋南北朝","file":"nightly_20261103_032.js","n":17,"np":170},{"era":"四 隋唐五代","file":"nightly_20261103_033.js","n":14,"np":140},{"era":"五 宋辽金西夏","file":"nightly_20261103_034.js","n":17,"np":170},{"era":"六 元明","file":"nightly_20261103_035.js","n":17,"np":170},{"era":"七 清","file":"nightly_20261103_036.js","n":16,"np":160},{"era":"八 民国","file":"nightly_20261103_037.js","n":24,"np":240},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261103_038.js","n":17,"np":170},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261103_039.js","n":27,"np":270},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261103_040.js","n":26,"np":260},{"era":"一 先秦","file":"nightly_20261103_041.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261103_042.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261103_043.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261103_044.js","n":230,"np":230},{"era":"五 宋辽金西夏","file":"nightly_20261103_045.js","n":225,"np":225},{"era":"六 元明","file":"nightly_20261103_046.js","n":95,"np":95},{"era":"七 清","file":"nightly_20261103_047.js","n":50,"np":50},{"era":"一 先秦","file":"nightly_20261104_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261104_002.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261104_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261104_004.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261104_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261104_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261104_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261104_008.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261104_009.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261104_010.js","n":199,"np":199},{"era":"四 隋唐五代","file":"nightly_20261104_011.js","n":231,"np":231},{"era":"五 宋辽金西夏","file":"nightly_20261104_012.js","n":225,"np":225},{"era":"六 元明","file":"nightly_20261104_013.js","n":95,"np":95},{"era":"七 清","file":"nightly_20261104_014.js","n":50,"np":50},{"era":"一 先秦","file":"nightly_20261105_001.js","n":20,"np":200},{"era":"二 秦汉","file":"nightly_20261105_002.js","n":10,"np":100},{"era":"三 三国两晋南北朝","file":"nightly_20261105_003.js","n":18,"np":180},{"era":"四 隋唐五代","file":"nightly_20261105_004.js","n":14,"np":140},{"era":"五 宋辽金西夏","file":"nightly_20261105_005.js","n":18,"np":180},{"era":"六 元明","file":"nightly_20261105_006.js","n":18,"np":180},{"era":"七 清","file":"nightly_20261105_007.js","n":18,"np":180},{"era":"八 民国","file":"nightly_20261105_008.js","n":25,"np":250},{"era":"日增 每日扩容 20260924（人民军队制式表生成）","file":"nightly_20261105_009.js","n":19,"np":190},{"era":"神话 神话与传说·神器法宝","file":"nightly_20261105_010.js","n":20,"np":200},{"era":"神话 神话与传说·少数民族神话与史诗","file":"nightly_20261105_011.js","n":20,"np":200},{"era":"一 先秦","file":"nightly_20261105_012.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261105_013.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261105_014.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261105_015.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261105_016.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261105_017.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261105_018.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261105_019.js","n":80,"np":80},{"era":"二 秦汉","file":"nightly_20261105_020.js","n":133,"np":133},{"era":"三 三国两晋南北朝","file":"nightly_20261105_021.js","n":206,"np":206},{"era":"四 隋唐五代","file":"nightly_20261105_022.js","n":181,"np":181},{"era":"五 宋辽金西夏","file":"nightly_20261105_023.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261105_024.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261105_025.js","n":60,"np":60},{"era":"一 先秦","file":"nightly_20261106_001.js","n":19,"np":190},{"era":"二 秦汉","file":"nightly_20261106_002.js","n":6,"np":60},{"era":"三 三国两晋南北朝","file":"nightly_20261106_003.js","n":25,"np":250},{"era":"四 隋唐五代","file":"nightly_20261106_004.js","n":27,"np":270},{"era":"五 宋辽金西夏","file":"nightly_20261106_005.js","n":39,"np":390},{"era":"六 元明","file":"nightly_20261106_006.js","n":48,"np":480},{"era":"七 清","file":"nightly_20261106_007.js","n":36,"np":360},{"era":"一 先秦","file":"nightly_20261106_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261106_009.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261106_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261106_011.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261106_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261106_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261106_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261106_015.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261106_016.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261106_017.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261106_018.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261106_019.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261106_020.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261106_021.js","n":60,"np":60},{"era":"一 先秦","file":"nightly_20261107_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261107_002.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261107_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261107_004.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261107_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261107_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261107_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261107_008.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261107_009.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261107_010.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261107_011.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261107_012.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261107_013.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261107_014.js","n":60,"np":60},{"era":"一 先秦","file":"nightly_20261108_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261108_002.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261108_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261108_004.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261108_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261108_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261108_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261108_008.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261108_009.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261108_010.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261108_011.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261108_012.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261108_013.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261108_014.js","n":60,"np":60},{"era":"八 民国","file":"nightly_20261109_001.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261109_002.js","n":11,"np":110},{"era":"二 秦汉","file":"nightly_20261109_003.js","n":9,"np":90},{"era":"三 三国两晋南北朝","file":"nightly_20261109_004.js","n":5,"np":50},{"era":"四 隋唐五代","file":"nightly_20261109_005.js","n":16,"np":160},{"era":"五 宋辽金西夏","file":"nightly_20261109_006.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261109_007.js","n":22,"np":220},{"era":"七 清","file":"nightly_20261109_008.js","n":22,"np":220},{"era":"八 民国","file":"nightly_20261109_009.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261109_010.js","n":7,"np":70},{"era":"二 秦汉","file":"nightly_20261109_011.js","n":8,"np":80},{"era":"三 三国两晋南北朝","file":"nightly_20261109_012.js","n":11,"np":110},{"era":"四 隋唐五代","file":"nightly_20261109_013.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261109_014.js","n":20,"np":200},{"era":"六 元明","file":"nightly_20261109_015.js","n":19,"np":190},{"era":"七 清","file":"nightly_20261109_016.js","n":23,"np":230},{"era":"八 民国","file":"nightly_20261109_017.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261109_018.js","n":12,"np":120},{"era":"二 秦汉","file":"nightly_20261109_019.js","n":14,"np":140},{"era":"三 三国两晋南北朝","file":"nightly_20261109_020.js","n":8,"np":80},{"era":"四 隋唐五代","file":"nightly_20261109_021.js","n":15,"np":150},{"era":"五 宋辽金西夏","file":"nightly_20261109_022.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261109_023.js","n":18,"np":180},{"era":"七 清","file":"nightly_20261109_024.js","n":18,"np":180},{"era":"八 民国","file":"nightly_20261109_025.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261109_026.js","n":12,"np":120},{"era":"二 秦汉","file":"nightly_20261109_027.js","n":14,"np":140},{"era":"三 三国两晋南北朝","file":"nightly_20261109_028.js","n":8,"np":80},{"era":"四 隋唐五代","file":"nightly_20261109_029.js","n":15,"np":150},{"era":"五 宋辽金西夏","file":"nightly_20261109_030.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261109_031.js","n":18,"np":180},{"era":"七 清","file":"nightly_20261109_032.js","n":18,"np":180},{"era":"八 民国","file":"nightly_20261109_033.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261109_034.js","n":12,"np":120},{"era":"二 秦汉","file":"nightly_20261109_035.js","n":14,"np":140},{"era":"三 三国两晋南北朝","file":"nightly_20261109_036.js","n":8,"np":80},{"era":"四 隋唐五代","file":"nightly_20261109_037.js","n":15,"np":150},{"era":"五 宋辽金西夏","file":"nightly_20261109_038.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261109_039.js","n":18,"np":180},{"era":"七 清","file":"nightly_20261109_040.js","n":18,"np":180},{"era":"一 先秦","file":"nightly_20261109_041.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261109_042.js","n":100,"np":1000},{"era":"三 三国两晋南北朝","file":"nightly_20261109_043.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261109_044.js","n":60,"np":600},{"era":"五 宋辽金西夏","file":"nightly_20261109_045.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261109_046.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261109_047.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261109_048.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261109_049.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261109_050.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261109_051.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261109_052.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261109_053.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261109_054.js","n":60,"np":60},{"era":"八 民国","file":"nightly_20261110_001.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261110_002.js","n":12,"np":120},{"era":"二 秦汉","file":"nightly_20261110_003.js","n":14,"np":140},{"era":"三 三国两晋南北朝","file":"nightly_20261110_004.js","n":8,"np":80},{"era":"四 隋唐五代","file":"nightly_20261110_005.js","n":15,"np":150},{"era":"五 宋辽金西夏","file":"nightly_20261110_006.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261110_007.js","n":18,"np":180},{"era":"七 清","file":"nightly_20261110_008.js","n":18,"np":180},{"era":"八 民国","file":"nightly_20261110_009.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261110_010.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261110_011.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261110_012.js","n":12,"np":120},{"era":"四 隋唐五代","file":"nightly_20261110_013.js","n":13,"np":130},{"era":"五 宋辽金西夏","file":"nightly_20261110_014.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261110_015.js","n":16,"np":160},{"era":"七 清","file":"nightly_20261110_016.js","n":19,"np":190},{"era":"一 先秦","file":"nightly_20261110_017.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261110_018.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261110_019.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261110_020.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261110_021.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261110_022.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261110_023.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261110_024.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261110_025.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261110_026.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261110_027.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261110_028.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261110_029.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261110_030.js","n":60,"np":60},{"era":"八 民国","file":"nightly_20261111_001.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261111_002.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261111_003.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261111_004.js","n":12,"np":120},{"era":"四 隋唐五代","file":"nightly_20261111_005.js","n":13,"np":130},{"era":"五 宋辽金西夏","file":"nightly_20261111_006.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261111_007.js","n":16,"np":160},{"era":"七 清","file":"nightly_20261111_008.js","n":19,"np":190},{"era":"一 先秦","file":"nightly_20261111_009.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261111_010.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261111_011.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261111_012.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261111_013.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261111_014.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261111_015.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261111_016.js","n":73,"np":73},{"era":"二 秦汉","file":"nightly_20261111_017.js","n":134,"np":134},{"era":"三 三国两晋南北朝","file":"nightly_20261111_018.js","n":208,"np":208},{"era":"四 隋唐五代","file":"nightly_20261111_019.js","n":185,"np":185},{"era":"五 宋辽金西夏","file":"nightly_20261111_020.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261111_021.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261111_022.js","n":60,"np":60},{"era":"一 先秦","file":"nightly_20261112_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261112_002.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261112_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261112_004.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261112_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261112_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261112_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261112_008.js","n":73,"np":73},{"era":"二 秦汉","file":"nightly_20261112_009.js","n":134,"np":134},{"era":"三 三国两晋南北朝","file":"nightly_20261112_010.js","n":208,"np":208},{"era":"四 隋唐五代","file":"nightly_20261112_011.js","n":185,"np":185},{"era":"五 宋辽金西夏","file":"nightly_20261112_012.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261112_013.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261112_014.js","n":60,"np":60},{"era":"一 先秦","file":"nightly_20261113_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261113_002.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261113_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261113_004.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261113_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261113_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261113_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261113_008.js","n":88,"np":88},{"era":"二 秦汉","file":"nightly_20261113_009.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261113_010.js","n":191,"np":191},{"era":"四 隋唐五代","file":"nightly_20261113_011.js","n":201,"np":201},{"era":"五 宋辽金西夏","file":"nightly_20261113_012.js","n":190,"np":190},{"era":"六 元明","file":"nightly_20261113_013.js","n":131,"np":131},{"era":"七 清","file":"nightly_20261113_014.js","n":69,"np":69},{"era":"一 先秦","file":"nightly_20261114_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261114_002.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261114_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261114_004.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261114_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261114_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261114_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261114_008.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261114_009.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261114_010.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261114_011.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261114_012.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261114_013.js","n":135,"np":135},{"era":"七 清","file":"nightly_20261114_014.js","n":65,"np":65},{"era":"一 先秦","file":"nightly_20261115_001.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261115_002.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261115_003.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261115_004.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261115_005.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261115_006.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261115_007.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261115_008.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261115_009.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261115_010.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261115_011.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261115_012.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261115_013.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261115_014.js","n":60,"np":60},{"era":"八 民国","file":"nightly_20261116_001.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261116_002.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261116_003.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261116_004.js","n":12,"np":120},{"era":"四 隋唐五代","file":"nightly_20261116_005.js","n":13,"np":130},{"era":"五 宋辽金西夏","file":"nightly_20261116_006.js","n":15,"np":150},{"era":"六 元明","file":"nightly_20261116_007.js","n":16,"np":160},{"era":"七 清","file":"nightly_20261116_008.js","n":19,"np":190},{"era":"八 民国","file":"nightly_20261116_009.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261116_010.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261116_011.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261116_012.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261116_013.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261116_014.js","n":17,"np":170},{"era":"六 元明","file":"nightly_20261116_015.js","n":14,"np":140},{"era":"七 清","file":"nightly_20261116_016.js","n":19,"np":190},{"era":"八 民国","file":"nightly_20261116_017.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261116_018.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261116_019.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261116_020.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261116_021.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261116_022.js","n":17,"np":170},{"era":"六 元明","file":"nightly_20261116_023.js","n":14,"np":140},{"era":"七 清","file":"nightly_20261116_024.js","n":19,"np":190},{"era":"八 民国","file":"nightly_20261120_001.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261120_002.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261120_003.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261120_004.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261120_005.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261120_006.js","n":17,"np":170},{"era":"六 元明","file":"nightly_20261120_007.js","n":14,"np":140},{"era":"七 清","file":"nightly_20261120_008.js","n":19,"np":190},{"era":"八 民国","file":"nightly_20261120_009.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261120_010.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261120_011.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261120_012.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261120_013.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261120_014.js","n":17,"np":170},{"era":"六 元明","file":"nightly_20261120_015.js","n":14,"np":140},{"era":"七 清","file":"nightly_20261120_016.js","n":19,"np":190},{"era":"八 民国","file":"nightly_20261120_017.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261120_018.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261120_019.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261120_020.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261120_021.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261120_022.js","n":13,"np":130},{"era":"六 元明","file":"nightly_20261120_023.js","n":12,"np":120},{"era":"七 清","file":"nightly_20261120_024.js","n":25,"np":250},{"era":"八 民国","file":"nightly_20261120_025.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261120_026.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261120_027.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261120_028.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261120_029.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261120_030.js","n":13,"np":130},{"era":"六 元明","file":"nightly_20261120_031.js","n":12,"np":120},{"era":"七 清","file":"nightly_20261120_032.js","n":25,"np":250},{"era":"八 民国","file":"nightly_20261123_001.js","n":100,"np":1000},{"era":"一 先秦","file":"nightly_20261123_002.js","n":13,"np":130},{"era":"二 秦汉","file":"nightly_20261123_003.js","n":12,"np":120},{"era":"三 三国两晋南北朝","file":"nightly_20261123_004.js","n":13,"np":130},{"era":"四 隋唐五代","file":"nightly_20261123_005.js","n":12,"np":120},{"era":"五 宋辽金西夏","file":"nightly_20261123_006.js","n":13,"np":130},{"era":"六 元明","file":"nightly_20261123_007.js","n":12,"np":120},{"era":"七 清","file":"nightly_20261123_008.js","n":25,"np":250},{"era":"一 先秦","file":"nightly_20261123_009.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261123_010.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261123_011.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261123_012.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261123_013.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261123_014.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261123_015.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261123_016.js","n":70,"np":70},{"era":"二 秦汉","file":"nightly_20261123_017.js","n":130,"np":130},{"era":"三 三国两晋南北朝","file":"nightly_20261123_018.js","n":200,"np":200},{"era":"四 隋唐五代","file":"nightly_20261123_019.js","n":200,"np":200},{"era":"五 宋辽金西夏","file":"nightly_20261123_020.js","n":200,"np":200},{"era":"六 元明","file":"nightly_20261123_021.js","n":135,"np":135},{"era":"七 清","file":"nightly_20261123_022.js","n":65,"np":65},{"era":"二 秦汉","file":"nightly_20261124_001.js","n":55,"np":550},{"era":"二 秦汉","file":"nightly_20261124_002.js","n":45,"np":450},{"era":"四 隋唐五代","file":"nightly_20261124_003.js","n":55,"np":550},{"era":"四 隋唐五代","file":"nightly_20261124_004.js","n":45,"np":450},{"era":"一 先秦","file":"nightly_20261124_005.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261124_006.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261124_007.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261124_008.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261124_009.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261124_010.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261124_011.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261124_012.js","n":24,"np":24},{"era":"二 秦汉","file":"nightly_20261124_013.js","n":55,"np":55},{"era":"三 三国两晋南北朝","file":"nightly_20261124_014.js","n":128,"np":128},{"era":"四 隋唐五代","file":"nightly_20261124_015.js","n":249,"np":249},{"era":"五 宋辽金西夏","file":"nightly_20261124_016.js","n":339,"np":339},{"era":"六 元明","file":"nightly_20261124_017.js","n":135,"np":135},{"era":"七 清","file":"nightly_20261124_018.js","n":70,"np":70},{"era":"一 先秦","file":"nightly_20261125_001.js","n":0,"np":0},{"era":"二 秦汉","file":"nightly_20261125_002.js","n":20,"np":20},{"era":"三 三国两晋南北朝","file":"nightly_20261125_003.js","n":394,"np":394},{"era":"四 隋唐五代","file":"nightly_20261125_004.js","n":171,"np":171},{"era":"五 宋辽金西夏","file":"nightly_20261125_005.js","n":205,"np":205},{"era":"六 元明","file":"nightly_20261125_006.js","n":140,"np":140},{"era":"七 清","file":"nightly_20261125_007.js","n":70,"np":70},{"era":"一 先秦","file":"nightly_20261125_008.js","n":0,"np":0},{"era":"二 秦汉","file":"nightly_20261125_009.js","n":13,"np":13},{"era":"三 三国两晋南北朝","file":"nightly_20261125_010.js","n":275,"np":275},{"era":"四 隋唐五代","file":"nightly_20261125_011.js","n":142,"np":142},{"era":"五 宋辽金西夏","file":"nightly_20261125_012.js","n":225,"np":225},{"era":"六 元明","file":"nightly_20261125_013.js","n":215,"np":215},{"era":"七 清","file":"nightly_20261125_014.js","n":130,"np":130},{"era":"一 先秦","file":"nightly_20261125_015.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261125_016.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261125_017.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261125_018.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261125_019.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261125_020.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261125_021.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261126_001.js","n":11,"np":11},{"era":"二 秦汉","file":"nightly_20261126_002.js","n":1,"np":1},{"era":"三 三国两晋南北朝","file":"nightly_20261126_003.js","n":64,"np":64},{"era":"四 隋唐五代","file":"nightly_20261126_004.js","n":119,"np":119},{"era":"五 宋辽金西夏","file":"nightly_20261126_005.js","n":422,"np":422},{"era":"六 元明","file":"nightly_20261126_006.js","n":248,"np":248},{"era":"七 清","file":"nightly_20261126_007.js","n":135,"np":135},{"era":"一 先秦","file":"nightly_20261126_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261126_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261126_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261126_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261126_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261126_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261126_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261127_001.js","n":6,"np":6},{"era":"二 秦汉","file":"nightly_20261127_002.js","n":12,"np":12},{"era":"三 三国两晋南北朝","file":"nightly_20261127_003.js","n":358,"np":358},{"era":"四 隋唐五代","file":"nightly_20261127_004.js","n":186,"np":186},{"era":"五 宋辽金西夏","file":"nightly_20261127_005.js","n":114,"np":114},{"era":"六 元明","file":"nightly_20261127_006.js","n":180,"np":180},{"era":"七 清","file":"nightly_20261127_007.js","n":144,"np":144},{"era":"一 先秦","file":"nightly_20261127_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261127_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261127_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261127_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261127_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261127_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261127_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261128_001.js","n":8,"np":8},{"era":"二 秦汉","file":"nightly_20261128_002.js","n":9,"np":9},{"era":"三 三国两晋南北朝","file":"nightly_20261128_003.js","n":69,"np":69},{"era":"四 隋唐五代","file":"nightly_20261128_004.js","n":349,"np":349},{"era":"五 宋辽金西夏","file":"nightly_20261128_005.js","n":69,"np":69},{"era":"六 元明","file":"nightly_20261128_006.js","n":175,"np":175},{"era":"七 清","file":"nightly_20261128_007.js","n":321,"np":321},{"era":"一 先秦","file":"nightly_20261128_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261128_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261128_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261128_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261128_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261128_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261128_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261129_001.js","n":3,"np":3},{"era":"二 秦汉","file":"nightly_20261129_002.js","n":10,"np":10},{"era":"三 三国两晋南北朝","file":"nightly_20261129_003.js","n":63,"np":63},{"era":"四 隋唐五代","file":"nightly_20261129_004.js","n":116,"np":116},{"era":"五 宋辽金西夏","file":"nightly_20261129_005.js","n":26,"np":26},{"era":"六 元明","file":"nightly_20261129_006.js","n":435,"np":435},{"era":"七 清","file":"nightly_20261129_007.js","n":347,"np":347},{"era":"一 先秦","file":"nightly_20261129_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261129_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261129_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261129_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261129_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261129_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261129_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261130_001.js","n":15,"np":15},{"era":"二 秦汉","file":"nightly_20261130_002.js","n":42,"np":42},{"era":"三 三国两晋南北朝","file":"nightly_20261130_003.js","n":61,"np":61},{"era":"四 隋唐五代","file":"nightly_20261130_004.js","n":38,"np":38},{"era":"五 宋辽金西夏","file":"nightly_20261130_005.js","n":151,"np":151},{"era":"六 元明","file":"nightly_20261130_006.js","n":212,"np":212},{"era":"七 清","file":"nightly_20261130_007.js","n":481,"np":481},{"era":"一 先秦","file":"nightly_20261130_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261130_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261130_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261130_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261130_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261130_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261130_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261201_001.js","n":21,"np":21},{"era":"二 秦汉","file":"nightly_20261201_002.js","n":6,"np":6},{"era":"三 三国两晋南北朝","file":"nightly_20261201_003.js","n":98,"np":98},{"era":"四 隋唐五代","file":"nightly_20261201_004.js","n":625,"np":625},{"era":"五 宋辽金西夏","file":"nightly_20261201_005.js","n":58,"np":58},{"era":"六 元明","file":"nightly_20261201_006.js","n":44,"np":44},{"era":"七 清","file":"nightly_20261201_007.js","n":148,"np":148},{"era":"一 先秦","file":"nightly_20261201_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261201_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261201_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261201_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261201_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261201_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261201_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261202_001.js","n":9,"np":9},{"era":"二 秦汉","file":"nightly_20261202_002.js","n":5,"np":5},{"era":"三 三国两晋南北朝","file":"nightly_20261202_003.js","n":3,"np":3},{"era":"四 隋唐五代","file":"nightly_20261202_004.js","n":109,"np":109},{"era":"五 宋辽金西夏","file":"nightly_20261202_005.js","n":394,"np":394},{"era":"六 元明","file":"nightly_20261202_006.js","n":386,"np":386},{"era":"七 清","file":"nightly_20261202_007.js","n":94,"np":94},{"era":"一 先秦","file":"nightly_20261202_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261202_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261202_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261202_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261202_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261202_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261202_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261202_015.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261202_016.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261202_017.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261202_018.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261202_019.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261202_020.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261202_021.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261202_022.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261202_023.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261202_024.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261202_025.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261202_026.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261202_027.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261202_028.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261203_001.js","n":12,"np":12},{"era":"二 秦汉","file":"nightly_20261203_002.js","n":22,"np":22},{"era":"三 三国两晋南北朝","file":"nightly_20261203_003.js","n":17,"np":17},{"era":"四 隋唐五代","file":"nightly_20261203_004.js","n":183,"np":183},{"era":"五 宋辽金西夏","file":"nightly_20261203_005.js","n":176,"np":176},{"era":"六 元明","file":"nightly_20261203_006.js","n":423,"np":423},{"era":"七 清","file":"nightly_20261203_007.js","n":167,"np":167},{"era":"一 先秦","file":"nightly_20261203_008.js","n":14,"np":140},{"era":"二 秦汉","file":"nightly_20261203_009.js","n":86,"np":860},{"era":"三 三国两晋南北朝","file":"nightly_20261203_010.js","n":9,"np":90},{"era":"四 隋唐五代","file":"nightly_20261203_011.js","n":74,"np":740},{"era":"五 宋辽金西夏","file":"nightly_20261203_012.js","n":9,"np":90},{"era":"六 元明","file":"nightly_20261203_013.js","n":5,"np":50},{"era":"七 清","file":"nightly_20261203_014.js","n":3,"np":30},{"era":"一 先秦","file":"nightly_20261204_001.js","n":1,"np":1},{"era":"二 秦汉","file":"nightly_20261204_002.js","n":20,"np":20},{"era":"三 三国两晋南北朝","file":"nightly_20261204_003.js","n":123,"np":123},{"era":"四 隋唐五代","file":"nightly_20261204_004.js","n":706,"np":706},{"era":"五 宋辽金西夏","file":"nightly_20261204_005.js","n":128,"np":128},{"era":"六 元明","file":"nightly_20261204_006.js","n":20,"np":20},{"era":"七 清","file":"nightly_20261204_007.js","n":2,"np":2}];const records=[];const loaded=new Set(),pending=new Map();
@@ -460,6 +753,304 @@ $('exportBtn').onclick=async()=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
 loadAll();
 </script>
-<script src="history-ai/browser-originals-viewer.js?v=20261128-held-originals"></script>
+<script data-jintai-browser-viewer-inline="20261204">
+/* Native-original viewer for the 87,386-entry prompt browser.
+ * Preview images are labeled as previews; the original action always opens a
+ * PNG URL from a provenance manifest. Missing IDs never receive that action.
+ */
+(() => {
+  'use strict';
+  const DIRECT_FILES = [
+    'browser-originals-manifest.js', 'gemini-originals-manifest.js', 'three-manifest.js',
+    'architecture-gpt-manifest.js', 'architecture-manifest.js',
+    'people-manifest.js', 'southern-song-manifest.js',
+    'southern-song-gpt-manifest.js', 'minguo-folk16-manifest.js',
+    'xiongnu-manifest.js', 'specials-400-manifest.js',
+    'shanhaijing-gpt-manifest.js', 'shanhaijing-originals-manifest.js',
+    'myth-originals-manifest.js',
+    'page26-originals-manifest.js', 'page25-originals-manifest.js', 'page24-originals-manifest.js',
+    'page23-originals-manifest.js', 'page22-originals-manifest.js',
+    'page21-originals-manifest.js', 'page20-originals-manifest.js',
+    'page19-originals-manifest.js', 'qing-manifest.js',
+    'gpt-image-manifest.js', 'yuanming-manifest.js',
+    'gemini-originals-manifest.js'
+  ];
+  const MAPS = [
+    'JINTAI_BROWSER_IMAGES', 'JINTAI_GEMINI_IMAGES', 'JINTAI_THREE_IMAGES',
+    'JINTAI_ARCH_GPT_IMAGES', 'JINTAI_ARCH_IMAGES',
+    'JINTAI_PEOPLE_IMAGES', 'JINTAI_SHANHAIJING_GPT_IMAGES',
+    'JINTAI_SOUTHERN_SONG_IMAGES', 'JINTAI_MINGUO_FOLK16_IMAGES',
+    'JINTAI_XIONGNU_IMAGES', 'JINTAI_SPECIAL_IMAGES',
+    'JINTAI_SHANHAIJING_IMAGES', 'JINTAI_MYTH_IMAGES',
+    'JINTAI_PAGE26_IMAGES', 'JINTAI_PAGE25_IMAGES', 'JINTAI_PAGE24_IMAGES',
+    'JINTAI_PAGE23_IMAGES', 'JINTAI_PAGE22_IMAGES',
+    'JINTAI_PAGE21_IMAGES', 'JINTAI_PAGE20_IMAGES',
+    'JINTAI_PAGE19_IMAGES', 'JINTAI_QING_IMAGES',
+    'JINTAI_GPT_IMAGES', 'JINTAI_YUANMING_IMAGES',
+    'JINTAI_SONG_IMAGES', 'JINTAI_GEMINI_IMAGES'
+  ];
+  const DIR_RE = /^[A-Za-z0-9_-]+$/;
+  const PNG_RE = /^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*\.png$/i;
+  const style = document.createElement('style');
+  style.textContent = `
+    .jt-original-preview{display:block;max-width:100%;max-height:280px;object-fit:contain;border-radius:7px;background:#f7f5f0}
+    /* Browser original open triangle, v1 */
+    .jt-original-frame{position:relative;display:inline-block;max-width:100%;min-width:36px;min-height:36px;line-height:0;background:#f7f5f0;border-radius:7px}
+    .jt-original-frame .jt-original-preview{display:block}
+    .jt-original-open{position:absolute;right:10px;bottom:10px;z-index:2;width:26px;height:26px;display:grid;place-items:center;padding:0;border:0;border-radius:6px;background:rgba(12,25,21,.82);color:#fff;cursor:pointer;text-decoration:none}
+    .jt-original-open::after{content:"";width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid currentColor;transform:translateX(1px)}
+    .jt-original-open:hover,.jt-original-open:focus-visible{background:rgba(12,25,21,.96)}
+    .jt-original-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:#59645e;font-size:12.5pt}
+    .jt-original-tools button,.jt-original-tools a{font:inherit;cursor:pointer;border:1px solid #176148;color:#176148;background:#fff;border-radius:7px;padding:5px 10px;text-decoration:none}
+    .jt-original-tools button:hover,.jt-original-tools a:hover{background:#e6f1ec}
+    .jt-original-missing{color:#756b5e;font-size:12.5pt}
+    .jt-modal-original{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;border:1px solid #e2ded3;padding:10px;border-radius:9px;margin:8px 0 14px}
+    .jt-modal-original img{max-width:220px;max-height:180px;object-fit:contain;border-radius:5px;background:#f7f5f0}
+  `;
+  document.head.appendChild(style);
+
+  let tunnelPromise;
+  function galleryBase() {
+    if (location.hostname.endsWith('.trycloudflare.com') ||
+        (location.port === '18890' && ['127.0.0.1', 'localhost', '172.16.0.32'].includes(location.hostname))) {
+      return Promise.resolve(location.origin);
+    }
+    if (!tunnelPromise) {
+      tunnelPromise = fetch('https://aikingtai-ctrl.github.io/jintai-domestic-portal/tunnel.json?t=' + Date.now(), {cache:'no-store'})
+        .then(r => { if (!r.ok) throw Error('原图网关不可用'); return r.json(); })
+        .then(data => {
+          if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/i.test(data.tunnel_url || '')) throw Error('原图网关地址无效');
+          return data.tunnel_url;
+        });
+    }
+    return tunnelPromise;
+  }
+
+  function isMetadataHeld(id) {
+    return window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action === 'metadata_hold';
+  }
+  function originalInfo(id) {
+    if (isMetadataHeld(id)) return null;
+    for (const name of MAPS) {
+      const info = window[name]?.[id];
+      if (!info || !/^[a-f0-9]{64}$/i.test(info.sha256 || '')) continue;
+      const trustedPngUrl = /^https:\/\/raw\.githubusercontent\.com\//i.test(info.original || '') ||
+        /^https:\/\/[a-z0-9-]+\.trycloudflare\.com\//i.test(info.original || '') ||
+        /^https:\/\/aikingtai-ctrl\.github\.io\/jintai-history-image-library\/history-ai\/page21-museum-originals\//i.test(info.original || '');
+      if (trustedPngUrl && /\.png(?:[?#]|$)/i.test(info.original)) return info;
+      if (DIR_RE.test(info.original_dir || '') && PNG_RE.test(info.filename || '')) return info;
+    }
+    return null;
+  }
+  function museumJpegInfo(id) {
+    if (isMetadataHeld(id)) return null;
+    for (const name of MAPS) {
+      const info = window[name]?.[id];
+      if (info?.method === 'museum_open_access_original' &&
+          /^[a-f0-9]{64}$/i.test(info.sha256 || '') &&
+          (/^https:\/\/raw\.githubusercontent\.com\//i.test(info.original || '') ||
+           /^https:\/\/aikingtai-ctrl\.github\.io\/jintai-history-image-library\/history-ai\/page22-museum-originals\/[A-Za-z0-9-]+\.jpe?g(?:[?#]|$)/i.test(info.original || '')) &&
+          /\.jpe?g(?:[?#]|$)/i.test(info.original)) return info;
+    }
+    return null;
+  }
+  function versionedGalleryUrl(base, route, info, filename) {
+    const digest = info?.sha256 || '';
+    const version = /^[a-f0-9]{64}$/i.test(digest) ? '?v=' + digest : '';
+    return base + '/' + route + '/' + encodeURIComponent(info.original_dir) + '/' + encodeURIComponent(filename) + version;
+  }
+  async function originalUrl(info) {
+    if (info.original) return info.original;
+    return versionedGalleryUrl(await galleryBase(), 'original-pngs', info, info.filename);
+  }
+  async function previewUrl(info) {
+    if (info.preview && /^https:\/\//i.test(info.preview)) return info.preview;
+    if (info.preview && /^data:image\//i.test(info.preview)) return info.preview;
+    if (info.preview_filename && DIR_RE.test(info.original_dir || '')) {
+      return versionedGalleryUrl(await galleryBase(), 'gallery-previews', info, info.preview_filename);
+    }
+    return '';
+  }
+  function openOriginal(event, id) {
+    event.stopPropagation();
+    const info = originalInfo(id);
+    if (!info) return;
+    const tab = window.open('about:blank', '_blank');
+    if (!tab) return;
+    tab.opener = null;
+    tab.document.body.textContent = '正在打开原生 PNG…';
+    originalUrl(info).then(url => tab.location.replace(url))
+      .catch(() => { tab.document.body.textContent = '原图入口暂不可用，请稍后重试。'; });
+  }
+  window.browserOriginalInfo = originalInfo;
+  window.browserOriginalUrl = originalUrl;
+
+  function addPreview(container, info, alt) {
+    const frame = document.createElement('div');
+    frame.className = 'jt-original-frame';
+    const image = document.createElement('img');
+    image.className = 'jt-original-preview';
+    image.loading = 'lazy';
+    image.alt = alt + '的网页预览图';
+    image.onerror = () => { image.hidden = true; };
+    previewUrl(info).then(url => { if (url) image.src = url; else image.hidden = true; })
+      .catch(() => { image.hidden = true; });
+    frame.appendChild(image);
+    container.appendChild(frame);
+  }
+  function addControls(container, id, info) {
+    const line = document.createElement('div');
+    line.className = 'jt-original-tools';
+    const groupMain = info.coverage_scope === 'group_main_only_not_all_ten_variants';
+    const label = document.createElement('span');
+    label.textContent = (groupMain ? '十态组主图预览 · 原生 PNG ' : '网页预览 · 原生 PNG ') + (info.width || '?') + '×' + (info.height || '?');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'jt-original-open';
+    const actionLabel = groupMain ? '查看十态组主图原生 PNG' : '查看或下载原图 PNG';
+    button.setAttribute('aria-label', actionLabel);
+    button.title = actionLabel;
+    button.addEventListener('click', event => openOriginal(event, id));
+    container.querySelector('.jt-original-frame').appendChild(button);
+    line.appendChild(label);
+    container.appendChild(line);
+  }
+  function addMuseumControls(container, info) {
+    const line = document.createElement('div');
+    line.className = 'jt-original-tools';
+    const label = document.createElement('span');
+    label.textContent = '馆藏高清 JPEG 浏览版 · ' + (info.width || '?') + '×' + (info.height || '?');
+    const view = document.createElement('a');
+    view.className = 'jt-original-open';
+    view.href = info.original;
+    view.target = '_blank';
+    view.rel = 'noopener';
+    view.setAttribute('aria-label', '查看 JPEG 浏览版');
+    view.title = '查看 JPEG 浏览版';
+    container.querySelector('.jt-original-frame').appendChild(view);
+    line.appendChild(label);
+    if (/^https:\/\/(?:www\.)?clevelandart\.org\/art\//i.test(info.source || '')) {
+      const source = document.createElement('a');
+      source.href = info.source;
+      source.target = '_blank';
+      source.rel = 'noopener';
+      source.textContent = '查看馆藏原件来源';
+      line.appendChild(source);
+    }
+    container.appendChild(line);
+  }
+
+  function updateCards() {
+    if (typeof filtered === 'undefined' || typeof state === 'undefined') return;
+    const slice = filtered.slice((state.page - 1) * PAGE, state.page * PAGE);
+    document.querySelectorAll('#grid .card').forEach((card, i) => {
+      const row = slice[i];
+      if (!row) return;
+      const info = originalInfo(row.id);
+      const block = document.createElement('div');
+      block.className = 'jt-card-original';
+      block.addEventListener('click', event => event.stopPropagation());
+      if (info) {
+        addPreview(block, info, row.title);
+        addControls(block, row.id, info);
+      } else if (museumJpegInfo(row.id)) {
+        const museum = museumJpegInfo(row.id);
+        block.classList.add('jt-original-museum');
+        addPreview(block, museum, row.title);
+        addMuseumControls(block, museum);
+      } else {
+        const missing = document.createElement('span');
+        missing.className = 'jt-original-missing';
+        missing.textContent = isMetadataHeld(row.id) ? '旧版主图暂缓展示' : '主图未生成';
+        block.appendChild(missing);
+      }
+      const desc = card.querySelector('.desc');
+      card.insertBefore(block, desc);
+    });
+  }
+  function updateModal() {
+    const body = document.querySelector('#modal .modal-body');
+    if (!body || typeof curItem === 'undefined' || !curItem) return;
+    body.querySelector('.jt-modal-original')?.remove();
+    const info = originalInfo(curItem.id);
+    const block = document.createElement('div');
+    block.className = 'jt-modal-original';
+    if (info) {
+      addPreview(block, info, curItem.title);
+      addControls(block, curItem.id, info);
+    } else if (museumJpegInfo(curItem.id)) {
+      const museum = museumJpegInfo(curItem.id);
+      block.classList.add('jt-original-museum');
+      addPreview(block, museum, curItem.title);
+      addMuseumControls(block, museum);
+    } else {
+      block.textContent = isMetadataHeld(curItem.id) ? '旧版主图暂缓展示，待来源与图片验收。' : '该条目尚无已验收的主图 PNG。';
+    }
+    body.insertBefore(block, document.getElementById('mTabs'));
+  }
+
+  const priorRender = render;
+  render = function() { priorRender(); updateCards(); };
+  const priorOpenModal = openModal;
+  openModal = async function(i) { await priorOpenModal(i); updateModal(); };
+  updateCards();
+
+  function loadManifest(file) {
+    const script = document.createElement('script');
+    script.src = 'history-ai/' + file + '?t=' + Date.now();
+    script.onload = () => {
+      if (file === 'southern-song-manifest.js' || file === 'southern-song-gpt-manifest.js') {
+        const incoming = window.JINTAI_SOUTHERN_SONG_IMAGES || {};
+        const merged = window.__JT_BROWSER_SONG_IMAGES || {};
+        const ranks = window.__JT_BROWSER_SONG_RANKS || {};
+        const rank = file === 'southern-song-gpt-manifest.js' ? 2 : 1;
+        for (const [id, info] of Object.entries(incoming)) {
+          if ((ranks[id] || 0) <= rank) { merged[id] = info; ranks[id] = rank; }
+        }
+        window.__JT_BROWSER_SONG_IMAGES = merged;
+        window.__JT_BROWSER_SONG_RANKS = ranks;
+        window.JINTAI_SOUTHERN_SONG_IMAGES = merged;
+      }
+      if (typeof render === 'function') render();
+      if (document.querySelector('#modal.open')) updateModal();
+    };
+    const tunnelFallback = () => {
+      galleryBase().then(base => {
+        const fallback = document.createElement('script');
+        fallback.src = base + '/jintai-history-image-library/history-ai/' + encodeURIComponent(file) + '?t=' + Date.now();
+        fallback.onload = script.onload;
+        document.head.appendChild(fallback);
+      }).catch(() => {});
+    };
+    script.onerror = () => {
+      if (file !== 'qing-manifest.js') { tunnelFallback(); return; }
+      const raw = document.createElement('script');
+      raw.src = 'https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/history-ai/qing-manifest.js?t=' + Date.now();
+      raw.onload = script.onload;
+      raw.onerror = tunnelFallback;
+      document.head.appendChild(raw);
+    };
+    if (file === 'southern-song-gpt-manifest.js') {
+      galleryBase().then(base => {
+        const live = document.createElement('script');
+        live.src = base + '/jintai-history-image-library/history-ai/' + encodeURIComponent(file) + '?t=' + Date.now();
+        live.onload = script.onload;
+        live.onerror = () => document.head.appendChild(script);
+        document.head.appendChild(live);
+      }).catch(() => document.head.appendChild(script));
+    } else {
+      document.head.appendChild(script);
+    }
+  }
+  DIRECT_FILES.forEach(loadManifest);
+  fetch('https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/manifest.json', {cache:'no-store'})
+    .then(r => { if (!r.ok) throw Error('Song manifest unavailable'); return r.json(); })
+    .then(data => {
+      if (data.era !== '宋辽金西夏' || data.target !== 11163 || !data.images) throw Error('Song manifest invalid');
+      window.JINTAI_SONG_IMAGES = data.images;
+      render();
+    }).catch(() => {});
+})();
+</script>
 </body>
 </html>
