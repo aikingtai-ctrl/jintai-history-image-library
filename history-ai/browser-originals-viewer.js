@@ -16,7 +16,8 @@
     'page23-originals-manifest.js', 'page22-originals-manifest.js',
     'page21-originals-manifest.js', 'page20-originals-manifest.js',
     'page19-originals-manifest.js', 'qing-manifest.js',
-    'gpt-image-manifest.js', 'yuanming-manifest.js'
+    'gpt-image-manifest.js', 'yuanming-manifest.js',
+    'gemini-originals-manifest.js'
   ];
   const MAPS = [
     'JINTAI_BROWSER_IMAGES', 'JINTAI_GEMINI_IMAGES', 'JINTAI_THREE_IMAGES',
@@ -30,7 +31,7 @@
     'JINTAI_PAGE21_IMAGES', 'JINTAI_PAGE20_IMAGES',
     'JINTAI_PAGE19_IMAGES', 'JINTAI_QING_IMAGES',
     'JINTAI_GPT_IMAGES', 'JINTAI_YUANMING_IMAGES',
-    'JINTAI_SONG_IMAGES'
+    'JINTAI_SONG_IMAGES', 'JINTAI_GEMINI_IMAGES'
   ];
   const DIR_RE = /^[A-Za-z0-9_-]+$/;
   const PNG_RE = /^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*\.png$/i;
@@ -257,13 +258,21 @@
       if (typeof render === 'function') render();
       if (document.querySelector('#modal.open')) updateModal();
     };
-    script.onerror = () => {
+    const tunnelFallback = () => {
       galleryBase().then(base => {
         const fallback = document.createElement('script');
         fallback.src = base + '/jintai-history-image-library/history-ai/' + encodeURIComponent(file) + '?t=' + Date.now();
         fallback.onload = script.onload;
         document.head.appendChild(fallback);
       }).catch(() => {});
+    };
+    script.onerror = () => {
+      if (file !== 'qing-manifest.js') { tunnelFallback(); return; }
+      const raw = document.createElement('script');
+      raw.src = 'https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/history-ai/qing-manifest.js?t=' + Date.now();
+      raw.onload = script.onload;
+      raw.onerror = tunnelFallback;
+      document.head.appendChild(raw);
     };
     if (file === 'southern-song-gpt-manifest.js') {
       galleryBase().then(base => {
