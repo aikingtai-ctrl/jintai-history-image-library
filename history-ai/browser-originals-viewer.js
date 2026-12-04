@@ -73,19 +73,38 @@
   function isMetadataHeld(id) {
     return window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action === 'metadata_hold';
   }
+  function validOriginalPngInfo(info) {
+    if (!info || !/^[a-f0-9]{64}$/i.test(info.sha256 || '')) return false;
+    const trustedPngUrl = /^https:\/\/raw\.githubusercontent\.com\//i.test(info.original || '') ||
+      /^https:\/\/[a-z0-9-]+\.trycloudflare\.com\//i.test(info.original || '') ||
+      /^https:\/\/aikingtai-ctrl\.github\.io\/jintai-history-image-library\/history-ai\/page21-museum-originals\//i.test(info.original || '');
+    return (trustedPngUrl && /\.png(?:[?#]|$)/i.test(info.original || '')) ||
+      (DIR_RE.test(info.original_dir || '') && PNG_RE.test(info.filename || ''));
+  }
   function originalInfo(id) {
     if (isMetadataHeld(id)) return null;
+    const selectedSha = window.JINTAI_GPT_2000_SELECTED_EXTERNAL_SHA?.[id];
+    const arch = window.JINTAI_ARCH_GPT_IMAGES?.[id];
+    if (!selectedSha && validOriginalPngInfo(arch)) return arch;
+    const gpt = window.JINTAI_GPT_IMAGES?.[id];
+    if (validOriginalPngInfo(gpt)) return gpt;
+    if (selectedSha) {
+      for (const candidate of [
+        window.JINTAI_BROWSER_IMAGES?.[id],
+        window.JINTAI_PEOPLE_IMAGES?.[id],
+        window.JINTAI_ARCH_GPT_IMAGES?.[id]
+      ]) {
+        if (candidate?.sha256 === selectedSha && validOriginalPngInfo(candidate)) return candidate;
+      }
+      return null;
+    }
     for (const name of MAPS) {
       const info = window[name]?.[id];
-      if (!info || !/^[a-f0-9]{64}$/i.test(info.sha256 || '')) continue;
-      const trustedPngUrl = /^https:\/\/raw\.githubusercontent\.com\//i.test(info.original || '') ||
-        /^https:\/\/[a-z0-9-]+\.trycloudflare\.com\//i.test(info.original || '') ||
-        /^https:\/\/aikingtai-ctrl\.github\.io\/jintai-history-image-library\/history-ai\/page21-museum-originals\//i.test(info.original || '');
-      if (trustedPngUrl && /\.png(?:[?#]|$)/i.test(info.original)) return info;
-      if (DIR_RE.test(info.original_dir || '') && PNG_RE.test(info.filename || '')) return info;
+      if (validOriginalPngInfo(info)) return info;
     }
     return null;
   }
+
   function museumJpegInfo(id) {
     if (isMetadataHeld(id)) return null;
     for (const name of MAPS) {
