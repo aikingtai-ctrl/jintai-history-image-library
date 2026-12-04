@@ -1269,6 +1269,293 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
     return record;
   };
 })();
+
+/* source-correction-qing-20261020-0962-ai-scene.js */
+/* GPT Image scene 0962; genuine naval photographs remain separate historical evidence. */
+(()=>{
+  const id='HF-20261020-0962';
+  const note='史料校正：《清史稿》卷136及威海市政府资料可证萨镇冰曾统理清末海军、兼海圻舰管带；真实旧照与国博舰队照片册另作史料链接，照片中人物身份、底片及再托管条件须逐项核对。本条采用独立的 GPT Image 清末舰上场景作 AI 解释性复原，虚构脸貌不代表传世照片；舰体颜色、炮型、徽章、勋章及精确军装细节不据冻结提示采信。查看原图只应打开该 AI 场景的原生 PNG。';
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const flag='_qing20261020_0962AiSceneCorrectionApplied';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record||record.id!==id)return record;
+    record.anchor=note;
+    record.brief=note;
+    record.review_status='已附史料校正；本图为 AI 解释性复原，原图按钮打开此场景的原生 PNG；历史照片另作史料线索';
+    record._sourceWarning=note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string'||view[flag])continue;
+      if(!Object.prototype.hasOwnProperty.call(view,'_frozenPrompt')){
+        const at=view.prompt.indexOf(marker);
+        view._frozenPrompt=at>=0?view.prompt.slice(at+marker.length):view.prompt;
+      }
+      view.prompt=note+'\n\n'+marker+view._frozenPrompt;
+      view[flag]=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-20261020-0976-0978-ai-scene.js */
+/* Accepted GPT Image scenes 0976–0978; museum portraits remain separate evidence. */
+(()=>{
+  const changes={
+    'HF-20261020-0976':'史料校正：《清史稿》卷482记陈澧晚年主讲菊坡精舍。1930年摹刻的《陈东塾先生像》是另一个传世图像线索，馆方原件及使用条件仍待核。本图是菊坡精舍讲学的 GPT Image 解释性场景，人物面貌、讲堂陈设与书页均为推想；“查看原图”打开的是此 AI 场景的原生 PNG，不是馆藏肖像石。',
+    'HF-20261020-0977':'史料校正：故宫博物院藏品号新00065445《朱彝尊暴书亭著书砚》砚背阴刻朱彝尊像，不等于冻结题名中未经核实的独立《竹垞小像》。本图是朱彝尊研读著述的 GPT Image 解释性场景，容貌、书房及书页为推想；“查看原图”打开的是此 AI 场景的原生 PNG，馆藏砚背小像仍是独立史料。',
+    'HF-20261020-0978':'史料校正：《清史稿》卷484记陈维崧“清臞多鬚”。释大汕1678年《迦陵填词图》原作已佚，后存拓本与摹本不能冒充原作。本图是陈维崧书斋写词的 GPT Image 解释性场景，人物面貌与陈设为推想；“查看原图”打开的是此 AI 场景的原生 PNG，不是失佚画作或传世拓本。'
+  };
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const flag='_qing20261020_0976to0978AiSceneCorrectionApplied';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const note=changes[record.id];
+    if(!note)return record;
+    record.anchor=note;
+    record.brief=note;
+    record.review_status='已附史料校正；本图为 AI 解释性复原，原图按钮打开此场景的原生 PNG；传世肖像另作史料线索';
+    record._sourceWarning=note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string'||view[flag])continue;
+      if(!Object.prototype.hasOwnProperty.call(view,'_frozenPrompt')){
+        const at=view.prompt.indexOf(marker);
+        view._frozenPrompt=at>=0?view.prompt.slice(at+marker.length):view.prompt;
+      }
+      view.prompt=note+'\n\n'+marker+view._frozenPrompt;
+      view[flag]=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-20261020-0979-0984.js */
+/* Reviewed Qing historical corrections 0979–0984; frozen source text is preserved. */
+(()=>{
+  const changes={
+  "HF-20261020-0979": {
+    "note": "史料校正：《清史稿》卷485记厉鹗字太鸿、钱塘人，客扬州马氏小玲珑山馆，著《宋诗纪事》一百卷。克利夫兰艺术博物馆 CC0 藏品1979.72《九日行庵文讌图》（1743）是真实群像长卷，画中厉鹗由其题记指认；它并非冻结提示中的个人书房与梅林写词场景。馆方 TIFF 已单独核验并保留作史料参考，未作为本条主图。本条采用独立 GPT Image 文人读书场景作 AI 解释性复原；查看原图只应指向该 AI 场景原生 PNG，馆藏原作须从馆方链接查看。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷485；https://www.clevelandart.org/art/1979.72；https://www.clevelandart.org/open-access；https://co-api-internal.clevelandart.org/api/artworks/1979.72；https://openaccess-cdn.clevelandart.org/1979.72/1979.72_full.tif",
+    "status": "generate_safe"
+  },
+  "HF-20261020-0980": {
+    "note": "史料校正：《清史稿》卷485记赵翼字耘松、乾隆二十六年探花，曾任贵西兵备道，退居后专著史书，晚年重宴鹿鸣。冻结提示把任官冠服、退居书斋、晚年荣典及题写名句合成一时一景，且面貌、匾额及案上物件没有本传图像依据。本图仅作退居后研史的 AI 解释性复原；容貌、私宅陈设与稿页为推拟，不得称馆藏原像。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷485",
+    "status": "generate_safe"
+  },
+  "HF-20261020-0981": {
+    "note": "史料校正：《清史稿》卷485记蒋士铨字心余、铅山人，任翰林编修，著《忠雅堂集》。故宫博物院论文著录华冠1763年《归舟安稳图》手卷，现藏南京博物院，画有蒋氏一家；其馆方数字原件和再托管条件另待溯源。该传世群像不等于冻结提示中混合南昌与绍兴的戏曲创作现场。本条采用独立 GPT Image 私人书斋场景作 AI 解释性复原；容貌、房间和稿页均为推拟，查看原图只应打开此 AI 场景原生 PNG。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷485；https://www.dpm.org.cn/Uploads/File/pdf/ca/90/99/ca9099fe385b802cff6ae371e4b36821.pdf",
+    "status": "generate_safe"
+  },
+  "HF-20261020-0982": {
+    "note": "史料校正：《清史稿》卷485记黄景仁字仲则、著《两当轩集》，并记朱筠主安徽时太白楼诗会：他穿白袷即席赋诗，与会者传抄。冻结提示的独自携酒登楼并非本传所载该场景，‘汉镛’作异文须另行核对。本图仅作多人诗会的 AI 解释性复原；人物面貌、建筑细节及纸上文字均为推拟。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷485",
+    "status": "generate_safe"
+  },
+  "HF-20261020-0983": {
+    "note": "史料校正：《清史稿》卷485明确张问陶是张鹏翮玄孙，并非冻结提示所写曾孙；本传记其能诗、善书画，后任莱州知府，病辞归苏州，著《船山集》。故宫博物院藏其1800年书法原件，但未证实冻结提示的《八骏图》或所述同一苏州画舫现场。本图仅作乾隆末文人作画的 AI 解释性复原；人物面貌、画作题材与环境为推拟。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷485；https://www.dpm.org.cn/collection/handwriting/229386.html",
+    "status": "generate_safe"
+  },
+  "HF-20261020-0984": {
+    "note": "史料校正：《清史稿》卷464记黄遵宪字公度，历任外交与湖南官职，晚年归嘉应；广东文史资料记人境庐于1884年建成。传世历史照片可见学术图版，其底片、权威数字文件与再托管条件另待核。冻结提示合并不同时期官服、晚年著述及可读宣言，不能当作实拍历史瞬间。本条采用独立 GPT Image 晚年书斋场景作 AI 解释性复原，虚构容貌不冒充旧照；查看原图只应打开该 AI 场景原生 PNG。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷464；https://www.gdwsw.gov.cn/wsbl/content/post_42617.html；https://www.cuhk.edu.hk/rct/pdf/e_outputs/b2930/v29%2630P063.pdf",
+    "status": "generate_safe"
+  }
+};
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const flag='_qing20261020_0979to0984CorrectionApplied';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const change=changes[record.id];
+    if(!change)return record;
+    if(!Object.prototype.hasOwnProperty.call(record,'_frozenBrief'))record._frozenBrief=record.brief;
+    if(!Object.prototype.hasOwnProperty.call(record,'_frozenAnchor'))record._frozenAnchor=record.anchor;
+    if(!Object.prototype.hasOwnProperty.call(record,'_frozenSrc'))record._frozenSrc=record.src;
+    record.anchor=change.note;
+    record.brief=change.note;
+    record.src=change.src;
+    record.review_status='已附史料校正；本条为 AI 解释性复原，“查看原图”仅指已接入场景的原生 PNG；馆藏原作另作史料线索';
+    record._sourceWarning=change.note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view[flag])continue;
+      const markerAt=view.prompt.indexOf(marker);
+      if(markerAt>=0){
+        if(!Object.prototype.hasOwnProperty.call(view,'_frozenPrompt'))view._frozenPrompt=view.prompt.slice(markerAt+marker.length);
+        view[flag]=true;
+        continue;
+      }
+      if(!Object.prototype.hasOwnProperty.call(view,'_frozenPrompt'))view._frozenPrompt=view.prompt;
+      view.prompt=change.note+'\n\n'+marker+view._frozenPrompt;
+      view[flag]=true;
+    }
+    return record;
+  };
+})();
+
+/* source-correction-qing-20261020-0985-0990.js */
+/* Reviewed Qing historical corrections 0985–0990; frozen source text is preserved. */
+(()=>{
+  const changes={
+  "HF-20261020-0985": {
+    "note": "史料校正：《清史稿》卷504载王时敏为王锡爵之孙，明代官至太常寺少卿，入清后家居不仕，晚年专精黄公望画法。故宫藏《仙山楼阁图》确为其1665年真迹；冻结文案所称《夏山飞瀑图》北京故宫归藏未获馆方核准。曾鲸1616年所绘二十五岁小像另见官方机构论文，不能据此断言其七十岁时的具体白眉、长须和衣色。本条 AI 图仅为晚年太仓画室的解释性复原，不是传世肖像或《仙山楼阁图》原作。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷504；故宫真迹：https://www.dpm.org.cn/collection/paint/234391.html；曾鲸肖像馆藏线索：https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10079/2921#page=9",
+    "authentic_original_leads": [
+      {
+        "kind": "surviving_artwork",
+        "title": "王时敏《仙山楼阁图》轴",
+        "institution": "故宫博物院",
+        "accession": "新00053932",
+        "url": "https://www.dpm.org.cn/collection/paint/234391.html",
+        "provenance_status": "museum_catalog_link_only"
+      },
+      {
+        "kind": "historical_portrait",
+        "title": "曾鲸《王时敏二十五岁小像》",
+        "institution": "天津博物馆（澳门政府学术文献著录）",
+        "url": "https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10079/2921#page=9",
+        "provenance_status": "institutional_secondary_lead_no_source_file"
+      }
+    ]
+  },
+  "HF-20261020-0986": {
+    "note": "史料校正：《清史稿》卷504载王翚以布衣供奉内廷，组织众画工绘《南巡图》并总其成，并非独自绘制十二卷。故宫藏原作《王翚等康熙南巡图卷》为协作长卷，今有五卷在北京故宫；《秋山万重图》则是其1700年回乡后的另一件真迹。禹之鼎《王翚骑牛南还图》原件已佚，常熟博物馆留存拓片；不能把拓片或本条 AI 工作场景冒作原件。御赐匾额的书写者及悬挂现场不得从冻结文案臆定。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷504；南巡图：https://www.dpm.org.cn/collection/paint/228301.html；秋山万重图：https://www.dpm.org.cn/collection/paint/230436.html；肖像拓片学术著录：https://img.dpm.org.cn/Uploads/File/2020/02/28/u5e58c5a6cdb71.pdf",
+    "authentic_original_leads": [
+      {
+        "kind": "surviving_artwork",
+        "title": "王翚等《康熙南巡图》卷",
+        "institution": "故宫博物院",
+        "accession": "新00147550",
+        "url": "https://www.dpm.org.cn/collection/paint/228301.html",
+        "provenance_status": "museum_catalog_link_only"
+      },
+      {
+        "kind": "historical_portrait_rubbing",
+        "title": "禹之鼎《王翚骑牛南还图》拓片（原件已佚）",
+        "institution": "常熟博物馆（故宫博物院院刊著录）",
+        "url": "https://img.dpm.org.cn/Uploads/File/2020/02/28/u5e58c5a6cdb71.pdf",
+        "provenance_status": "rubbing_not_original_painting"
+      }
+    ]
+  },
+  "HF-20261020-0987": {
+    "note": "史料校正：《清史稿》卷504载王原祁为王时敏之孙，入值南书房，累擢户部侍郎，曾于御前作画。故宫藏禹之鼎《王原祁艺菊图》是真实传世肖像，馆方描述像主约五十岁、方面浓须、身材微胖；它是赏菊品茗场景，并非冻结文案的七十岁内廷作《山中早春图》。大都会艺术博物馆藏品页确认王原祁1711年《辋川图》为该馆藏（编号1977.80），冻结的北京故宫归藏不可沿用。本条 AI 画室场景必须标为解释性复原，真实肖像另链馆方。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷504；传世肖像：https://www.dpm.org.cn/collection/paint/228152.html；《辋川图》馆方原件：https://www.metmuseum.org/art/collection/search/49187；故宫学术核对：https://www.dpm.org.cn/Uploads/File/2019/06/11/u5cff510371ec1.pdf#page=11",
+    "authentic_original_leads": [
+      {
+        "kind": "historical_portrait",
+        "title": "禹之鼎《王原祁艺菊图》卷",
+        "institution": "故宫博物院",
+        "accession": "新00054038",
+        "url": "https://www.dpm.org.cn/collection/paint/228152.html",
+        "provenance_status": "museum_catalog_link_only"
+      },
+      {
+        "kind": "surviving_artwork",
+        "title": "王原祁《辋川图》卷（1711）",
+        "institution": "大都会艺术博物馆",
+        "accession": "1977.80",
+        "url": "https://www.metmuseum.org/art/collection/search/49187",
+        "provenance_status": "museum_catalog_link_only"
+      }
+    ]
+  },
+  "HF-20261020-0988": {
+    "note": "史料校正：《清史稿》卷504载恽格字寿平、号南田，以卖画养父，擅花鸟写生与题诗书法。故宫藏其1675年《山水花鸟图册》，牡丹与荷花是分开的册页；另有题为《出水芙蓉图》的宋代佚名页，不能因同题而混作恽寿平真迹。南京博物院藏后人摹恽南田等肖像卷，由大运河博物馆展览文章著录，非本人在画牡丹的现场纪实。本条 AI 图仅为约1670年代没骨牡丹创作的解释性复原。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷504；恽氏图册：https://www.dpm.org.cn/collection/paint/232118.html；宋佚名同题作品：https://minghuaji.dpm.org.cn/paint/detail?id=7cf00d03fc104321ae175e18139c3101；后摹肖像：https://www.grandcanalmuseum.cn/yunboxinwen/1167.html",
+    "authentic_original_leads": [
+      {
+        "kind": "surviving_artwork",
+        "title": "恽寿平《山水花鸟图册》之牡丹、荷花",
+        "institution": "故宫博物院",
+        "accession": "新00119161",
+        "url": "https://www.dpm.org.cn/collection/paint/232118.html",
+        "provenance_status": "museum_catalog_link_only"
+      },
+      {
+        "kind": "later_copied_portrait",
+        "title": "清李岳云摹恽南田王石谷王麓台肖像卷",
+        "institution": "南京博物院（大运河博物馆展览文章著录）",
+        "url": "https://www.grandcanalmuseum.cn/yunboxinwen/1167.html",
+        "provenance_status": "later_copy_not_contemporary_original"
+      }
+    ]
+  },
+  "HF-20261020-0989": {
+    "note": "史料校正：《清史稿》卷504记弘仁为江姓、字渐江的明遗民画僧，师倪瓒而画层崖陡壑；本传称安徽休宁人，故宫专题称安徽歙县人，籍贯表述有未解差异，复原画面只用徽州背景。故宫藏六十开《黄山图册》，含天都峰等景；南京博物院藏《天都峰图》另有故宫学术文献著录。冻结文案把其置于天都峰绝顶现场并手执同名成品册，缺少可验证的同期图像依据。本条 AI 图仅为黄山写生的解释性复原，真迹另链。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷504；故宫弘仁专题：https://www.dpm.org.cn/subject_monks/hrs.html；故宫《黄山图册》著录：https://www.dpm.org.cn/journal_detail/254956.html；南京博物院藏天都峰图学术著录：https://www.dpm.org.cn/Uploads/pdf/6182/T00115_00.pdf#page=1",
+    "authentic_original_leads": [
+      {
+        "kind": "surviving_artwork",
+        "title": "弘仁《黄山图册》六十开",
+        "institution": "故宫博物院",
+        "url": "https://www.dpm.org.cn/journal_detail/254956.html",
+        "provenance_status": "museum_catalog_link_only"
+      },
+      {
+        "kind": "surviving_artwork",
+        "title": "弘仁《天都峰图》轴",
+        "institution": "南京博物院（故宫博物院研究论文著录）",
+        "url": "https://www.dpm.org.cn/Uploads/pdf/6182/T00115_00.pdf#page=1",
+        "provenance_status": "scholarly_lead_direct_collection_record_pending"
+      }
+    ]
+  },
+  "HF-20261020-0990": {
+    "note": "史料校正：《清史稿》卷503载邓石如早年在江宁梅镠家专学金石书法八年、之后客毕沅幕府三年，始终布衣；不能把梅氏书斋、晚年白麟精舍和六十岁形貌合为同一现场。故宫藏其1791年《篆书四箴四条屏》，馆方称作时四十九岁；冻结所写《四体书屏》名称与归藏未获本次馆方核准。身材、竹笠、木屐、印石文字也非本传图像证据。本条 AI 图仅作学碑习篆的解释性复原，故宫真迹另链。",
+    "src": "史料：https://zh.wikisource.org/wiki/清史稿/卷503；故宫真迹：https://www.dpm.org.cn/collection/handwriting/228212.html",
+    "authentic_original_leads": [
+      {
+        "kind": "surviving_calligraphy",
+        "title": "邓石如《篆书四箴四条屏》",
+        "institution": "故宫博物院",
+        "accession": "新00128403",
+        "url": "https://www.dpm.org.cn/collection/handwriting/228212.html",
+        "provenance_status": "museum_catalog_link_only"
+      }
+    ]
+  }
+};
+  const marker='以下为原始冻结提示词（含上述待校正细节，仅供追溯）：\n';
+  const flag='_qing20261020_0985to0990CorrectionApplied';
+  const previous=window.applyJintaiSourceCorrection;
+  window.applyJintaiSourceCorrection=function(record){
+    if(previous)previous(record);
+    if(!record)return record;
+    const change=changes[record.id];
+    if(!change)return record;
+    if(!Object.prototype.hasOwnProperty.call(record,'_frozenBrief'))record._frozenBrief=record.brief;
+    if(!Object.prototype.hasOwnProperty.call(record,'_frozenAnchor'))record._frozenAnchor=record.anchor;
+    if(!Object.prototype.hasOwnProperty.call(record,'_frozenSrc'))record._frozenSrc=record.src;
+    record.anchor=change.note;
+    record.brief=change.note;
+    record.src=change.src;
+    record.review_status='已备 Codex GPT Image 解释性复原提示词；真迹单列来源，AI 画面不可标作历史原像';
+    record.authentic_original_leads=change.authentic_original_leads;
+    record._sourceWarning=change.note;
+    for(const view of record.variants||[]){
+      if(typeof view.prompt!=='string')continue;
+      if(view[flag])continue;
+      const markerAt=view.prompt.indexOf(marker);
+      if(markerAt>=0){
+        if(!Object.prototype.hasOwnProperty.call(view,'_frozenPrompt'))view._frozenPrompt=view.prompt.slice(markerAt+marker.length);
+        view[flag]=true;
+        continue;
+      }
+      if(!Object.prototype.hasOwnProperty.call(view,'_frozenPrompt'))view._frozenPrompt=view.prompt;
+      view.prompt=change.note+'\n\n'+marker+view._frozenPrompt;
+      view[flag]=true;
+    }
+    return record;
+  };
+})();
 </script>
 <script src="source-correction-zhao-gu-0514.js?v=20261202-zhao-three-book"></script>
 <script src="source-correction-han-wo-0515.js?v=20261204-han-four-source"></script>
