@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T04:34:02.463646+08:00",
+  "updated_at": "2026-12-05T06:17:33.599622+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9522,6 +9522,13 @@
       "sha256": "366590b3b970851c3f46aaf15d810077240670a2829d91aa9db5f416b46d3b42",
       "reason": "旧图为撕纸孔后人物眼部特写；仅凭画面无法证实与 1998 年《楚门的世界》成人主角故事的关联，来源及片目对应未证。以五张已审 GPT Image 原创概念图替换。",
       "evidence": "固定 Git blob 051182331744ba18057ba04f3c52545f628e274b 与原字节 SHA-256；Paramount 官方剧情和 AFI 片目"
+    },
+    {
+      "wid": "rear-window-1954",
+      "src": "film-ai/representatives-20261127-b5/rear-window-1954.jpg",
+      "sha256": "8e1d8d9217c20b69b8209624a3307ecd4df23cb7341ff665f509dc9dd463908e",
+      "reason": "旧图只见临窗杂志封面堆叠；仅凭画面无法证实与 1954 年《后窗》的具体叙事镜头或片目来源关联。以五张已审 GPT Image 原创概念图替换。",
+      "evidence": "固定 Git blob 96418ef0d37813c7eca52d50076be7292ff6be8f 与原字节 SHA-256；AFI 1954《Rear Window》片目及剧情"
     }
   ]
 }
