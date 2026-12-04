@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T02:31:03.783147+08:00",
+  "updated_at": "2026-12-05T02:57:48.463138+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9501,6 +9501,20 @@
       "sha256": "8eebaa34d18a126bd519e319f313baf4240d38991c1b3c6911a850f4e4bb853b",
       "reason": "泥地圆眼镜特写无可核角色、时代或剧情动作，不能充当第二场景。",
       "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-168ae45bea875663",
+      "src": "film-ai/src-168ae45bea875663.jpg",
+      "sha256": "3eb725b9d04982e3c64a958d8859d3688836a3fb199367ece99940ee3503a235",
+      "reason": "1954《赤足天使》两条同片 WID 共用同一旧黑白 JPG，片目与图像关联及来源未证；已由五张不同的 GPT Image 概念图替换。",
+      "evidence": "2026-12-05 下一部选题只读审计；两 WID 同图及 Git 原始字节 SHA；AFI 载本片为彩色"
+    },
+    {
+      "wid": "src-168ae45bea875663",
+      "src": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/c7ee584bf143a69d5d63825ec30e64ad6654f808/originals/part-02/src-168ae45bea875663-c9475ecbe070.png",
+      "sha256": "c9475ecbe070df7a1d3251f5f90432948fd99568eb1ee44e17b761b06d828263",
+      "reason": "原工作图为黑白男子近景，与 AFI 记载的本片彩色影像不符；片目关联未证，不进入五图画廊。",
+      "evidence": "2026-12-05 原 Git 字节 PNG 及目视审查；固定历史提交 c7ee584bf143a69d5d63825ec30e64ad6654f808"
     }
   ]
 }
