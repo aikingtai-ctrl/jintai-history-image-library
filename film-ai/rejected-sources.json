@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T06:17:33.599622+08:00",
+  "updated_at": "2026-12-05T06:50:16.103167+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9529,6 +9529,258 @@
       "sha256": "8e1d8d9217c20b69b8209624a3307ecd4df23cb7341ff665f509dc9dd463908e",
       "reason": "旧图只见临窗杂志封面堆叠；仅凭画面无法证实与 1954 年《后窗》的具体叙事镜头或片目来源关联。以五张已审 GPT Image 原创概念图替换。",
       "evidence": "固定 Git blob 96418ef0d37813c7eca52d50076be7292ff6be8f 与原字节 SHA-256；AFI 1954《Rear Window》片目及剧情"
+    },
+    {
+      "wid": "src-oscar-cine-b18e3d683cd877e2",
+      "src": "film-ai/quality-reviewed/src-oscar-cine-b18e3d683cd877e2.png",
+      "sha256": "867ac5556420fbca1564c27e3f3c34d6071e703689aa90d21c1f9798faf1168e",
+      "reason": "黑白林肯在公众集会演说可对上早年政治线；旧目录误将奥斯卡典礼年1941记为片年，纠正前暂缓。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-oscar-cine-b18e3d683cd877e2",
+      "src": "film-ai/src-oscar-cine-b18e3d683cd877e2.jpg",
+      "sha256": "9eef1bbbd7c4d21a624d3b210db0291e0d9040aea1d76bdeeabd1e46bd195623",
+      "reason": "单人历史肖像未证是林肯或片中角色；没有剧情动作。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q100396306",
+      "src": "film-ai/src-wd-q100396306.jpg",
+      "sha256": "95f240bc6ad4339a074ef43c5c694f77adab0151ba4dde3ea0103022aac55682",
+      "reason": "精致打扮女子与几只狗的摆拍肖像，无法认定为无家可归的 Maggie，亦缺独立事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q10470064",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q10470064.webp",
+      "sha256": "2dc028fd6ea41c365f2741900aa16d355df011be73e001b183948cb3aac31bbd",
+      "reason": "空厨房与书本无法指向导演对 Kenta、Stoffe 及后代的真实纪录。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q10470064",
+      "src": "film-ai/src-wd-q10470064.jpg",
+      "sha256": "107be981e4e53da0c6edced60d0f55d39e5f614b19db9fbae9fadb87f03868e9",
+      "reason": "海边长发男子肖像身份未证，无法对应片中父母或子女。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q10532656",
+      "src": "film-ai/src-wd-q10532656.jpg",
+      "sha256": "491ad480df25017d5ebd4b61cbffd8b2bdfbe5cdda47a6d3973836e29edb1bff",
+      "reason": "白底女性与多人脸拼贴属宣传排版，不是独立剧情场次。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q1162436",
+      "src": "film-ai/src-wd-q1162436.jpg",
+      "sha256": "ef211907531b8912301065eabcfad7638c6a40a29b2bd7be5dff063e9f80d06c",
+      "reason": "礼服男子领奖属于片外电影节活动，非 Kafka 故事。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q116790375",
+      "src": "film-ai/src-wd-q116790375.jpg",
+      "sha256": "49e1defb286699d473480ddd1bf00475e457c47af1b1b67a316b5d74dacbd695",
+      "reason": "受访女性身份未证，不能认作 Anna Pavignano 或本纪录片的独立采访。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q116978227",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q116978227.webp",
+      "sha256": "53800ab29b77b6fd7c79bcab7b286a9a72b135ece0a64cc52eacf6699ae09cc2",
+      "reason": "带彩虹旗的空采访间贴合题材，但没有片中受访者或可核访谈事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q116978227",
+      "src": "film-ai/src-wd-q116978227.jpg",
+      "sha256": "bc87f8a7a494abb0cc98e5081da8ccf179bba5179f2af65612187c7f97c8b728",
+      "reason": "健身房男性肖像与访谈纪录未建立关联，不能凭性别或场地推断片目。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q117255424",
+      "src": "film-ai/src-wd-q117255424.jpg",
+      "sha256": "5313b6b446aa4595b713b1eb47d43bf908aa6b5327fdf86d9168e3bc39f7a6ab",
+      "reason": "夜街男女身份未证，不能认作 Bill、修道院女孩或另一官方事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q11871874",
+      "src": "film-ai/src-wd-q11871874.jpg",
+      "sha256": "921f741438f271a2b90dcc5a2e6503fdd0961f3e50fc0c844733412eaaabd776",
+      "reason": "两对成年人在乡间骑车散步，缺 Pekka 家或婚礼场次的辨识特征。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q123741351",
+      "src": "film-ai/src-wd-q123741351.jpg",
+      "sha256": "37c88260d1519b9a1efd5e716030fcdf85a3f33fc8ca6ea6668164e19a2aa5a7",
+      "reason": "白底职业女性肖像无难民家庭、安置活动或受访者关联。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q123763364",
+      "src": "film-ai/src-wd-q123763364.jpg",
+      "sha256": "a79769af95c8b0f49b41efebbb21c5aba1878fc8daf4aa03927eb8c0bbbe2b2e",
+      "reason": "连帽青年森林肖像只重复成长主角意象，未表现另一事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q123944616",
+      "src": "film-ai/src-wd-q123944616.jpg",
+      "sha256": "5a97a8d9992d89c3a5b4c8790260b5bcc5236ad624359dc41941ed48f8b7af02",
+      "reason": "同一老少组合街头并行仍是泛化寻人行动，未见新的关键事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124353531",
+      "src": "film-ai/src-wd-q124353531.jpg",
+      "sha256": "a22b2331f9d1549bcd785878ac55a47c4dab0403d0a454def622ffddc92e53b6",
+      "reason": "两名亚洲青年在商品市场的身份和场所未证；官方另述 Xiao Xin 与高层建筑工人。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124365008",
+      "src": "film-ai/src-wd-q124365008.jpg",
+      "sha256": "fbac57455f97ad3986312d7820279f3759df6ca611059a716186f92db88cf69e",
+      "reason": "林中休憩女性身份未证，未表现家庭危机或第二个具体情节。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124416028",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-human-hibernation-2024-gpt.webp",
+      "sha256": "02e4b32dfc05ac3795122740179017798152ce81b594084a83312e8dff636b5d",
+      "reason": "土穴床铺可作冬眠想象，但无角色，且童话式建筑是否符合影片空间未证。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124416028",
+      "src": "film-ai/src-wd-q124416028.jpg",
+      "sha256": "90687c52bbce79787cf44880d11885687a44e92cdc4339f2b171f548b026b683",
+      "reason": "湿润森林里的白色动物无法对应 Erin、Carla 或春醒后的独立动作。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124544671",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-direct-action-2024-gpt.webp",
+      "sha256": "cd1979650a812272fda8e0a6d0465c88ef1d43bac7a44f8e363910d52a304f28",
+      "reason": "田间公共厨房可能表达 ZAD 共同生活，但无人也无法辨认占领区。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124544671",
+      "src": "film-ai/src-wd-q124544671.jpg",
+      "sha256": "c6130cdbf334c81311f2855037e73e26f2258f2fd939d2a51edabcb9f2c8c3d0",
+      "reason": "黑白防毒面具者仅是泛化抗议肖像，不能证实属于本纪录片的地点或行动。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124657018",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-an-odd-turn-2024-gpt.webp",
+      "sha256": "1cc74083977c7dfcc6ae64adbce30f40ba377e8071b90e10896fb3edadee0fa5",
+      "reason": "持摆锤者被画成男性警卫；柏林官方片目明确主人公 Lucrecia 是女性博物馆守卫。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124657018",
+      "src": "film-ai/src-wd-q124657018.jpg",
+      "sha256": "45e468332a58e7429a125c0a665dcbadccd1325f2089a0a08168c54662cbbd0a",
+      "reason": "男子白底宣传肖像无女主、汇率预测或兑换店情节的关联。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124801047",
+      "src": "film-ai/quality-reviewed/src-wd-q124801047.png",
+      "sha256": "eb6d79c5e165c42eb443d2b9a68be4df2e37a89d1552ad8d59e1750a48604b8b",
+      "reason": "军人与家属在中国营房有题材可能性，但未找到一手剧情来核人物与场次。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124801047",
+      "src": "film-ai/src-wd-q124801047.jpg",
+      "sha256": "10e402ad0ec5fb276d3bdc350b4cb968b221721d4f415e691216ea43df31424b",
+      "reason": "耳机女子的现代室内肖像与1983年军旅片时代和题材明显不合。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q124858065",
+      "src": "film-ai/src-wd-q124858065-v2.jpg",
+      "sha256": "7bab060f1b50a61b9edbe7fff1e09c5835efaab51f2209805ca2355de056aa26",
+      "reason": "银河背景上的文件夹只是抽象电脑图标，不是独立纪录场景。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q125196931",
+      "src": "film-ai/quality-reviewed/src-wd-q125196931.png",
+      "sha256": "d390eb7f290ecbe26173f4670c791e0566ab3339dd7fc8a4b2fd01a2056ffc40",
+      "reason": "雨街中国警官与女子可能符合警匪题材，但无一手片目可核人物和案件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q125196931",
+      "src": "film-ai/src-wd-q125196931.jpg",
+      "sha256": "d2b5486cd020b3ccc0fd7e51651c1d106b405f2849dd5f686d8612a9a7956064",
+      "reason": "奖章盒是抽象荣誉物件，不能充当第二个警匪事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q1255499",
+      "src": "film-ai/src-wd-q1255499.jpg",
+      "sha256": "91e30ef8fd3b56ca873ee40b9c278408786c039da45902a32e03bf20a091dfbd",
+      "reason": "导演与演员在灯架和摄影车前交谈，是片场幕后照，不是电影剧情。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q125563790",
+      "src": "film-ai/shots/WORKCONCEPT-20261124-three-kilometres-to-the-end-of-the-world-2024-gpt.webp",
+      "sha256": "d0ff810eb9ed54873018f1ba08b46b7774ea771e038057bd86005ad3f04e30e7",
+      "reason": "三角洲住宅外成年男女可能是父母，但没有 Adi、袭击或态度转变的辨识线索。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q125563790",
+      "src": "film-ai/src-wd-q125563790.jpg",
+      "sha256": "20ff98243507d2a0bd12ec2185f2b7566048b5a3b75aecb61e3ee2e758b399ba",
+      "reason": "湿地旁成年男女只是同类题材换场景，缺少年主角与独立事件证据。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q126013176",
+      "src": "film-ai/src-wd-q126013176.jpg",
+      "sha256": "0516d1be165f9460987c4589c6775425e6a8a5940001e1fb0698e8078e454388",
+      "reason": "赤膊青年肖像无法指认 Totone，也无制酪、妹妹或另一剧情动作。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q126099154",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-man-who-could-not-remain-silent-2024-gpt.webp",
+      "sha256": "29a5902eaf2d2c16653f01b0b65e56252a0f7a420c63ae28c87289aee5834691",
+      "reason": "无人旧火车厢仅是背景，不呈现1993年列车拦截或反抗。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q127312272",
+      "src": "film-ai/src-wd-q127312272.jpg",
+      "sha256": "4bc23441e5969c940692815cfbb4d090b4419a6c023707eaa784a89ef9d733de",
+      "reason": "羊栏空景与草坡羊群只换空间，没有新的角色或故事事件。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q127700776",
+      "src": "film-ai/src-wd-q127700776.jpg",
+      "sha256": "876a58cf5f348f463ab29f206eb9a4fb5ae4e299f1f530745c8d0515f45486b2",
+      "reason": "室内男女对谈或许触及 Remo/Abril 关系，但身份与独立事件未证。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q128904424",
+      "src": "film-ai/src-wd-q128904424.jpg",
+      "sha256": "a5de64af1526f2c4a2e15c9c2a3239f9c6274193bb6f9127d87cecc547a5b916",
+      "reason": "哭泣女子被男子拥抱的画面中女性与图1外貌差异明显，不能认作 Maria 与 Sigmund 的另一个场次。",
+      "evidence": "第78批30部60张逐片审计；固定 Git 原图与官方片目"
     }
   ]
 }
