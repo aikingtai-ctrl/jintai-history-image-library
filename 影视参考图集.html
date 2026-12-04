@@ -1747,7 +1747,7 @@ function getFilmAiSrc(wid){
  return resolveFilmAiLegacyAsset(representative||'');
 }
  function workPhotoEntries(w){if(!w)return[];const out=[],seen=new Set(),kindNames={primary:'影片主图',representative:'单片代表图',cover:'AI 图集封面',shot:'逐镜参考图',work:'作品关联图',concept:'AI 概念参考图'};
-  const add=(src,shotId='',kind='参考画面')=>{if(!src||out.length>=5||window.FILM_BAD_SOURCE_CHECK?.(src))return;const resolved=resolveFilmAiAsset(src),key=filmImageKey(resolved);if(seen.has(key))return;seen.add(key);out.push({src:resolved,shotId,kind:kindNames[kind]||kind});};
+  const add=(src,shotId='',kind='参考画面')=>{if(!src||out.length>=5||window.FILM_BAD_SOURCE_CHECK?.(src))return;const resolved=resolveFilmAiAsset(src),key=filmImageKey(resolved);if(seen.has(key))return;seen.add(key);const label=(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'';out.push({src:resolved,shotId,kind:kind==='primary'&&label.startsWith('GPT Image ·')?'AI 概念参考图':kindNames[kind]||kind});};
   const batchRepresentative=(window.FILM_AI_IMAGES||{})[w.wid];if(typeof batchRepresentative==='string'&&batchRepresentative.startsWith('film-ai/firstshot-'))add(batchRepresentative,'',(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'representative');
   const curated=(window.FILM_WORK_GALLERIES||{})[w.wid];
   if(Array.isArray(curated)&&curated.length){curated.forEach(x=>{if(typeof x==='string')add(x);else if(x)add(x.src||x.path,x.shotId||'',x.kind||'参考画面');});return out;}
