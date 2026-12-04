@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T14:58:15.950809+08:00",
+  "updated_at": "2026-12-04T18:32:55.583137+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -8710,6 +8710,230 @@
       "sha256": "7fb472a71ab66b11d56888d1ece9ba09a8eaf23a872ba07cfae34b330cd96a51",
       "reason": "雾中轨道和远人缺李斯特身份及具体叙事锚点。",
       "evidence": "第七十四批30部来源ID电影/逐图建议与联系表"
+    },
+    {
+      "wid": "src-e8fb4d8bd243ab05",
+      "src": "film-ai/decks/film-src-e8fb4d8bd243ab05.webp",
+      "sha256": "4e8b4c3fdf16ba021ade7bf877745d0b6ffe01686e40d781b1ff0288a1d0f90c",
+      "reason": "Criterion 列本片黑白、1.37:1；现有目录误写 Eastmancolor、2.35:1，元数据更正前暂缓启用主图。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-e8fb4d8bd243ab05",
+      "src": "film-ai/src-e8fb4d8bd243ab05.jpg",
+      "sha256": "12077647efc9c5bb9397dc7da971a608778f940c7606fab1a813e389ba76824e",
+      "reason": "背影男子与多人围桌缺可核人物和情节事件，不能单凭黑白风格准入。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ea110de28f8b925f",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-ea110de28f8b925f.webp",
+      "sha256": "c0b753306fff2e9650829b2af50980a79ec4e5db71c72308bd860585674fc5a5",
+      "reason": "与第16批同片规范ID图1原始SHA、pHash、dHash完全相同，不能重复计图或另建片卡。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ea110de28f8b925f",
+      "src": "film-ai/src-ea110de28f8b925f.jpg",
+      "sha256": "37474893d0e50d1094338ecf497228450eb78464374a89e59c223a5baa9bf5ec",
+      "reason": "黑白两位老人肖像未能对应到该片人物或段落，保留待核且不得以来源ID重复发布。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ea2de47714985592",
+      "src": "film-ai/src-ea2de47714985592.jpg",
+      "sha256": "e9322cc6293ddd69b0f0d8dccb69d22878028530c7eb2233424396e2c48e629e",
+      "reason": "黑白礼服吸烟男子身份与1993年彩色影片无可核对应，待角色或镜头证据。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eab18c150ec2eb6d",
+      "src": "film-ai/src-eab18c150ec2eb6d.jpg",
+      "sha256": "6c1aede0039855e0bfdc825d3cff22c7ef151baa92f72ac6a459c9ca5b0407b8",
+      "reason": "持箱风衣男子虽在庄园内，但无法核实是Frank Jessup或具体场次。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eac8e42c322b0614",
+      "src": "film-ai/src-eac8e42c322b0614.jpg",
+      "sha256": "29d83b4bdfb77451938e0b6f57d5f78d8f2cfa7ba7bfd96aa244cd3ff228a28f",
+      "reason": "现代西装男性特写缺古堡时代和片中角色特征，与第一张的影片语境不接。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eaefbf120391821d",
+      "src": "film-ai/src-eaefbf120391821d.jpg",
+      "sha256": "00ec1eacebcce2aa735e5e5d73107b9dd20b00b523f8f8d210f9eb5fed83a4f8",
+      "reason": "红色眼睛极近景无乐队、人物或具体事件，无法判断是否本片。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eb41f8fbbc8b6162",
+      "src": "film-ai/src-eb41f8fbbc8b6162.jpg",
+      "sha256": "ab265c9fee9b7723340ceee438636ca88204db8fd4b12957f930ca9d334764af",
+      "reason": "尖叫男子和大型器械无法与AFI人物及命案段落对应，待核。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eb4952ebb7c917fa",
+      "src": "film-ai/src-eb4952ebb7c917fa.jpg",
+      "sha256": "9ac46db51f8dafac20064c9b4e6c945a6eaaad69d8ce52ce6d1a5dc887515b9f",
+      "reason": "黑白中世纪人物画面与AFI所记彩色影片冲突，无法当作本片剧照候选。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ebcf0f92e06fe41b",
+      "src": "film-ai/src-ebcf0f92e06fe41b.jpg",
+      "sha256": "afeeb91683c414f5dc640521dfb51ebbe7c11ee2703f34b058c2aef6dce89145",
+      "reason": "空无人物的穹顶建筑无Bond、Anya或潜艇线索，无法识别影片关系。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ebe00f96de5cbf91",
+      "src": "film-ai/src-ebe00f96de5cbf91.jpg",
+      "sha256": "c6291de885847ecba4f1d1e05a0b3f8f3f295ad9cc2c4f399d07ad1129895c37",
+      "reason": "树下持绳的圆礼帽男子缺可核角色或事件，待核。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec078f10b4ea9eb6",
+      "src": "film-ai/src-ec078f10b4ea9eb6.jpg",
+      "sha256": "5d9198bc0a33faaf1c0f653f286ec3dedd1b2b240b75c89b01ae8f1de98c1190",
+      "reason": "黑白合照未能确认五名主角身份，亦与AFI所记彩色影片不合。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec10fa06322fdf6c",
+      "src": "film-ai/src-ec10fa06322fdf6c.jpg",
+      "sha256": "d703d0a6589811448e42f130c5812b733fe722a0d8d382a174f90caf335b7ea2",
+      "reason": "粉色短裙女子与科幻舱室明显不属春秋古装片，剔除。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec2e62e82f775c69",
+      "src": "film-ai/decks/film-src-ec2e62e82f775c69.webp",
+      "sha256": "3b4142a3e98e6d0f5f6c24c55b29f3a7b5111c545ff0e9899b7ab30e565df0e8",
+      "reason": "空农舍夜景仅泛指恐怖类型，缺Jason或影片特定事件，不足以准入。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec2e62e82f775c69",
+      "src": "film-ai/src-ec2e62e82f775c69.jpg",
+      "sha256": "8f262bd9d8336d4a73140e6227780fd1986ed7e55621582ccdd22573892e6734",
+      "reason": "温室鱼缸旁的人物场景无法对应Jason及林间追杀主线，视觉题材明显偏离。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec3b205c0c3e0b14",
+      "src": "film-ai/src-ec3b205c0c3e0b14.jpg",
+      "sha256": "50cb630ffbc6216b0e6d9cf8611f296fd2e3ab782cda4d5ce662fc1d40e89d09",
+      "reason": "第二张仍是同一巨型地板钢琴事件，虽SHA和感知哈希不同但语义重复，不能冒充第二个不同剧情画面。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec42b7d05cd890eb",
+      "src": "film-ai/src-ec42b7d05cd890eb.jpg",
+      "sha256": "9764076794089ce9735ed8aa0f111c921cd78f5487f51c8842bb1b327ba0c7d0",
+      "reason": "空旷沙漠日落缺角色和具体情节信息，仅是路线环境。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec6f368e2b2b6999",
+      "src": "film-ai/src-ec6f368e2b2b6999.jpg",
+      "sha256": "24ad51a51a54d49cc73597416b86411b5d04a5baaf35cbd6329672dfedf3bf4a",
+      "reason": "木屋内两名女性无法确认是Marian或本片场次，待人物证据。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec8954766a6a16b9",
+      "src": "film-ai/src-ec8954766a6a16b9.jpg",
+      "sha256": "6a2dd307281956d15f1a9b8e349cac6e93400672ed3d834b9178a9d6e64e888a",
+      "reason": "餐厅内墨镜男子无法核实为Sun Ra或其他片中人物，且缺飞船或音乐事件。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ec8a9f80bc620807",
+      "src": "film-ai/src-ec8a9f80bc620807.jpg",
+      "sha256": "1ae3fef37a899ac77b2dcc9d6dd1c87fd60b6740b6a9442b9ab3c80b6c3ac58f",
+      "reason": "仅有《鍵》字样的标题卡不是剧情剧照，不计作第二张。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ecd5f5a1d136f342",
+      "src": "film-ai/src-ecd5f5a1d136f342.jpg",
+      "sha256": "23903163c9dacb9ebbbf0c385bda4e33636d0378b5ea87a6bc892527a712e43c",
+      "reason": "针饰头部女子无法确认属于续集人物或Cenobite，避免把近似造型误认作原片角色。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ed095d77cb33f343",
+      "src": "film-ai/decks/film-src-ed095d77cb33f343.webp",
+      "sha256": "214a4a1017dfc6b1452e451f5d0ac09c4750f4a655582a87284a3ea3ae2a7dbf",
+      "reason": "雨夜街道独行男子仅为通用犯罪片气氛，无法识别Vigilante特定人物或事件。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ed095d77cb33f343",
+      "src": "film-ai/src-ed095d77cb33f343.jpg",
+      "sha256": "936c8904a57f562fc6cdd5c6c3278db3e4b2ad154a242db967ef6a91c5b2e2ef",
+      "reason": "警灯和公寓外景同样缺影片角色与可核场次，年份歧义未解决前不准入。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ed1ad27368d8fbfa",
+      "src": "film-ai/src-ed1ad27368d8fbfa.jpg",
+      "sha256": "f6a7ca4ee02c2bb4eb600a5713e23815458301f1b6c3c3789c5e083bb81170f1",
+      "reason": "衔玫瑰男子无法与具体故事章节或角色对应，待核。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ed29978f8dcd5249",
+      "src": "film-ai/src-ed29978f8dcd5249.jpg",
+      "sha256": "08f7cf01adcb781d871d2421bb62f41e71c3d09c95f5338a03440d09337d78e0",
+      "reason": "现代西装男性群像的年代造型与1967年影片不符，缺可核人物关联。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ed931e3b284b3c6a",
+      "src": "film-ai/src-ed931e3b284b3c6a.jpg",
+      "sha256": "cf6adccf2faf67b73bb70311ec4d62eee404319cf160e14282d294dfcd947485",
+      "reason": "老人和年轻女子公园谈话未对应AFI所述Walt与服务员Elaine的咖啡馆段落，待核身份。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eda5230642d0814d",
+      "src": "film-ai/src-eda5230642d0814d.jpg",
+      "sha256": "f37b64b69cd5519f209d90b44c655a61501243e219e436141c65e37089f44540",
+      "reason": "画面出现WINTER大字且为停尸房男子，和片名及母女橄榄林故事无关。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ee060949653bc2e7",
+      "src": "film-ai/src-ee060949653bc2e7.jpg",
+      "sha256": "40780865db3e6b84d92874d2de6e8419db1aa25ce6923bb2f962aeed8cd3312c",
+      "reason": "复看原图是城市圣诞街上的两位成人，没有两只狗、儿童或暴风雪营救的片目锚点；暂缓第二张。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ee106e19b9f7175c",
+      "src": "film-ai/src-ee106e19b9f7175c.jpg",
+      "sha256": "5539473738ec7ad8c831cf244580af976311184aa630bfaa3b563c44188040b8",
+      "reason": "餐桌旁男子与金发女子虽可能符合人物关系，却缺Billie与Paul身份锚点，待核。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ee3703c3e95b35f7",
+      "src": "film-ai/src-ee3703c3e95b35f7.jpg",
+      "sha256": "3a8cd0311ec2168435cbe19b592cca4c91a9d0e876ede359b49e6334015966fe",
+      "reason": "两名女子近景缺可核角色或具体段落，仅能判断黑白风格相似。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-ee9c428487f2836b",
+      "src": "film-ai/src-ee9c428487f2836b.jpg",
+      "sha256": "652b9b49869773d93796ac9a0392d283e6fe32d1cf0c149c0f179f02bc849c2f",
+      "reason": "红天背景三名男子肖像更像宣传画，无法对应具体人物或不同剧情事件。",
+      "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
     }
   ]
 }
