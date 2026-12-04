@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T23:19:24.776294+08:00",
+  "updated_at": "2026-12-05T00:55:40.834513+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9228,6 +9228,13 @@
       "sha256": "50f167c8f576c03150caf0bf021e06727803c2694f7a086944abfc6dc3a26be0",
       "reason": "1985《紫色》两条同片 WID 共用同一旧 JPG，来源与模型未证；已由五张不同的 GPT Image 概念图替换。",
       "evidence": "2026-12-04 下一部选题只读审计；网页两卡同图及 Git 原始字节 SHA"
+    },
+    {
+      "wid": "src-6b538d01ce4c2b3b",
+      "src": "film-ai/src-6b538d01ce4c2b3b.jpg",
+      "sha256": "c4ec581d80e3840de9980257f62c3df94b175e4b8d5fb6950f4ef27164ef9cb1",
+      "reason": "1992《大玩家》两条同片 WID 共用同一旧 JPG，来源与模型未证；已由五张不同的 GPT Image 概念图替换。",
+      "evidence": "2026-12-05 下一部选题只读审计；两 WID 同图及 Git 原始字节 SHA"
     }
   ]
 }
