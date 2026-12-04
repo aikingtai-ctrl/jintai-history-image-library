@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T18:32:55.583137+08:00",
+  "updated_at": "2026-12-04T21:16:08.694267+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -8934,6 +8934,293 @@
       "sha256": "652b9b49869773d93796ac9a0392d283e6fe32d1cf0c149c0f179f02bc849c2f",
       "reason": "红天背景三名男子肖像更像宣传画，无法对应具体人物或不同剧情事件。",
       "evidence": "第七十五批30部来源ID电影/逐图建议与联系表；发布前二图降级复核"
+    },
+    {
+      "wid": "src-eea5c1cd689595a0",
+      "src": "film-ai/src-eea5c1cd689595a0.jpg",
+      "sha256": "c4505a23b431e300787aa393570fefaa98fccc98b18a5c18f25c942cf46f25bc",
+      "reason": "金发女子墨镜特写缺少与富孀/闯入者的身份及独立场次锚点。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-eecf46dd906ca7b4",
+      "src": "film-ai/src-eecf46dd906ca7b4.jpg",
+      "sha256": "67266b63abdaccfed4cca58ce8681c381f2a1ab6c0990d2d647f8282fa4a43d4",
+      "reason": "暗色舞台人物可对应表演，但角色与场次仍缺乏来源核对。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-eed533a3a4accd1c",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-afternoons-of-solitude-2024-gpt.webp",
+      "sha256": "2fd7d9346e58234ec8bc3a47e3190cb613e7370cf66ccf2c0a0bd955b62a5d40",
+      "reason": "斗牛士穿衣准备与官方纪录片情节相符，但旧合成图不得作为真实纪录帧；需核身份。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-eed533a3a4accd1c",
+      "src": "film-ai/src-eed533a3a4accd1c.jpg",
+      "sha256": "a0c2cbcc734063c49b878f05d75f58583bdf5e8f3fabce886cb983b3d0cd5714",
+      "reason": "仅为同一穿衣准备事件的服装局部，与图1构成语义重复。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-ef2316b2c77c1676",
+      "src": "film-ai/src-ef2316b2c77c1676.jpg",
+      "sha256": "0e81d77d9a2a756918ffe9604cd3103a6d00df777ebe37e10bb0fa5d10e3d903",
+      "reason": "老年男子独坐特写延续同一谈话情境，人物/事件增量不足。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-ef2d08f082f6b7e0",
+      "src": "film-ai/src-ef2d08f082f6b7e0.jpg",
+      "sha256": "3d426732aae7d12ecf7858df33a6ed8765d0ee1efca4c20edcf7fe25e0e173c5",
+      "reason": "单人渔民与海滩画面尚不能确认是另一情节，而非同一捕鱼动作。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-ef544adf9f06f934",
+      "src": "film-ai/src-ef544adf9f06f934.jpg",
+      "sha256": "0a0022d28aadde5c28780a37d7bb1478a3221c5990c41abfba09d7787c5033c2",
+      "reason": "另一图出现现代毛衣男与仿古礼服女同框，服装/时代冲突。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-efa74c98365be9cf",
+      "src": "film-ai/src-efa74c98365be9cf.jpg",
+      "sha256": "123cc65d0caa70ecf56b8b5c72e241cc53f8c6738467a3003e16edc60810808c",
+      "reason": "佛罗伦萨女性肖像可能对应 Charlotte，先合并 1985/1986 同片别名并核角色。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f0529491f4a2f071",
+      "src": "film-ai/src-f0529491f4a2f071.jpg",
+      "sha256": "1086016ce056a476ee38cbabc481acab8eab88a25204356f963a94b35fbe170f",
+      "reason": "黑白成年情侣拥抱不合官方彩色影片；黑白段落只见 Adam 童年，属串片风险。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f056d9123a96dab0",
+      "src": "film-ai/src-f056d9123a96dab0.jpg",
+      "sha256": "a37251481dd597e3000d5b45566ea15ec0ad0caf2779ddcbc00e712ffb416332",
+      "reason": "柱廊阅读人物泛化，未能确认 Delphine、地点和不同场次。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f0e061f34b7f7f6d",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-f0e061f34b7f7f6d.webp",
+      "sha256": "1aae49ca83b573c5f7ed0cf24c1f6a7f6ef435d16e858028ed8e51d2cb37b1b7",
+      "reason": "与已准入 ballad-of-a-soldier-1959 图1 原字节一致；同片来源ID重复。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f0e061f34b7f7f6d",
+      "src": "film-ai/src-f0e061f34b7f7f6d.jpg",
+      "sha256": "8ce73c9cf77cd447a40493b788ff9e04f7913d62f68aa61a17421d7626d06182",
+      "reason": "黑白两名军人谈话无法确证为 Alyosha 返乡叙事；仅可在已准入同片下重审，不能另开窗口。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f1f6b8a90dbda47a",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-f1f6b8a90dbda47a.webp",
+      "sha256": "4b82db431701fd6432c65c2b89b7f01e873212885224ab5649a2f4827c4737c5",
+      "reason": "夜间办公室女子与门后男子仅符合通用职场惊悚语境，不能核到 Kris/Peter。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f1f6b8a90dbda47a",
+      "src": "film-ai/src-f1f6b8a90dbda47a.jpg",
+      "sha256": "10adc478e0b7e6a4e8b1eb7271b30258a21ab06e07b7fdbfe1750d2039321f67",
+      "reason": "董事会会议虽与图1空间不同，但也缺本片独有角色或事件锚点。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f1fae71bfa458a55",
+      "src": "film-ai/src-f1fae71bfa458a55.jpg",
+      "sha256": "25a9f3d2274d1735025eacf0e6822d5231b48ab75ca994a79bc6c326b1774fa6",
+      "reason": "霓虹酒吧外男子可为勒索者，但无人物/场次可核证。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f211ffccdda6584a",
+      "src": "film-ai/decks/film-src-f211ffccdda6584a.webp",
+      "sha256": "4b6940512f8ce448cbf59f8fe8dc0d281dc4f39ba4406e0fe6a20eb97dff6e3b",
+      "reason": "只有农舍狗，没有核心少年 Ingemar；电影题名不等于狗主人公。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f211ffccdda6584a",
+      "src": "film-ai/src-f211ffccdda6584a.jpg",
+      "sha256": "a892d7c6a28e81405b7e7a1a2a74834b81599c695e09e902ae5dc2cdac937c02",
+      "reason": "成年女子与狗湖边场景缺失少年主线且人物关系不符。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f213f0db9088303f",
+      "src": "film-ai/src-f213f0db9088303f.jpg",
+      "sha256": "94dbf66d305bedbb47cfc7da2546c17ff09138b9257a5aea56cd35a3be306fec",
+      "reason": "单人黑白青年像无法确认是 Judd/Artie，缺少另一独立事件。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f23e0acceb009347",
+      "src": "film-ai/decks/film-src-f23e0acceb009347.webp",
+      "sha256": "e4539435626e0a990b844ce0b55c5e8e831c23d4fa1c1e36e3d7f1f11f8a615e",
+      "reason": "蛛网拱廊吻合恐怖题材，但未与布达佩斯研究主线、具体人物连接。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f23e0acceb009347",
+      "src": "film-ai/src-f23e0acceb009347.jpg",
+      "sha256": "a36aff5a219f341ffcf85bcf201743b6ed25c37bed4bb5df0f1f49fe5a36a603",
+      "reason": "日间欧洲街道及红车也可为布达佩斯，但缺乏可核实的影片独有锚点。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3224f650d51557e",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-km-zero-2024-gpt.webp",
+      "sha256": "628af2d31c95747fba0f55484b36fd301dd0aa21407faa48f59651d99ee3111e",
+      "reason": "高分辨率原图可见老夫妇在农舍门廊剥豆荚、篮中有黑豆，语义与托洛萨豆收成相符；但纪录短片真人身份及旧概念图出处未核，不能作为真实纪录帧。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3224f650d51557e",
+      "src": "film-ai/src-f3224f650d51557e-v2.jpg",
+      "sha256": "b2c5ab135d5237eb21b59213031bbffddbec595e87e086cd0c06cc1ceeb5c0a1",
+      "reason": "霓虹手机图形与老夫妇农场纪录片主题无关。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3280af9a800f827",
+      "src": "film-ai/src-f3280af9a800f827.jpg",
+      "sha256": "b9b408f8723edd1e32ef4f1d69b456b7fc2382b82e9204c1c136506d38aaf9d1",
+      "reason": "黑白成年男女餐馆图无童星主线，且官方彩色影片，明显串片风险。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3285a1e2dca1de3",
+      "src": "film-ai/decks/film-src-f3285a1e2dca1de3.webp",
+      "sha256": "35497e8db3af29d84804f937c3cd30bb2198fafc9dd8af6610f799971493cd4d",
+      "reason": "老旧旅馆餐厅可与 Busarewski 酒店相符，但主角/事件不可识别。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3285a1e2dca1de3",
+      "src": "film-ai/src-f3285a1e2dca1de3.jpg",
+      "sha256": "2e78e88549d08ab91e6e4648d803cc071fcb31d4556a6484234894957af8b3b0",
+      "reason": "现代亚洲群像宴席与1975年瑞典旅馆故事的时代地域不符。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f32a9e52c17d8f6c",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-white-snail-2025-gpt.webp",
+      "sha256": "e7b9bb966a91d441c6a8394947200d3d1aa624cf40ee2876d8791e394c04adac",
+      "reason": "画室双人场景或可对应模特 Masha 与兼做油漆工的停尸房工人 Misha，但具体地点/人物未核。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f32a9e52c17d8f6c",
+      "src": "film-ai/src-f32a9e52c17d8f6c.jpg",
+      "sha256": "edfcf4f9d6f35c36d89081e0d26582d6ce88caeb5e183b0ec3c2bcf3647da3f0",
+      "reason": "双人拥抱可作关系图，但人物身份、白俄罗斯场景及独立事件未证实。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f32b99650d0fd2d3",
+      "src": "film-ai/shots/WORKCONCEPT-20261127-fragments-of-herstory-2025-gpt.webp",
+      "sha256": "1defb225158efe0258446a4c7f35572989bc4fd21f453148ce18cd00424d6db2",
+      "reason": "空餐室或可表达家族记忆，但纪录片四代母女的真实影像/重建边界不明。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f32b99650d0fd2d3",
+      "src": "film-ai/src-f32b99650d0fd2d3.jpg",
+      "sha256": "af978705dda1f34047ac51d2ca9a2a4d87ec0b81916fe37d4bc331be085d382f",
+      "reason": "空缝纫室缺人物与事件锚点，亦无法确认真实纪录画面。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3cdb5a878ee7e4f",
+      "src": "film-ai/src-f3cdb5a878ee7e4f.jpg",
+      "sha256": "92609ace619a00fda1f8c5cb1c123e98feb028be1ab3c57550780b9756771a29",
+      "reason": "都市鸡尾酒三人组与墨西哥革命西部片场景/服装不符。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f3d5f1799317360d",
+      "src": "film-ai/src-f3d5f1799317360d.jpg",
+      "sha256": "5d08306a9b7fb0c4c4a258ab19ad16ade3287ee0a9e5265b8fe7f4375cd7b381",
+      "reason": "人群中的长发男子可能仍属同一 Waynestock 事件，且角色身份未确认。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f49025ad212053b2",
+      "src": "film-ai/src-f49025ad212053b2.jpg",
+      "sha256": "07dc66e94dd547f1c292f959d93be788bf2e9274c590fa0120742e814089f690",
+      "reason": "车旁拥抱虽与劳工队列场次不同，但不能确认人物为 Kaji 与妻子。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f528e97ddb3a3b74",
+      "src": "film-ai/decks/film-src-f528e97ddb3a3b74.webp",
+      "sha256": "5f5e6a576ac2dd4e5bffba15f4f5b6eeec8184b892a191330be31668c0e8b151",
+      "reason": "背影人物在东欧市集书摊；本片主角为女性叶特尔女扮男装，单凭背影无法确认身份或是否为开篇。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f528e97ddb3a3b74",
+      "src": "film-ai/src-f528e97ddb3a3b74.jpg",
+      "sha256": "4d05ba80d769f6c94148491c34a56a31ac36cd767e3aa7aad9ef9a749a357647",
+      "reason": "烛光室内女性肖像未能确认 Yentl 或另一叙事节点。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f5a0539551cbe476",
+      "src": "film-ai/shots/VP-src-f5a0539551cbe476-01.webp",
+      "sha256": "7ab5839b5925029f710260f54eee1a4b6cf0ae7b21daa5f723f435b9a0258ed6",
+      "reason": "两名男子对峙可对应文睿与标哥，但无抢车/人质等特定情节锚点。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f5a0539551cbe476",
+      "src": "film-ai/src-f5a0539551cbe476.jpg",
+      "sha256": "05748bf49cc3d23b73970e19936a6eee8f872d754dec67678be6f5f717082bcc",
+      "reason": "揪衣领与图1是同一近身对峙事件的重复表达。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f5b8d9bf9d53b16e",
+      "src": "film-ai/src-f5b8d9bf9d53b16e.jpg",
+      "sha256": "1fb7ba1b9c23dd10ba2749b0de20a2d17d3c3cb6dc36da0ca5b499730260b52d",
+      "reason": "明亮家居厨房情侣图与封闭采矿站的空间/工业美术不符。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f616f53645f1e899",
+      "src": "film-ai/src-f616f53645f1e899.jpg",
+      "sha256": "d498f76e0da84b761794fb57a550247d924b076fdbfd5b035b5fb5be56f2ceaa",
+      "reason": "贵族女性肖像或为 Milady/Constance，尚未核角色或独立事件。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "src-f647cd04bf46ea16",
+      "src": "film-ai/src-f647cd04bf46ea16.jpg",
+      "sha256": "bc8b433013fcb957e383619bd988dbc3f3a1f51bd3e30475a9cbff5ebea2a755",
+      "reason": "空床与图1同处首段孤室，无人物也无新的关系/旅途事件。",
+      "evidence": "第七十六批30部来源ID电影/编辑级逐图判定与六张联系表"
+    },
+    {
+      "wid": "a-room-with-a-view-1985",
+      "src": "film-ai/decks/film-a-room-with-a-view-1985.webp",
+      "sha256": "a7f27fddcc039fc0cee9757ff8fc15083ebc5b53d09e5ce0690a6dd0101f54cb",
+      "reason": "旧片目年份1985与Criterion 1986冲突，已并入src-efa74c98365be9cf规范ID；旧路径不再独立展示。",
+      "evidence": "第十一批原图审计；第76批新旧原图SHA与同片别名校验"
+    },
+    {
+      "wid": "a-room-with-a-view-1985",
+      "src": "film-ai/a-room-with-a-view-1985.jpg",
+      "sha256": "20b50f4970dbbbf67b0c9098bd633a6278523b35bde3c76ae6279554dc4662d3",
+      "reason": "旧片目年份1985与Criterion 1986冲突，已并入src-efa74c98365be9cf规范ID；旧路径不再独立展示。",
+      "evidence": "第十一批原图审计；第76批新旧原图SHA与同片别名校验"
     }
   ]
 }
