@@ -2,7 +2,8 @@
 (() => {
   function original(src) {
     const path = String(src || '').match(/(?:^|\/)(film-ai\/[^?#]+)(?:[?#].*)?$/i)?.[1];
-    return path && window.FILM_PREVIEW_NATIVE_MAP?.[path] || '';
+    const mapped = path && window.FILM_PREVIEW_NATIVE_MAP?.[path];
+    return typeof mapped === 'string' && /\.png(?:[?#]|$)/i.test(mapped) ? mapped : '';
   }
   function href(src) {
     if (/^https:\/\/github\.com\/aikingtai-ctrl\/jintai-history-image-library\/releases\/download\//i.test(src))
