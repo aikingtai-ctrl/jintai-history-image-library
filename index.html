@@ -2555,7 +2555,7 @@ function syncChipUI(){
 }
 function histPreview(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return '';const info=histOriginalInfo(id);return info?info.preview||info.thumb||'':window.JINTAI_AI_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]?.preview||'';}
 function histThumb(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return '';const info=histOriginalInfo(id);return info?info.thumb||info.preview||'':window.JINTAI_AI_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]?.preview||'';}
-function histOriginalInfo(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;const gpt=window.JINTAI_GPT_IMAGES?.[id];if(gpt)return gpt;const selectedSha=window.JINTAI_GPT_2000_SELECTED_EXTERNAL_SHA?.[id];if(selectedSha){for(const candidate of [window.JINTAI_BROWSER_IMAGES?.[id],window.JINTAI_PEOPLE_IMAGES?.[id],window.JINTAI_ARCH_GPT_IMAGES?.[id]])if(candidate?.sha256===selectedSha)return candidate;return null;}const arch=window.JINTAI_ARCH_GPT_IMAGES?.[id];if(arch)return arch;return window.JINTAI_QINHAN_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_ARCH_GPT_IMAGES?.[id]||window.JINTAI_BROWSER_IMAGES?.[id]||window.JINTAI_GEMINI_IMAGES?.[id]||window.JINTAI_SPECIAL_IMAGES?.[id]||window.JINTAI_MYTH_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_MINGUO_FOLK16_IMAGES?.[id]||window.JINTAI_PAGE26_IMAGES?.[id]||window.JINTAI_PAGE25_IMAGES?.[id]||window.JINTAI_PAGE24_IMAGES?.[id]||window.JINTAI_PAGE23_IMAGES?.[id]||window.JINTAI_PAGE22_IMAGES?.[id]||window.JINTAI_PAGE21_IMAGES?.[id]||window.JINTAI_PAGE20_IMAGES?.[id]||window.JINTAI_PAGE19_IMAGES?.[id]||window.JINTAI_QING_IMAGES?.[id]||window.JINTAI_GPT_IMAGES?.[id]||window.JINTAI_YUANMING_IMAGES?.[id]||window.JINTAI_SOUTHERN_SONG_IMAGES?.[id]||window.JINTAI_SONG_IMAGES?.[id]||(window.JINTAI_XIONGNU_VISUAL_ACCEPTED===true?window.JINTAI_XIONGNU_IMAGES?.[id]:null)||window.JINTAI_PEOPLE_IMAGES?.[id]||null;}
+function histOriginalInfo(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;const arch=window.JINTAI_ARCH_GPT_IMAGES?.[id];if(arch&&!window.JINTAI_GPT_2000_SELECTED_EXTERNAL_SHA?.[id])return arch;const gpt=window.JINTAI_GPT_IMAGES?.[id];if(gpt)return gpt;const selectedSha=window.JINTAI_GPT_2000_SELECTED_EXTERNAL_SHA?.[id];if(selectedSha){for(const candidate of [window.JINTAI_BROWSER_IMAGES?.[id],window.JINTAI_PEOPLE_IMAGES?.[id],window.JINTAI_ARCH_GPT_IMAGES?.[id]])if(candidate?.sha256===selectedSha)return candidate;return null;}if(arch)return arch;return window.JINTAI_QINHAN_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_SHANHAIJING_GPT_IMAGES?.[id]||window.JINTAI_ARCH_GPT_IMAGES?.[id]||window.JINTAI_BROWSER_IMAGES?.[id]||window.JINTAI_GEMINI_IMAGES?.[id]||window.JINTAI_SPECIAL_IMAGES?.[id]||window.JINTAI_MYTH_IMAGES?.[id]||window.JINTAI_THREE_IMAGES?.[id]||window.JINTAI_MINGUO_FOLK16_IMAGES?.[id]||window.JINTAI_PAGE26_IMAGES?.[id]||window.JINTAI_PAGE25_IMAGES?.[id]||window.JINTAI_PAGE24_IMAGES?.[id]||window.JINTAI_PAGE23_IMAGES?.[id]||window.JINTAI_PAGE22_IMAGES?.[id]||window.JINTAI_PAGE21_IMAGES?.[id]||window.JINTAI_PAGE20_IMAGES?.[id]||window.JINTAI_PAGE19_IMAGES?.[id]||window.JINTAI_QING_IMAGES?.[id]||window.JINTAI_GPT_IMAGES?.[id]||window.JINTAI_YUANMING_IMAGES?.[id]||window.JINTAI_SOUTHERN_SONG_IMAGES?.[id]||window.JINTAI_SONG_IMAGES?.[id]||(window.JINTAI_XIONGNU_VISUAL_ACCEPTED===true?window.JINTAI_XIONGNU_IMAGES?.[id]:null)||window.JINTAI_PEOPLE_IMAGES?.[id]||null;}
 function histMuseumCopy(id){
   const info=histOriginalInfo(id);
   return info?.method==='museum_open_access_original'?info:null;
@@ -2565,7 +2565,7 @@ function histMuseumTiff(id){
   return /^https:\/\/openaccess-cdn\.clevelandart\.org\/[^\s]+\.tif$/i.test(url)?url:'';
 }
 function histOriginalLabel(id){const info=histOriginalInfo(id);return info?.method==='museum_open_access_original'?(/\.jpe?g$/i.test(info.filename||'')?'馆藏高清 JPEG 浏览版':'馆藏无损 PNG 版'):info?.coverage_scope==='group_main_only_not_all_ten_variants'?'查看十态组主图':info?'查看原图':'查看预览';}
-function histArchitectureAlternative(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;const arch=window.JINTAI_ARCH_GPT_IMAGES?.[id];return arch&&histOriginalInfo(id)!==arch?arch:null;}
+function histArchitectureAlternative(id){if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;const arch=window.JINTAI_ARCH_GPT_IMAGES?.[id];if(!arch)return null;const chosen=histOriginalInfo(id);if(chosen!==arch)return arch;const prior=window.JINTAI_GPT_IMAGES?.[id]||window.JINTAI_BROWSER_IMAGES?.[id]||window.JINTAI_PEOPLE_IMAGES?.[id];return prior&&prior!==arch?prior:null;}
 function histSouthernSongAlternative(id){
   if(window.JINTAI_GPT_2000_CORRECTIONS?.[id]?.action==='metadata_hold')return null;
   const song=window.JINTAI_SOUTHERN_SONG_IMAGES?.[id],selected=histOriginalInfo(id);
@@ -2585,7 +2585,7 @@ function openHistArchitectureAlternative(r){
   const info=histArchitectureAlternative(r.id);if(!info)return;
   const tab=window.open('about:blank','_blank');
   if(!tab){alert('浏览器阻止弹出原图，请允许弹出窗口后重试。');return;}
-  tab.opener=null;tab.document.body.textContent='正在打开本批 GPT Image 原始 PNG…';
+  tab.opener=null;tab.document.body.textContent='正在打开另一版本的原始文件…';
   historyOriginalUrl(info).then(url=>tab.location.replace(url)).catch(()=>{tab.document.title='原图暂不可用';tab.document.body.textContent='原图入口暂不可用，请稍后重试。';});
 }
 function openHistSouthernSongAlternative(r){
@@ -3011,7 +3011,7 @@ async function openCard(r){
     <h2>${esc(r.title)}</h2>
     ${histPreview(r.id) ? `<button type="button" class="history-detail-preview-button" id="dHistZoom" aria-label="${histOriginalLabel(r.id)}：${esc(r.title)}"><img class="history-detail-preview" src="${esc(histPreview(r.id))}" alt=""></button>` : ''}
     ${histMuseumTiff(r.id)?`<p><a href="${esc(histMuseumTiff(r.id))}" target="_blank" rel="noopener noreferrer">下载馆藏 TIFF 原件 ↗</a></p>`:''}
-    ${histArchitectureAlternative(r.id)?`<p><button type="button" id="dHistArchAlt" title="打开本批已验收的另一张 GPT Image 原始 PNG">查看本批 GPT Image 新生成原图（另一版本） ↗</button></p>`:''}
+    ${histArchitectureAlternative(r.id)?`<p><button type="button" id="dHistArchAlt" title="打开这张卡片的另一版本原始文件">查看另一版本原图 ↗</button></p>`:''}
     ${histSouthernSongAlternative(r.id)?`<p><button type="button" id="dHistSongAlt" title="打开已验收的另一张南宋原始 PNG">查看南宋 ${histSouthernSongAlternativeKind(r.id)} 原图（另一版本） ↗</button></p>`:''}
     ${r.story?`<div style="color:#63706a;font-size:14pt;margin-bottom:4px">典籍/题材：${esc(r.story)}</div>`:''}
     ${r.src?`<div style="color:#63706a;font-size:13.5pt;margin-bottom:4px">考证出处：${esc(r.src)}${r.hold?'（'+esc(r.hold)+'）':''}</div>`:''}
