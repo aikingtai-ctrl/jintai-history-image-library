@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T00:55:40.834513+08:00",
+  "updated_at": "2026-12-05T02:31:03.783147+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9235,6 +9235,272 @@
       "sha256": "c4ec581d80e3840de9980257f62c3df94b175e4b8d5fb6950f4ef27164ef9cb1",
       "reason": "1992《大玩家》两条同片 WID 共用同一旧 JPG，来源与模型未证；已由五张不同的 GPT Image 概念图替换。",
       "evidence": "2026-12-05 下一部选题只读审计；两 WID 同图及 Git 原始字节 SHA"
+    },
+    {
+      "wid": "src-f687200158e02d6e",
+      "src": "film-ai/decks/film-src-f687200158e02d6e.webp",
+      "sha256": "00c2f19516ff10a4fe80fa3d84e8577dcba3594c815ffbfa242426c7c047df46",
+      "reason": "办公室女子及海岸城市与赴雅典领取保险金可能相符，但未见可核的 Lisa/保险文件或独立场次。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f687200158e02d6e",
+      "src": "film-ai/src-f687200158e02d6e.jpg",
+      "sha256": "ba373003b2e9d316c93ff90bc58859b494cfd8af76573bf9536b180579f9cfbe",
+      "reason": "电话女子和后景男子身份未证，不能确定属于片中另一事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f70dfbcdb55d9bec",
+      "src": "film-ai/src-f70dfbcdb55d9bec.jpg",
+      "sha256": "608d222a042e3e9667d50ab1d2295d48775aae4a843da01e0d2bcad4c743bc52",
+      "reason": "黑白尸体画面可能模仿战地摄影，但官方简介不支持具体地点、记者视角或独立事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f79b347cfba4c570",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-f79b347cfba4c570.webp",
+      "sha256": "626c6c62c5820ac84b8cf1dab23963e67b428612cf8a872a214b8b736fc5d563",
+      "reason": "屋内男女仅为普通家庭惊悚片情境，无法辨认为 Andy 与 Tracy 的特定场次。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f79b347cfba4c570",
+      "src": "film-ai/src-f79b347cfba4c570.jpg",
+      "sha256": "532dd56e61d13008f87346d04117474dacedbbfb5cfebc465219d62e82db1edc",
+      "reason": "西装男子肖像无 Jed/Andy 角色依据，也没有新的剧情动作。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f7d8ad2e97c6e015",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-f7d8ad2e97c6e015.webp",
+      "sha256": "b81e53f61d15f5b4ce94767e217720b8ebbf1f1537538c062d0340e8de0ec749",
+      "reason": "夜间游艇男子符合船长 Jack 的题材，但身份和具体场次未证。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f7d8ad2e97c6e015",
+      "src": "film-ai/src-f7d8ad2e97c6e015.jpg",
+      "sha256": "9f5cfc74c8a25aec34de20eb854685171f8ab4d5451b3f41579c5df0e1d8a0c4",
+      "reason": "纯海面片名字卡，不是第二个剧情事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f820e95b5cc9fcc3",
+      "src": "film-ai/src-f820e95b5cc9fcc3.jpg",
+      "sha256": "06f4b5dded1c42c60be7e1f2686f5aea66db08f55f6e22fcc24e9f7681a1258e",
+      "reason": "女性近景虽为复古太空美术，但仅重复主角肖像，缺第二场次。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f8ba5eea98bdae4c",
+      "src": "film-ai/src-f8ba5eea98bdae4c.jpg",
+      "sha256": "7b35b07d86f2f23c0928ae04b36481d4a95f9f8c304bbb83ed71cb785f6f6b38",
+      "reason": "红色双人场景或是片中片/梦境，未核到具体段落及角色。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f994e8a410706e70",
+      "src": "film-ai/src-f994e8a410706e70.jpg",
+      "sha256": "168334dd939a84a604ee5f7ff48aa4ab6f9e3021c126daa6c104e025db5daeb3",
+      "reason": "公交车女驾驶者无法认定为母亲 Marta，也没有与理发冲突相连的可核事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f9b3c4c6732b73d8",
+      "src": "film-ai/src-f9b3c4c6732b73d8.jpg",
+      "sha256": "530e01c2912906460cb1deec4aafca6c18a18f25d5e935d2af39d931a19b484e",
+      "reason": "暗处男性剪影可作筹划意象，但人物和具体复仇环节不可核。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f9b511af781d5ad1",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-f9b511af781d5ad1.webp",
+      "sha256": "248730c141aedc9298d8a9cdd764a909f81116170576c8ee44abb31b0382f778",
+      "reason": "新奥尔良旧宅与镜子仅有题材联系；画中女性不能认作官方列出的 Annie Tarrant，缺人物/事件对应。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f9b511af781d5ad1",
+      "src": "film-ai/src-f9b511af781d5ad1.jpg",
+      "sha256": "ddc31c56b5738d600af73f7de25c1778e7ae00f67d2d97e7244689bc4ae28dec",
+      "reason": "血污金属板仅写 HELL，无糖果人或 Annie 的可核剧情关系，且无独立人物事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f9eca9a347db17ea",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-f9eca9a347db17ea.webp",
+      "sha256": "8d1024f943ee0942aa793a76353aa87b34f8789193528155c004193d4a09946d",
+      "reason": "甘蔗田图与旧批 i-am-cuba-1964 图1 原字节一致；待同片规范 WID 归并，不能另开窗口。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-f9eca9a347db17ea",
+      "src": "film-ai/src-f9eca9a347db17ea.jpg",
+      "sha256": "7ce92e6a9af39c2a637958f9cc95302019245a8aa6e74f1167ba9698cf5e1e20",
+      "reason": "黑白女子低头特写无法确认四段故事中人物或事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fa3f3b687b2e0ac2",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-fa3f3b687b2e0ac2.webp",
+      "sha256": "7c27c8ab2f1c46d84bf4cbd37b72fb31ccb8d6308bcd16dfb69295ba635e5d49",
+      "reason": "演唱会图与已准入 a-star-is-born-2018 图1 原字节一致，禁止第二次准入。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fa3f3b687b2e0ac2",
+      "src": "film-ai/src-fa3f3b687b2e0ac2.jpg",
+      "sha256": "85cfb37d56748ab59f9544f976cd62a5cf251c7f336bc3335612554c75f853e5",
+      "reason": "两名男子对话或与 Jackson/Bobby 有关，但人物及独立情节未核。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fa464d71a4f5043b",
+      "src": "film-ai/src-fa464d71a4f5043b.jpg",
+      "sha256": "fe8fe280a7b64378828798ec71a92ad5bfd6f233089932bd5e1be904297e3b6d",
+      "reason": "井底仰视只见两人剪影，未证明是另一事件，可能仍为陨石坑观察。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fa4762d91b4bb261",
+      "src": "film-ai/src-fa4762d91b4bb261.jpg",
+      "sha256": "0582852c380c76fc908a4e9fe68559cc74370779f14c6fbdd214e22c16c6a3c4",
+      "reason": "绿色公共走廊双人图与影片几乎全在主角家中度过的一夜不符。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fa7c956c3c22d1ce",
+      "src": "film-ai/src-fa7c956c3c22d1ce.jpg",
+      "sha256": "bcb5cdf73b83927204a85b665d1679171c2e37744edb6ccd3bad3760cbd2ad4e",
+      "reason": "花园贵族宴席可能属于复仇后的上流社交，但人物与具体局面未核。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fa94b3d274a98678",
+      "src": "film-ai/src-fa94b3d274a98678.jpg",
+      "sha256": "21d54700327f322dfeeeb583b49bba1954ad7b4ef0bc7cf9a29e391874a3d991",
+      "reason": "单独自由女神像夜景仅为纽约地标，无 Jason、船或独立剧情事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fb7d96cab1a66832",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-elder-son-2025-gpt.webp",
+      "sha256": "e9df73df10a155b20a99adbff611ecf6c6e711a7a89f8618fd9a8b9444598c01",
+      "reason": "一家人打包箱子或对应韩裔家庭迁徙，但无法认定年代和人物为 Lila 家。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fb7d96cab1a66832",
+      "src": "film-ai/src-fb7d96cab1a66832.jpg",
+      "sha256": "0ce41633d9b84d56db12682e67abea3907a73e5f184954c437333e83af4eedd8",
+      "reason": "四人躺卧的当代家庭肖像缺官方剧情中的具体场次，不能认作纪实片帧。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fbc2e482f818f787",
+      "src": "film-ai/src-fbc2e482f818f787.jpg",
+      "sha256": "cce005a215e2c8dcb40618d111141d20754db192cb672d4e56939fa638311bd0",
+      "reason": "同样夜间驾车的挡风玻璃近景未提供第二事件，仅换机位重复车手意象。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fbf3008edd362d0a",
+      "src": "film-ai/src-fbf3008edd362d0a.jpg",
+      "sha256": "c8e6798b72979c2c0dbeca6d894cfc7666a4cd108caadc1fb310fb6fe5aa4659",
+      "reason": "列车本可在故事中出现，但此图为普通写实黑白片风格，缺本片标志性的版画美术核证。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fc623bf4c483a896",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-fc623bf4c483a896.webp",
+      "sha256": "54eef8dc8244b79122757c86c57d4a51ec281ae79fe1d49442d11ff611719ccc",
+      "reason": "女子走在马赛住宅区可能对应 Victorine，但仅见通用街道，人物身份和事件未核。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fc623bf4c483a896",
+      "src": "film-ai/src-fc623bf4c483a896.jpg",
+      "sha256": "542458801be35588882f7e1450bc62b5572da108d37a491381ed086e6a5d732e",
+      "reason": "四画幅拼贴加红条为宣传设计，不是单张独立剧情画面。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fcb783ee67284899",
+      "src": "film-ai/src-fcb783ee67284899.jpg",
+      "sha256": "71ab9b54310598559af3c42c6e02165da88f0c1714d0ef7c7e8cf179eedc200a",
+      "reason": "雪峰高山空镜不符合村庄遇袭的叙事节点，且无可识别 La Malinche 地理依据。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fd124fb85d975be5",
+      "src": "film-ai/src-fd124fb85d975be5.jpg",
+      "sha256": "f9f9689589b752e926da271b6f3d735831122b1816761a27d4336dbc6cc88a1e",
+      "reason": "楼梯上一男一女仍为探视旧宅，与图1同一泛化鬼宅事件；原始出处不明，画面疑似电影剧照，不能当作另一张自制概念图。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fd362c0c620d1152",
+      "src": "film-ai/src-fd362c0c620d1152.jpg",
+      "sha256": "8698298b3628386eb776c94c9a497bf4b096a0c5332d6b0dea7ba1dcab047f91",
+      "reason": "庭院女子提水是泛化家务，官方资料不能核为 Eugénie 的独立叙事场次。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fdb872add2d52c7c",
+      "src": "film-ai/src-fdb872add2d52c7c.jpg",
+      "sha256": "9e0919812c62d250a4e46df535fc02b6d631d499ba3dc230a4e53ec77de756c4",
+      "reason": "夜间荒地孤影或为出逃，人物、时刻和地点都无法核证。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fef1aaabced37a09",
+      "src": "film-ai/shots/WORKCONCEPT-20261117-src-fef1aaabced37a09.webp",
+      "sha256": "a5fcebf9348c14e752e498553e4de71bddca1717725fd2a912aab460c9acc3fc",
+      "reason": "1940年代洛杉矶夜景与戴帽男子符合 noir 类型，但不能核为 Easy 寻找失踪女子的地点。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-fef1aaabced37a09",
+      "src": "film-ai/src-fef1aaabced37a09.jpg",
+      "sha256": "c66171d5f8ea3b1de928bde3472ffa77d9514f2a6353e1f5d0b300608e8a2de4",
+      "reason": "空置 Alvarado Building 外观仅为场景示意，未查到它与本片事件或人物的联系。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-ff4cd9c743982dd5",
+      "src": "film-ai/src-ff4cd9c743982dd5.jpg",
+      "sha256": "209424128fc521fd6b7fd5e227740edb7c38d9afff90e7c02c1cbd385c3e9461",
+      "reason": "图书馆台前两名成年女性无法认定为 Francie、教师或另一官方场次。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-ffaaf4366d51db8e",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-ffaaf4366d51db8e.webp",
+      "sha256": "1d24aa7cb833dd81724041b6dcb0e2bfc3015a88d58715b4eff09ad52c3e9b05",
+      "reason": "学生合唱团符合续集环境，但领唱是白人修女；D23 指主要任教者是 Deloris/Sister Mary Clarence，无法确认图中人物与事件。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-ffaaf4366d51db8e",
+      "src": "film-ai/src-ffaaf4366d51db8e.jpg",
+      "sha256": "c935c83f06ed710ccbf779b6951f20d430e44f3168fb085171d194e7c692c2d1",
+      "reason": "修女独唱而背景是成人唱诗班，不合本续集以高中生合唱团为核心的场景，疑似前作串片。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-ffec86a378e9d873",
+      "src": "film-ai/decks/film-src-ffec86a378e9d873.webp",
+      "sha256": "3eda89176be96864d90c0cc0264d69eba5ac1b22306551a0abe2a462656032d2",
+      "reason": "古董店和剑有 AFI 片目依据，但窗外把纽约街道与高地山景合成一处，不能当作单一可信电影场次。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-ffec86a378e9d873",
+      "src": "film-ai/src-ffec86a378e9d873.jpg",
+      "sha256": "8eebaa34d18a126bd519e319f313baf4240d38991c1b3c6911a850f4e4bb853b",
+      "reason": "泥地圆眼镜特写无可核角色、时代或剧情动作，不能充当第二场景。",
+      "evidence": "第77批30部60张逐片审计；固定 Git 原图与官方片目"
     }
   ]
 }
