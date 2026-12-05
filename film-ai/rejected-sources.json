@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T13:02:43.159062+08:00",
+  "updated_at": "2026-12-05T13:49:55.969574+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10123,6 +10123,27 @@
       "src": "film-ai/shots/YS-20261103-CW112-src-wd-q131716628-002.webp",
       "sha256": "f211aadfaa0b46946a5f3693cdaaed66930a2b8f031d2b898ffd467d82667311",
       "reason": "旧山路放牧概念与新第三张语义近似，避免出现第六张。",
+      "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
+    },
+    {
+      "wid": "src-wd-q139078156",
+      "src": "film-ai/src-wd-q139078156.jpg",
+      "sha256": "62ff015d96deada766ae46f4e6d7952a1215848a3f62a7620f80fa8b3956c3d0",
+      "reason": "旧主图为泛用街景，缺少影片的维希行政故事线。",
+      "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
+    },
+    {
+      "wid": "src-wd-q139078156",
+      "src": "film-ai/shots/YS-20261103R3-CW128-src-wd-q139078156-002.webp",
+      "sha256": "a6b251db397f8429aac1f217acb9f19507044c4b18ba2a09a3e2bd6227151c9d",
+      "reason": "旧行政办公室概念与五张新图的官署场景语义近似。",
+      "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
+    },
+    {
+      "wid": "src-wd-q139078156",
+      "src": "film-ai/src-242f48d3f991471f.jpg",
+      "sha256": "179a4634c92dfa1664f42dd8c16531770ebc579e6ec30995d94b2a0da73d2530",
+      "reason": "旧 NOTRE SALUT 图为现代体育观众，与官方的维希文职故事冲突。",
       "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
     }
   ]
