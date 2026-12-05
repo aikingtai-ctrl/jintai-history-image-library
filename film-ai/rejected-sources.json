@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T13:49:55.969574+08:00",
+  "updated_at": "2026-12-05T15:07:22.811589+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10145,6 +10145,20 @@
       "sha256": "179a4634c92dfa1664f42dd8c16531770ebc579e6ec30995d94b2a0da73d2530",
       "reason": "旧 NOTRE SALUT 图为现代体育观众，与官方的维希文职故事冲突。",
       "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
+    },
+    {
+      "wid": "src-wd-q105335610",
+      "src": "film-ai/src-wd-q105335610.jpg",
+      "sha256": "ac10ad9580d4051823014b44bb055c3d78540e15c20e8c85240605e2bfa12581",
+      "reason": "旧主图是泛用寺庙空镜，不能证明与本片具体场景相关；用已核对五张原创概念图替换。",
+      "evidence": "Dwaraka Creations 官方片名公开视频、Disney+ 影片剧情、旧图目视与五张 GPT Image 逐张验收"
+    },
+    {
+      "wid": "src-wd-q105335610",
+      "src": "film-ai/shots/YS-20261103R2-CW120-src-wd-q105335610-113.webp",
+      "sha256": "698711c54d3917fa8d31bbee75d8e3064e68c9d3569b70e8820f557abe8e888c",
+      "reason": "旧神庙前持三叉戟概念与新第三张神庙场景语义近似，且旧图生成模型未核实。",
+      "evidence": "Dwaraka Creations 官方片名公开视频、Disney+ 影片剧情、旧图目视与五张 GPT Image 逐张验收"
     }
   ]
 }
