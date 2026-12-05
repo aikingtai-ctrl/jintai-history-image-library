@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T02:55:40.286760+08:00",
+  "updated_at": "2026-12-06T04:43:11.585863+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10250,6 +10250,27 @@
       "sha256": "6b53fdb2da84179b1dc541ad823c211df251a731bf7c5d722b008c62b4ea9faf",
       "reason": "旧片场概念的生成来源与使用许可未证；五张原生 GPT Image 上线后退役。",
       "evidence": "Sitges《The Ice Tower》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131840079",
+      "src": "film-ai/goal9438/src-wd-q131840079.jpg",
+      "sha256": "4663f44d0df941779c49f1c4c5f01e662a2d72be6e1bb52df01b3c3ecf496916",
+      "reason": "旧主图只有楼梯间行李箱，无法说明克卢日女法警驱逐与内疚主线，生成来源和许可未证，退役。",
+      "evidence": "柏林电影节《Kontinental '25》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131840079",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-kontinental-25-2025-gpt.webp",
+      "sha256": "f92cf538b1a16606124536c2eade6e75d6dcb64246af7fc3df650819f7315972",
+      "reason": "旧工作概念虽有执行驱逐的女性，GPT 来源与使用许可未证；五张原生 GPT Image 上线后退役。",
+      "evidence": "柏林电影节《Kontinental '25》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-dd9e173fb3711def",
+      "src": "film-ai/src-dd9e173fb3711def.jpg",
+      "sha256": "083ac2eabed578b4a96a06acb6d549a9250212401d96c11d7e5ec94a81dd3cdf",
+      "reason": "同片别名 ID 的旧图为女子与恐龙模型自拍，和影片无关，明确串片；归并后屏蔽。",
+      "evidence": "柏林电影节《Kontinental '25》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
