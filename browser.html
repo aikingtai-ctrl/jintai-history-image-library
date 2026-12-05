@@ -4941,7 +4941,19 @@ loadAll();
       raw.onerror = tunnelFallback;
       document.head.appendChild(raw);
     };
-    if (file === 'southern-song-gpt-manifest.js' || file === 'myth-originals-manifest.js') {
+    if (file === 'southern-song-gpt-manifest.js') {
+      // Accepted complete snapshot first; live may add newer accepted IDs afterward.
+      script.src = 'https://aikingtai-ctrl.github.io/jintai-history-image-library/history-ai/southern-song-gpt-manifest.js?v=beb806c641ec1efbe2fdc74ce2012b7a146388041cac05a76efe329777385a4b';
+      const loadLive = () => galleryBase().then(base => {
+        const live = document.createElement('script');
+        live.src = base + '/jintai-history-image-library/history-ai/' + encodeURIComponent(file) + '?t=' + Date.now();
+        live.onload = script.onload;
+        document.head.appendChild(live);
+      }).catch(() => {});
+      script.onerror = loadLive;
+      script.addEventListener('load', loadLive, {once:true});
+      document.head.appendChild(script);
+    } else if (file === 'myth-originals-manifest.js') {
       galleryBase().then(base => {
         const live = document.createElement('script');
         live.src = base + '/jintai-history-image-library/history-ai/' + encodeURIComponent(file) + '?t=' + Date.now();

@@ -5568,9 +5568,9 @@ function loadXiongnuImages(){
 (function loadSouthernSongImages(){
   historyGalleryBase().then(base=>{
     const merged=Object.create(null),ranks=Object.create(null);
-    for(const [file,rank] of [['southern-song-manifest.js',1],['southern-song-gpt-manifest.js',2]]){
+    function loadOne(file,rank,url,after){
       const s=document.createElement('script');
-      s.src=base+'/jintai-history-image-library/history-ai/'+file+'?t='+Date.now();
+      s.src=url;
       s.onload=()=>{
         const incoming=window.JINTAI_SOUTHERN_SONG_IMAGES||{};
         for(const [id,info] of Object.entries(incoming)){
@@ -5581,9 +5581,20 @@ function loadXiongnuImages(){
         }
         window.JINTAI_SOUTHERN_SONG_IMAGES=merged;
         if(typeof render==='function'&&R.length)render();
+        if(after)after();
       };
+      s.onerror=()=>{if(after)after();};
       document.head.appendChild(s);
     }
+    let liveStarted=false;
+    function loadLive(){
+      if(liveStarted)return;
+      liveStarted=true;
+      for(const [file,rank] of [['southern-song-manifest.js',1],['southern-song-gpt-manifest.js',2]])
+        loadOne(file,rank,base+'/jintai-history-image-library/history-ai/'+file+'?t='+Date.now());
+    }
+    loadOne('southern-song-gpt-manifest.js',2,'https://aikingtai-ctrl.github.io/jintai-history-image-library/history-ai/southern-song-gpt-manifest.js?v=beb806c641ec1efbe2fdc74ce2012b7a146388041cac05a76efe329777385a4b',loadLive);
+    setTimeout(loadLive,5000);
   }).catch(()=>{});
 })();
 (function loadSpecialImages(){
