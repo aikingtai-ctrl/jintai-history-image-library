@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T21:41:57.291476+08:00",
+  "updated_at": "2026-12-06T00:41:21.530343+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10215,6 +10215,27 @@
       "sha256": "8183084f31071c19987a53a08f4b11c2596e0973c838a484c4700d49b726aec1",
       "reason": "旧概念虽有父女与发光独角兽角，但物种只见小角、主体不清，模型与使用授权亦未证；新五景上线后退役。",
       "evidence": "A24《Death of a Unicorn》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q134278077",
+      "src": "film-ai/src-wd-q134278077.jpg",
+      "sha256": "2c3df37f543e09b1af86178662aa8f8709e3cc467ba51c58733b2b0b93876b71",
+      "reason": "旧主图只有通用麦德林山城景，无法表达诗人奥斯卡与学生 Yurlady 的关系；模型与授权未证，退役。",
+      "evidence": "戛纳《Un Poeta / A Poet》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q134278077",
+      "src": "film-ai/shots/WORKCONCEPT-20261123-a-poet-2025-gpt.webp",
+      "sha256": "3b62744ae9da34f875f65f2405fe5f98a034d8fda9006f3ad0532e04661746f0",
+      "reason": "旧教室概念虽有诗人教导少女，但生成模型和肖像/使用授权未证；五张原生 GPT Image 上线后退役。",
+      "evidence": "戛纳《Un Poeta / A Poet》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-be526a1e0fac4dbb",
+      "src": "film-ai/src-be526a1e0fac4dbb.jpg",
+      "sha256": "1c9099fa1227fc5386af104c5ba1522e9fd3b9c944e5697bd20abce7af540178",
+      "reason": "同片别名 ID 的旧男女对谈主图无可核片目身份、模型或授权，且会导致双卡；归并后退役。",
+      "evidence": "戛纳《Un Poeta / A Poet》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
