@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T20:32:53.011960+08:00",
+  "updated_at": "2026-12-05T21:41:57.291476+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10201,6 +10201,20 @@
       "sha256": "9436fa605091a3c184a42240430537aca699c8949dd1f48cefb964571f577342",
       "reason": "旧概念把幼年 Ochi 画成白脸猫兔状，与片方可见的蓝脸生物形态冲突，已逐图拒收。",
       "evidence": "A24《The Legend of Ochi》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q120887939",
+      "src": "film-ai/src-wd-q120887939.jpg",
+      "sha256": "f270bbee999a9cae26a5eabc24b6525e3d1bb893a793fb844796cf926a1cccb7",
+      "reason": "旧主图仅为没有人物或独角兽的泛用山地庄园道路，无法代表本片撞上独角兽的核心事件。",
+      "evidence": "A24《Death of a Unicorn》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q120887939",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q120887939.webp",
+      "sha256": "8183084f31071c19987a53a08f4b11c2596e0973c838a484c4700d49b726aec1",
+      "reason": "旧概念虽有父女与发光独角兽角，但物种只见小角、主体不清，模型与使用授权亦未证；新五景上线后退役。",
+      "evidence": "A24《Death of a Unicorn》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
