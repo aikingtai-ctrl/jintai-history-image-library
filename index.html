@@ -4658,18 +4658,26 @@ function historyDownloadUrl(url){return url+(url.includes('?')?'&':'?')+'downloa
   }).catch(()=>{});
 })();
 (function loadMythImages(){
+  function apply(base){
+    const images=window.JINTAI_MYTH_IMAGES||{};
+    if(base)for(const info of Object.values(images)){
+      info.preview=historyGalleryAssetUrl(base,'gallery-previews/',info,info.preview_filename);
+    }
+    if(typeof render==='function'&&R.length)render();
+  }
+  function fallback(base){
+    const s=document.createElement('script');
+    s.src='history-ai/myth-originals-manifest.js?t='+Date.now();
+    s.onload=()=>apply(base);
+    document.head.appendChild(s);
+  }
   historyGalleryBase().then(base=>{
     const s=document.createElement('script');
     s.src=base+'/jintai-history-image-library/history-ai/myth-originals-manifest.js?t='+Date.now();
-    s.onload=()=>{
-      const images=window.JINTAI_MYTH_IMAGES||{};
-      for(const info of Object.values(images)){
-        info.preview=historyGalleryAssetUrl(base,'gallery-previews/',info,info.preview_filename);
-      }
-      if(typeof render==='function'&&R.length)render();
-    };
+    s.onload=()=>apply(base);
+    s.onerror=()=>fallback(base);
     document.head.appendChild(s);
-  }).catch(()=>{});
+  }).catch(()=>fallback(''));
 })();
 (function loadPeopleImages(){
   historyGalleryBase().then(base=>{
