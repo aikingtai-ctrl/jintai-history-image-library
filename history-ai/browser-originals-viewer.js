@@ -306,7 +306,7 @@
       raw.onerror = tunnelFallback;
       document.head.appendChild(raw);
     };
-    if (file === 'southern-song-gpt-manifest.js') {
+    if (file === 'southern-song-gpt-manifest.js' || file === 'myth-originals-manifest.js') {
       galleryBase().then(base => {
         const live = document.createElement('script');
         live.src = base + '/jintai-history-image-library/history-ai/' + encodeURIComponent(file) + '?t=' + Date.now();
