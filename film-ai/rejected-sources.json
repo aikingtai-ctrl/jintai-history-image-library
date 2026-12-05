@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T08:18:38.089853+08:00",
+  "updated_at": "2026-12-05T09:16:23.255941+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9795,6 +9795,272 @@
       "sha256": "ac8d89e8e3fa0e8e0f194ae4f82115d962aa6f51c78ffa98e522f2094e939a43",
       "reason": "旧图为无可辨人物或具体剧情动作的咖啡馆雨景，只能关联影片大致环境，不能充当已审的独立场次画面。以五张已审 GPT Image 原创概念图替换；不指称旧图属于其他影片。",
       "evidence": "固定 Git blob 51eb0bf2cb94f9ed04160e34b3b98930582f70b8 与原字节 SHA-256；AFI 1942《Casablanca》黑白制式及剧情"
+    },
+    {
+      "wid": "src-wd-q135781160",
+      "src": "film-ai/src-wd-q135781160.jpg",
+      "sha256": "caeb80d9a586d4a485e31ec1fc20e4b07eabb5e97512beaa6e290c3fd5af27e1",
+      "reason": "红毯单人肖像是片外宣传活动，不是救援纪录情境。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q136290241",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-the-girl-who-cried-pearls-2025-gpt.webp",
+      "sha256": "c06aabe6fcceaf2cc8adeb1450bb80d23bcf53f0d51411410d65dbe9405a5128",
+      "reason": "当铺称量珍珠符合故事，但真人写实造型与官方手工木偶定格动画明显冲突，暂缓。文件名含 gpt 不能证明出图模型。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q14948601",
+      "src": "film-ai/shots/YS-20261118-GR-src-wd-q14948601-01.webp",
+      "sha256": "d8a0a110561c20c9711b75f3c5e059c926df4ae2799f9f8bbe77779d1daa3d11",
+      "reason": "草原蒙古骑兵与史诗题材相容，但未找到可核的一手片目及特定剧情场次。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q14948601",
+      "src": "film-ai/src-wd-q14948601.jpg",
+      "sha256": "cf35b20077e6dfa57d3b8b38031fdab7bf3399b996bb628b7240b00fe6aaabfa",
+      "reason": "骑马人物肖像近海报摆拍，人物身份、服饰与1998年影片的关联未证。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q175600",
+      "src": "film-ai/src-wd-q175600.jpg",
+      "sha256": "00723890df3fcc23617aab298a89c6f3c824ee58830b117bf2f8cdf0af35eac6",
+      "reason": "影人站在首映/媒体活动场地是片外宣传，不是 Howard 的剧情场次。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q1780602",
+      "src": "film-ai/src-wd-q1780602.jpg",
+      "sha256": "f2ecd2845830b01ffabc12243d2354ff7b9bd6fb07c0fe15851d204bec4e35b8",
+      "reason": "老人单人肖像没有 Henri Fortin 或其他剧情事件的可辨线索。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q1930843",
+      "src": "film-ai/src-wd-q1930843.jpg",
+      "sha256": "d5a0b3d839da29c208d8ff9b5c668b7421c8ecf986ab885a35b053689aaccbe9",
+      "reason": "女性近景身份及另一独立事件未证，可能只是同一人物关系的泛化肖像。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q28173507",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q28173507.webp",
+      "sha256": "2dbd4f69a91685c5b3e95db60a67e7e0790e62811cc5080e4b72d1c829f0fb5a",
+      "reason": "导演官方明确1993短片为黑白，候选却是彩色家庭摆拍，视觉制式冲突。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q28173507",
+      "src": "film-ai/src-wd-q28173507.jpg",
+      "sha256": "b8aba5f98bdf8e13157aad634e5ce9bfec10d5efed890359ec53d1a00cc51569",
+      "reason": "黑白街景上的 THINK POSITIVE NOW 呼应上门推销积极思考书，但人物与电影中的夫妻、推销员未证；暂缓。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q2920469",
+      "src": "film-ai/quality-reviewed/src-wd-q2920469.png",
+      "sha256": "f0203daff01eb73853875fcf1d09f997af102406e67e5a3246455f8c62490991",
+      "reason": "少年旁观两名成年女子的关系符合 Nadav、Nina 题材，但 JFI 明列发行年2003，本地2004片年须先纠正。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q2920469",
+      "src": "film-ai/src-wd-q2920469.jpg",
+      "sha256": "e753880a2258ade0017660841dd3fb868c12d866e83a5e2c64c4d284075c7e08",
+      "reason": "颁奖典礼/观众席活动不是 Nadav 与 Nina 的剧情场次。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q3074576",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q3074576.webp",
+      "sha256": "bcd9762316aaf74da5732d7c65768cdf192a7d34c9cb5b9732363f8304103512",
+      "reason": "两名纽约说唱歌手录音的概念吻合 Sony 官方剧情，但 Sony 标1994、SIFF标1992、UCLA馆藏标1993，年别未厘清前暂缓。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q3074576",
+      "src": "film-ai/src-wd-q3074576.jpg",
+      "sha256": "a56f8ba7089775800d51dbb66f99ea80b10f641889a78765c3886dea0b372075",
+      "reason": "VHS/影片封套是发行包装，不是独立录音或演出场次。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q3742793",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q3742793.webp",
+      "sha256": "9841fe2027fe0eac816df7342ec7b45f27066869fb8dc710bf51b413e5f960f0",
+      "reason": "海岛两群人就餐可贴近暑假群像，但 Filmitalia 将 Ferie d'agosto 列为1996，本地1995须纠正。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q3742793",
+      "src": "film-ai/src-wd-q3742793.jpg",
+      "sha256": "203c1f1106b5b7a7ab1f586914dc42769ddd9275110f4d6663153921bb209460",
+      "reason": "海边男女夜谈没有可核角色/独立情节，同受片年冲突影响。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q3824076",
+      "src": "film-ai/src-wd-q3824076.jpg",
+      "sha256": "4f90459af3d99322b2f99295bec234cd0156830b04e59989bc866a96007a1822",
+      "reason": "黑板旁两人谈话仅是通用学校环境，角色与独立场次未证。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q514910",
+      "src": "film-ai/src-wd-q514910.jpg",
+      "sha256": "19e550e7196c6c08b583dd6a886a4f9f09a7214f69f2d4acdfc7411c8ffb39be",
+      "reason": "The World's Greatest Animation VHS 汇编封套并非 Frédéric Back 的 Crac! 剧情画面。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q56744258",
+      "src": "film-ai/src-wd-q56744258.jpg",
+      "sha256": "cc6db895c2b79a45d29021443d1bc01125a8d2cfe9797743d6646736c47a4a3d",
+      "reason": "男孩与狗在农舍旁可匹配澳洲乡村背景，但没有父亲车祸或 Ort 仰望天空的特定事件。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q7249148",
+      "src": "film-ai/src-wd-q7249148.jpg",
+      "sha256": "be53e2fed4053ce8cb5a265f5eb7dc5d686702364b7b8d0a128ed296f6a60660",
+      "reason": "蓝色 Project HOPE 标志是片头/机构图标，不是独立医疗纪录场景。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q7459830",
+      "src": "film-ai/src-wd-q7459830.jpg",
+      "sha256": "48e65a165f0340377516b8c3a0219a2804209c40b78404c63509c041877d86c6",
+      "reason": "女性单人肖像缺少 Rachel、家族或摩洛哥犹太传统的剧情线索。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q7635898",
+      "src": "film-ai/src-wd-q7635898.jpg",
+      "sha256": "4b0cf65b04892d7e57936e7c297569d291920cb94f9a351f44ccf51662553199",
+      "reason": "标示75的外片海报/封套与1994年 Malayalam 剧情电影不符。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q7635898",
+      "src": "film-ai/shots/YS-20261103-CW112-src-wd-q7635898-105.webp",
+      "sha256": "9b5d758d5e036ee56124f7df29a4734e36eb62c2d50d4ca3a30bc4e51fac4e7a",
+      "reason": "雨中男女门廊谈话缺记者 Ravishankar、血癌及治疗/亲属关系的辨识线索。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q764783",
+      "src": "film-ai/src-wd-q764783.jpg",
+      "sha256": "55f2cafce19da61a34703a0a9784592100b3a873a627defd3ab83f661ce0fcba",
+      "reason": "两名男子在停尸房走廊的身份与案件关系未证，暂缓。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q7652963",
+      "src": "film-ai/src-wd-q7652963.jpg",
+      "sha256": "45cdeb95fb390eae59bcf481fbc2a9e46d6bf8352b7f95f3c849600e4f6305b0",
+      "reason": "SWAHAM/DESTINÉE 标题宣传图不是另一个叙事场次。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q125422650",
+      "src": "film-ai/src-wd-q125422650.jpg",
+      "sha256": "f7083fe0c04a14a66392a0720876b5c1faedc5b2dfcbe47f43cf9d6840882cad",
+      "reason": "空村落与海岸只提供地区背景，缺家庭或另一故事动作。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q371945",
+      "src": "film-ai/shots/YS-20261112B7-M68-src-wd-q371945-059.webp",
+      "sha256": "f0b1e4ab967c5501df6587235c8a68506dea5d3ff0d168293176dad3b2375126",
+      "reason": "现代男子驾驶汽车的黑白画面与官方彩色、19世纪末农民抗争的 Red Psalm 冲突。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q371945",
+      "src": "film-ai/shots/YS-20261112B7-M68-src-wd-q371945-060.webp",
+      "sha256": "468d9f44d290f57a746aa79acaa1747cb4c8dc77f240ff4956c6b290c033f8ee",
+      "reason": "现代汽车旁黑白队列同样与年代、彩色摄影和农民抗争背景不符。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q125422231",
+      "src": "film-ai/src-wd-q125422231.jpg",
+      "sha256": "ad37d48b209bff57f7de92a33e509170c087e2955db57f52ac9e091ac08778f8",
+      "reason": "山坡上女子远眺城市无糖果店、工厂、针或领养线索，身份和独立事件未证。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q115623865",
+      "src": "film-ai/src-wd-q115623865.jpg",
+      "sha256": "1532b2cc61b6ce08b49757cde6610501ab123a68d293f54e4f7918bb9fcd4085",
+      "reason": "城市夜景缺审核员、工作环境或灵异事件，只是地点氛围。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q21152182",
+      "src": "film-ai/src-wd-q21152182.jpg",
+      "sha256": "be7f20dced7d7e2cac67a800286a47fff8db202c7404de7047ab3f0612997906",
+      "reason": "空羊圈与荒漠只重复同一地理和职业线索，没有新人物或独立事件。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q131033154",
+      "src": "film-ai/shots/YS-20261102B-CW104-src-wd-q131033154-02.webp",
+      "sha256": "df98df4bb2eb1cccc05036f2469b62f4419bc1fded4ba40f88a7b16d0196cbc2",
+      "reason": "女子翻阅航海照片和地图可贴近导演追索失踪兄长及家族海难的自传性调查，但不能认作 Virginia 或片中真实调查镜头。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q131033154",
+      "src": "film-ai/src-wd-q131033154.jpg",
+      "sha256": "9e0ab741782bb879c1cb35acec552f73b2cf07b73d3c9e05733340f7cc8acdcb",
+      "reason": "海边雪村与该纪录片具体航线/家族地点无可核对应。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q117449142",
+      "src": "film-ai/src-wd-q117449142.jpg",
+      "sha256": "ea6eef2b82b945da97c14e5ca7ae8ff0a6dd2561211f9ed8427705a82705f3d0",
+      "reason": "城市天际线只有地点信息，无受访者或不同纪录事件。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q111427163",
+      "src": "film-ai/src-wd-q111427163.jpg",
+      "sha256": "bc288962615c7208afaf93702c62bf4aa0e548ac53a2c20bbc8d32236dd8e487",
+      "reason": "空矿区/铁路仅是主图背景的换角度，缺三友关系或新的剧情动作。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q110843361",
+      "src": "film-ai/src-wd-q110843361.jpg",
+      "sha256": "e145aab94dc986fc07f418e17d711113ad82ba5f823b2e5fe678fcb5c8ab0fd7",
+      "reason": "海边孤屋只给出孤岛空景，未见 Zoe、生态记录或独立事件。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q113560116",
+      "src": "film-ai/src-wd-q113560116.jpg",
+      "sha256": "8b92871b18a15983deb0bda51e8ba31e649065915c5fdf3774f3667087017a0f",
+      "reason": "挪威海边小镇仅是家乡背景，无船员、家庭战时遭遇或独立情节。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q110837871",
+      "src": "film-ai/shots/YS-20261103R2-CW120-src-wd-q110837871-113.webp",
+      "sha256": "727c326b92af82945ee434579cd21c3d78c309de5b4b92c9a1da2cf8ae4e2310",
+      "reason": "咖啡馆女子递信给年长男子，无法对上发行方明确的男性记者 Stéphane 与前线人 Hubert 身份，暂缓。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "src-wd-q110837871",
+      "src": "film-ai/src-wd-q110837871.jpg",
+      "sha256": "32a5793a31efc80c0b509acb0ce18219e577e8eccd3fcf731abd063d071fc064",
+      "reason": "海边堡垒空景与巴黎海关查获七吨大麻、记者调查国营贩毒的主线无明显关联。",
+      "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
     }
   ]
 }
