@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T06:12:12.291131+08:00",
+  "updated_at": "2026-12-06T06:50:12.465150+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10292,6 +10292,34 @@
       "sha256": "f642ece5c709a66b42787026924fcfeb83ced941a267ddfd49a9f11ef0b8ffba",
       "reason": "别名旧图为黑白男子近景，题材接近但与原片及 GPT 生成来源、使用权限均无可核验证据；由五张可追溯原图替换。",
       "evidence": "高蒙和威尼斯电影节《局外人》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131840218",
+      "src": "film-ai/goal9438/src-wd-q131840218.jpg",
+      "sha256": "176030fdf50dfaeb2112e88ffc57629d6f9fb565befbe1180a4a8ce688f4bf1d",
+      "reason": "旧主图出现巴黎铁塔与桌上实物钻石，偏离官方蔚蓝海岸酒店背景并将片名道具化；屏蔽。",
+      "evidence": "柏林与 Tribeca 电影节本片官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131840218",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-reflection-in-a-dead-diamond-2025-gpt.webp",
+      "sha256": "900fcf4439de0bae2b62cae4899d99664d77a2cb21ec2392763abc69b87eae7d",
+      "reason": "旧概念虽为蔚蓝海岸老人，手持透明晶体无官方依据，GPT 来源与使用许可也未证；退役。",
+      "evidence": "柏林与 Tribeca 电影节本片官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-9b388fba10e9e1bd",
+      "src": "film-ai/src-9b388fba10e9e1bd.jpg",
+      "sha256": "4909e78726bed948f389bd6fd4cb1ed252a06a83c34e2be4a8575d64c3dc0154",
+      "reason": "别名旧准入图只有海岸敞篷车与远处小人，人物身份及来源、许可未证；退役。",
+      "evidence": "柏林与 Tribeca 电影节本片官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-9b388fba10e9e1bd",
+      "src": "film-ai/shots/WORKCONCEPT-20261124-reflection-in-a-dead-diamond-2025-gpt.webp",
+      "sha256": "40d9b116be2d1424d29733f10ff7ef9dc788aadd8fe4d6447c2635fc8c158d10",
+      "reason": "别名旧准入图的镜面酒店走廊虽语义贴近，GPT 来源和使用许可未证；由可追溯五图替换。",
+      "evidence": "柏林与 Tribeca 电影节本片官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
