@@ -715,6 +715,7 @@ function lab0(h){let[r,g,b]=rgb(h).map(v=>{v/=255;return v>.04045?Math.pow((v+.0
 function dE(a,b){const A=lab(a),B=lab(b);return Math.hypot(A[0]-B[0],A[1]-B[1],A[2]-B[2]);}
 function palOf(r){const f=frOf(r);return((f&&f.pal)||r.pal||[]).filter(c=>/^#[0-9a-f]{6}$/i.test(c));}
 const safeSource=u=>{try{const x=new URL(u);return ['http:','https:'].includes(x.protocol)?x.href:'';}catch{return '';}};
+const workOfficialLink=w=>{const u=safeSource(w?.official_page);return u?'<a data-work-official-page target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">作品官方页（作品资料）</a><span class="muted small"> · 单图出处及许可待核</span>':'';};
 function sourceLinks(r){return [[r.source_url,'查看来源图片'],[r.source_page,'作品画廊']].filter(([u])=>safeSource(u)).map(([u,label])=>`<a data-source-link target="_blank" rel="noopener noreferrer" href="${esc(safeSource(u))}">${label}</a>`).join('');}
 function sourceVisual(r){return `<div class="source-ref"><div class="sr-kicker">来源静帧分析</div><div class="sr-links">${sourceLinks(r)||'<span class="muted">来源待核</span>'}</div><div class="sr-meta">${esc(r.frame_id||'待核')}</div></div>`;}
 /* ---------- 示意图 ---------- */
@@ -1032,7 +1033,7 @@ async function openDetail(id){let r=BYID.get(id);if(!r){const rw=resolveWorkFrom
  <tr><th>年份 / 类型</th><td>${esc(w.y||'年份待核')} · ${tags('type',w.type)}${tags('kinds',w.kinds)}${w.genre?'<span class="muted small"> '+esc(w.genre)+'</span>':''}</td></tr><tr><th>地区</th><td>${tags('region',w.region)}</td></tr>
  <tr><th>导演</th><td>${esc(w.dir)}</td></tr><tr><th>摄影指导</th><td>${esc(w.dp||'待核')}</td></tr>${w.pd?`<tr><th>美术</th><td>${esc(w.pd)}</td></tr>`:''}
  <tr><th>画幅 / 格式</th><td>${tags('ar',w.ar)}${tags('format',w.format)}</td></tr><tr><th>摄影机</th><td>${tags('cam',w.cam)}${camExtra}</td></tr><tr><th>镜头组</th><td>${tags('lensb',w.lensb)}${opticChips}${lensExtra}</td></tr>
- <tr><th>资料依据</th><td class="small">${esc(w.src||'公开幕后资料（待核）')}</td></tr><tr><th>全片视觉</th><td>${esc(filmCardSummary(w,'',filmGroupPhotoEntries(w)[0]))}</td></tr></table>
+ <tr><th>资料依据</th><td class="small">${esc(w.src||'公开幕后资料（待核）')}${workOfficialLink(w)?'<br>'+workOfficialLink(w):''}</td></tr><tr><th>全片视觉</th><td>${esc(filmCardSummary(w,'',filmGroupPhotoEntries(w)[0]))}</td></tr></table>
  ${same.length?`<h3>同片其他镜头</h3><div class="strip">${same.map(x=>`<div class="mini${visualHasImage(x)?' opens-image':''}" data-open="${x.id}" title="${esc(x.sc)}">${visual(x,300)}</div>`).join('')}</div>`:''}
  <h3>相似镜头（其他作品）</h3><div class="strip">${sim.map(x=>`<div class="mini${visualHasImage(x)?' opens-image':''}" data-open="${x.id}" title="${esc(x.W.t+'：'+x.sc)}">${visual(x,300)}</div>`).join('')}</div></div></div>`;
  const d=$('detail');d.querySelectorAll('.mini[data-open]').forEach(e=>e.onclick=()=>openDetail(e.dataset.open));
@@ -2081,7 +2082,7 @@ $('retryLoad').onclick=()=>location.reload();
  await summaryReady;await liveShots;sourceSummary=window.FILM_SOURCE_SUMMARY;if(sourceSummary){if(sourceSummary.version)SOURCE_VERSION=sourceSummary.version;$('sourceStats').hidden=false;$('sourceStats').innerHTML=`<b>${sourceSummary.catalogue_works.toLocaleString()}</b> 部作品目录 · <b>${sourceSummary.frame_references.toLocaleString()}</b> 条有来源画面参考${sourceSummary.prompt_records?` · <b>${sourceSummary.prompt_records.toLocaleString()}</b> 条镜头提示词（${sourceSummary.prompt_works.toLocaleString()} 部）`:""}${sourceSummary.award_works?` · <b>${sourceSummary.award_works.toLocaleString()}</b> 部获奖 · <b>${sourceSummary.classic_works.toLocaleString()}</b> 部经典榜单`:''} · <a href="sources.html">逐片镜头提示词与来源 →</a>`;}
  saveDecks();saveCmp();readShared();refreshLoaded(sourceSummary,visualLoadFailed);
  $('loadStatus').textContent=' · 正在载入全库作品目录与自动图集…';
- if(!await loadScript(DATA_DIR+'/vmanifest.js?v=64c84c3f93919a40',true))visualLoadFailed=true;
+ if(!await loadScript(DATA_DIR+'/vmanifest.js?v=2a3eadeeca870caa',true))visualLoadFailed=true;
  const visualManifest=window.FILM_VISUAL_MANIFEST;
  if(visualManifest){VISUAL_MANIFEST=Array.isArray(visualManifest)?visualManifest:visualManifest.shards||visualManifest.manifest||[];VISUAL_VERSION=visualManifest.version||sourceSummary?.version||'';
   const workShard=VISUAL_MANIFEST.find(x=>x.era==='__visual_works__');
