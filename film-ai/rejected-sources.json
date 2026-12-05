@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T09:16:23.255941+08:00",
+  "updated_at": "2026-12-05T10:29:47.711708+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10061,6 +10061,20 @@
       "sha256": "32a5793a31efc80c0b509acb0ce18219e577e8eccd3fcf731abd063d071fc064",
       "reason": "海边堡垒空景与巴黎海关查获七吨大麻、记者调查国营贩毒的主线无明显关联。",
       "evidence": "第79批30部60张逐片审计；固定 Git 原图与官方片目"
+    },
+    {
+      "wid": "citizen-kane-1941",
+      "src": "film-ai/representatives-20261130-b44/citizen-kane-1941.jpg",
+      "sha256": "554c5bafa9480f2645ddac41f0a67ffa305e7545108de70820f523e6c4b41888",
+      "reason": "旧 AI 主图是雪景静物，没有可辨人物和具体剧情动作；以五张已审 GPT Image 原创概念图替换，不指称旧图属于其他影片。",
+      "evidence": "固定 Git blob cd257dff2059080e963de94a44ee40c65b730254 与原字节 SHA-256；AFI 1941《Citizen Kane》黑白制式及剧情"
+    },
+    {
+      "wid": "citizen-kane-1941",
+      "src": "film-ai/decks/film-citizen-kane-1941.webp",
+      "sha256": "2cd7e80a963bc5e515fad6d0a5befc615c72068ff4ac381fee3e0aefcf0ffd7a",
+      "reason": "旧 Deck 封面虽与童年监护决定场次相符，但和新第一张同场语义近似，不能当作第六个独立场景；旧图生成模型亦未核定，撤下旧入口。",
+      "evidence": "固定 Git blob 3e6d24f141c68b6f19f2066d7e41a9af5b960ddf 与原字节 SHA-256；原图目视及 AFI 1941《Citizen Kane》剧情"
     }
   ]
 }
