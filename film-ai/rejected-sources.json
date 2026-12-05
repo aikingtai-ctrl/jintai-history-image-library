@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T10:29:47.711708+08:00",
+  "updated_at": "2026-12-05T11:35:16.612746+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10075,6 +10075,34 @@
       "sha256": "2cd7e80a963bc5e515fad6d0a5befc615c72068ff4ac381fee3e0aefcf0ffd7a",
       "reason": "旧 Deck 封面虽与童年监护决定场次相符，但和新第一张同场语义近似，不能当作第六个独立场景；旧图生成模型亦未核定，撤下旧入口。",
       "evidence": "固定 Git blob 3e6d24f141c68b6f19f2066d7e41a9af5b960ddf 与原字节 SHA-256；原图目视及 AFI 1941《Citizen Kane》剧情"
+    },
+    {
+      "wid": "in-the-mood-for-love-2000",
+      "src": "film-ai/representatives-20261130-b42/in-the-mood-for-love-2000.jpg",
+      "sha256": "71c9717954747742cf6836dabc68188c735f10c662845d7140ffc9bf795b2e7e",
+      "reason": "旧主图为独立走廊静物，未列入五张已验收画面；列表主图统一使用新第一张。",
+      "evidence": "固定 Git blob eb047bbb0e3bd3fb504a35cb61b2c6d6a9d10fce 与原字节 SHA-256；2026-11-27 五张 GPT Image 替换决策和原图目视"
+    },
+    {
+      "wid": "in-the-mood-for-love-2000",
+      "src": "film-ai/shots/YS-20261103-CW112-in-the-mood-for-love-2000-105.webp",
+      "sha256": "ac50de1cd945c141c8fcdbfc726fda69f477a6f60c3b0f75cb0009fa439ae375",
+      "reason": "旧镜头图属于已撤下的近似走廊候选，不能作为第六张独立画面。",
+      "evidence": "固定 Git blob 9bff9a78988a2c8d5ec3bac55e3ae767eaaaa097 与原字节 SHA-256；2026-11-27 五张 GPT Image 替换决策和原图目视"
+    },
+    {
+      "wid": "in-the-mood-for-love-2000",
+      "src": "film-ai/decks/film-in-the-mood-for-love-2000.webp",
+      "sha256": "4fbaf414b053ef9580b939c86c97e0c2f3f15cbee69e61c77821a002fd0907f9",
+      "reason": "旧封面和新第一张均为逼仄楼道里的两人场景，语义近似；作品封面统一使用新第一张。",
+      "evidence": "固定 Git blob e56c72f2a8bfca6634da376edd997c69380e9b54 与原字节 SHA-256；2026-11-27 五张 GPT Image 替换决策和原图目视"
+    },
+    {
+      "wid": "in-the-mood-for-love-2000",
+      "src": "film-ai/restored/in-the-mood-for-love-2000.jpg",
+      "sha256": "8389fba0ca4e0c5e61776cf6b891ae95a5019ef3c4681ad719130004efcddd4e",
+      "reason": "旧恢复图属于此前已撤下的近似走廊候选，不再进入当前五图。",
+      "evidence": "固定 Git blob f4c6ae6feb82fe0074f154cda01f0581d01bb917 与原字节 SHA-256；2026-11-27 五张 GPT Image 替换决策和原图目视"
     }
   ]
 }
