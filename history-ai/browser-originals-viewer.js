@@ -20,21 +20,23 @@
     'gemini-originals-manifest.js'
   ];
   const MAPS = [
-    'JINTAI_BROWSER_IMAGES', 'JINTAI_GEMINI_IMAGES', 'JINTAI_THREE_IMAGES',
+    'JINTAI_QINHAN_IMAGES', 'JINTAI_BROWSER_IMAGES', 'JINTAI_GEMINI_IMAGES', 'JINTAI_THREE_IMAGES',
     'JINTAI_ARCH_GPT_IMAGES', 'JINTAI_ARCH_IMAGES',
     'JINTAI_PEOPLE_IMAGES', 'JINTAI_SHANHAIJING_GPT_IMAGES',
     'JINTAI_SOUTHERN_SONG_IMAGES', 'JINTAI_MINGUO_FOLK16_IMAGES',
-    'JINTAI_XIONGNU_IMAGES', 'JINTAI_SPECIAL_IMAGES',
+    'JINTAI_SPECIAL_IMAGES',
     'JINTAI_SHANHAIJING_IMAGES', 'JINTAI_MYTH_IMAGES',
     'JINTAI_PAGE26_IMAGES', 'JINTAI_PAGE25_IMAGES', 'JINTAI_PAGE24_IMAGES',
     'JINTAI_PAGE23_IMAGES', 'JINTAI_PAGE22_IMAGES',
     'JINTAI_PAGE21_IMAGES', 'JINTAI_PAGE20_IMAGES',
     'JINTAI_PAGE19_IMAGES', 'JINTAI_QING_IMAGES',
     'JINTAI_GPT_IMAGES', 'JINTAI_YUANMING_IMAGES',
-    'JINTAI_SONG_IMAGES', 'JINTAI_GEMINI_IMAGES'
+    'JINTAI_SONG_IMAGES', 'JINTAI_XIONGNU_IMAGES', 'JINTAI_GEMINI_IMAGES'
   ];
   const DIR_RE = /^[A-Za-z0-9_-]+$/;
   const PNG_RE = /^[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*\.png$/i;
+  const qinhanBase = 'https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/history-ai/qinhan/';
+  const qinhanRelease = 'https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/';
   const style = document.createElement('style');
   style.textContent = `
     .jt-original-preview{display:block;max-width:100%;max-height:280px;object-fit:contain;border-radius:7px;background:#f7f5f0}
@@ -81,6 +83,15 @@
     return (trustedPngUrl && /\.png(?:[?#]|$)/i.test(info.original || '')) ||
       (DIR_RE.test(info.original_dir || '') && PNG_RE.test(info.filename || ''));
   }
+  function validQinhanOriginalInfo(id, info) {
+    if (!info || !/^[A-Z0-9-]+$/.test(id) || !/^[a-f0-9]{64}$/i.test(info.sha256 || '')) return false;
+    const filename = id + '.png';
+    const releasePath = info.original?.startsWith(qinhanRelease) ? info.original.slice(qinhanRelease.length) : '';
+    const trustedOriginal = info.original === qinhanBase + filename ||
+      (/^qinhan-originals-\d{4}\/[A-Z0-9-]+\.png$/.test(releasePath) && releasePath.endsWith('/' + filename));
+    return info.filename === filename &&
+      info.preview === qinhanBase + id + '-' + info.sha256.slice(0, 12) + '.jpg' && trustedOriginal;
+  }
   function originalInfo(id) {
     if (isMetadataHeld(id)) return null;
     const selectedSha = window.JINTAI_GPT_2000_SELECTED_EXTERNAL_SHA?.[id];
@@ -99,7 +110,9 @@
       return null;
     }
     for (const name of MAPS) {
+      if (name === 'JINTAI_XIONGNU_IMAGES' && window.JINTAI_XIONGNU_VISUAL_ACCEPTED !== true) continue;
       const info = window[name]?.[id];
+      if (name === 'JINTAI_QINHAN_IMAGES') { if (validQinhanOriginalInfo(id, info)) return info; continue; }
       if (validOriginalPngInfo(info)) return info;
     }
     return null;
@@ -305,7 +318,41 @@
       document.head.appendChild(script);
     }
   }
-  DIRECT_FILES.forEach(loadManifest);
+  DIRECT_FILES.filter(file => file !== 'xiongnu-manifest.js' ||
+    window.JINTAI_XIONGNU_VISUAL_ACCEPTED === true).forEach(loadManifest);
+
+  // The homepage uses this live, validated Qinhan PNG map before older maps.
+  let qinhanLoading = false;
+  async function syncQinhanImages() {
+    if (qinhanLoading || document.hidden) return;
+    qinhanLoading = true;
+    try {
+      const response = await fetch(qinhanBase + 'manifest.json?t=' + Date.now(), {cache:'no-store'});
+      if (!response.ok) throw Error('Qinhan manifest unavailable');
+      const data = await response.json();
+      if (data.era !== '秦汉' || data.target !== 8693 || !data.images) throw Error('Invalid Qinhan manifest');
+      const images = Object.create(null);
+      for (const [id, info] of Object.entries(data.images)) {
+        if (!/^[A-Z0-9-]+$/.test(id) || !info.preview?.startsWith(qinhanBase) ||
+            !info.preview.endsWith('.jpg') ||
+            !(info.original?.startsWith(qinhanBase) || info.original?.startsWith(qinhanRelease)) ||
+            !info.original.endsWith('.png') || !validQinhanOriginalInfo(id, info)) continue;
+        images[id] = info;
+      }
+      if (Object.keys(images).length !== data.count) throw Error('Qinhan count mismatch');
+      const current = window.JINTAI_QINHAN_IMAGES || {};
+      if (Object.keys(current).length === data.count && Object.entries(images).every(([id, info]) =>
+        current[id]?.sha256 === info.sha256 && current[id]?.preview === info.preview && current[id]?.original === info.original)) return;
+      window.JINTAI_QINHAN_IMAGES = images;
+      render();
+      if (document.querySelector('#modal.open')) updateModal();
+    } catch (error) { console.warn('秦汉原图清单暂不可用', error); }
+    finally { qinhanLoading = false; }
+  }
+  syncQinhanImages();
+  setInterval(syncQinhanImages, 90000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) syncQinhanImages(); });
+
   fetch('https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/codex/song-originals-png-20261123/manifest.json', {cache:'no-store'})
     .then(r => { if (!r.ok) throw Error('Song manifest unavailable'); return r.json(); })
     .then(data => {
