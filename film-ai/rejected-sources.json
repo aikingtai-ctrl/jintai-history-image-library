@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T04:43:11.585863+08:00",
+  "updated_at": "2026-12-06T06:12:12.291131+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10271,6 +10271,27 @@
       "sha256": "083ac2eabed578b4a96a06acb6d549a9250212401d96c11d7e5ec94a81dd3cdf",
       "reason": "同片别名 ID 的旧图为女子与恐龙模型自拍，和影片无关，明确串片；归并后屏蔽。",
       "evidence": "柏林电影节《Kontinental '25》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q134280292",
+      "src": "film-ai/goal9438/src-wd-q134280292.jpg",
+      "sha256": "06c93c37f720deaee68ddd5b1af72cff01cc5cf897088f286d6d7a22e644e861",
+      "reason": "旧主图是美国荒漠公路，和官方 1938 年阿尔及尔剧情不符，明确串片；归并后屏蔽。",
+      "evidence": "高蒙和威尼斯电影节《局外人》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q134280292",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-the-stranger-2025-gpt.webp",
+      "sha256": "57e790ae4b4c316bbfa62a80e20508088e01464fa7bdc5254660b90bb11a78b1",
+      "reason": "旧黑白概念图题材接近，但原生 GPT 来源与使用权限无法核证；由五张可追溯原图替换。",
+      "evidence": "高蒙和威尼斯电影节《局外人》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "l-etranger-2025",
+      "src": "film-ai/shots/YS-20261030-CW60-l-etranger-2025-02.webp",
+      "sha256": "f642ece5c709a66b42787026924fcfeb83ced941a267ddfd49a9f11ef0b8ffba",
+      "reason": "别名旧图为黑白男子近景，题材接近但与原片及 GPT 生成来源、使用权限均无可核验证据；由五张可追溯原图替换。",
+      "evidence": "高蒙和威尼斯电影节《局外人》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
