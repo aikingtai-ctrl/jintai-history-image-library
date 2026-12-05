@@ -6372,7 +6372,7 @@ function historyDownloadUrl(url){return url+(url.includes('?')?'&':'?')+'downloa
       if(typeof render==='function'&&R.length)render();
     };
     /* qing-manifest-raw-fallback-20261204 */
-    s.onerror=()=>{const fallback=document.createElement('script');fallback.src='https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/history-ai/qing-manifest.js?t='+Date.now();fallback.onload=s.onload;document.head.appendChild(fallback);};
+    s.onerror=()=>{const fallback=document.createElement('script');fallback.src='history-ai/qing-manifest.js?t='+Date.now();fallback.onload=s.onload;fallback.onerror=()=>{const raw=document.createElement('script');raw.src='https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/history-ai/qing-manifest.js?t='+Date.now();raw.onload=s.onload;document.head.appendChild(raw);};document.head.appendChild(fallback);};
     document.head.appendChild(s);
   }).catch(()=>{});
 })();
@@ -6422,7 +6422,7 @@ function loadXiongnuImages(){
       for(const [file,rank] of [['southern-song-manifest.js',1],['southern-song-gpt-manifest.js',2]])
         loadOne(file,rank,base+'/jintai-history-image-library/history-ai/'+file+'?t='+Date.now());
     }
-    loadOne('southern-song-gpt-manifest.js',2,'https://aikingtai-ctrl.github.io/jintai-history-image-library/history-ai/southern-song-gpt-manifest.js?v=beb806c641ec1efbe2fdc74ce2012b7a146388041cac05a76efe329777385a4b',loadLive);
+    loadOne('southern-song-manifest.js',1,'https://aikingtai-ctrl.github.io/jintai-history-image-library/history-ai/southern-song-manifest.js?v=f0725ed7e63e8d7e566d8017443a898d414cdfc784539710ed758f8001f72fff',()=>loadOne('southern-song-gpt-manifest.js',2,'https://aikingtai-ctrl.github.io/jintai-history-image-library/history-ai/southern-song-gpt-manifest.js?v=beb806c641ec1efbe2fdc74ce2012b7a146388041cac05a76efe329777385a4b',loadLive));
     setTimeout(loadLive,5000);
   }).catch(()=>{});
 })();
