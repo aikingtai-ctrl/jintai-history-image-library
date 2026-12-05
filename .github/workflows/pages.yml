@@ -261,6 +261,11 @@ jobs:
                       or (rel.startswith("每日更新/每日成果/2026101") and low_name.endswith((".md", ".txt", ".json")))
                   ):
                       continue
+                  # Keep all daily index.html and current-month (202612+) pagination; omit older 202611 page_*.html (~38 MiB) from Pages artifact to keep _site safely under 950 MiB.
+                  if re.match(r"^每日更新/每日成果/202611\d{2}/.*/page_\d+\.html$", rel, re.I):
+                      continue
+              if top == "film-originals" and name in ("png-assets.json", "build.mjs"):
+                  continue
               if top == "(root)" and name.lower().endswith((".xlsx", ".zip", ".7z", ".bak")):
                   continue
               if top == "d1" and rel != "d1/compat_selected_2000_20261111.js" and rel not in d1_film_shards:
