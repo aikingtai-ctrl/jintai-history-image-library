@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T16:33:54.045883+08:00",
+  "updated_at": "2026-12-05T18:32:08.936349+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10173,6 +10173,20 @@
       "sha256": "17d912f9ca065fa025eb0fd97f517dd9a18c53a494e9da35fee35ebb96381958",
       "reason": "旧概念图把核心谈话对象画为少女，和片方明确的男生改造学校与男学生主线冲突。",
       "evidence": "Netflix Tudum 2025《Steve》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q130269576",
+      "src": "film-ai/src-wd-q130269576.jpg",
+      "sha256": "403f9d53aed177928e9b653bdde808857294406477cb5297f4a000df6f066082",
+      "reason": "旧主图是缺少人物与回归线索的泛用海岸高尔夫球场，不能独立代表本片。",
+      "evidence": "Netflix Tudum《Happy Gilmore 2》官方角色与剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q130269576",
+      "src": "film-ai/shots/YS-20261106F4-CL68-src-wd-q130269576-002.webp",
+      "sha256": "8020f50c704dd78c094c06f7d267b39410d3cf372dfa988f970c6167a83ca2fc",
+      "reason": "旧图让成年女儿在练习场打高尔夫，片方明确其目标是赴巴黎学芭蕾，故不再用于本片展示。",
+      "evidence": "Netflix Tudum《Happy Gilmore 2》官方角色与剧情、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
