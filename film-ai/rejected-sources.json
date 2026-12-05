@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T07:25:04.074850+08:00",
+  "updated_at": "2026-12-05T08:18:38.089853+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -9788,6 +9788,13 @@
       "sha256": "c0ca6745fd0c520f59383f64d8ef0cb1cc7dd98d478ca76ee5e001b0bae0cc1c",
       "reason": "旧图仅呈现写有 Thomas Greene 的包裹收件标签；AFI 片目主线为 Roger Thornhill 被误认为 George Kaplan，旧图缺乏可核实的本片关联。以五张已审 GPT Image 原创概念图替换。",
       "evidence": "固定 Git blob a19af9a0ddbf5c7a143808c02722e664c42bf848 与原字节 SHA-256；AFI 1959《North by Northwest》片目及剧情"
+    },
+    {
+      "wid": "casablanca-1942",
+      "src": "film-ai/decks/film-casablanca-1942.webp",
+      "sha256": "ac8d89e8e3fa0e8e0f194ae4f82115d962aa6f51c78ffa98e522f2094e939a43",
+      "reason": "旧图为无可辨人物或具体剧情动作的咖啡馆雨景，只能关联影片大致环境，不能充当已审的独立场次画面。以五张已审 GPT Image 原创概念图替换；不指称旧图属于其他影片。",
+      "evidence": "固定 Git blob 51eb0bf2cb94f9ed04160e34b3b98930582f70b8 与原字节 SHA-256；AFI 1942《Casablanca》黑白制式及剧情"
     }
   ]
 }
