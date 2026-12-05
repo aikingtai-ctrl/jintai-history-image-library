@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T15:07:22.811589+08:00",
+  "updated_at": "2026-12-05T16:33:54.045883+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10159,6 +10159,20 @@
       "sha256": "698711c54d3917fa8d31bbee75d8e3064e68c9d3569b70e8820f557abe8e888c",
       "reason": "旧神庙前持三叉戟概念与新第三张神庙场景语义近似，且旧图生成模型未核实。",
       "evidence": "Dwaraka Creations 官方片名公开视频、Disney+ 影片剧情、旧图目视与五张 GPT Image 逐张验收"
+    },
+    {
+      "wid": "src-wd-q124608269",
+      "src": "film-ai/src-wd-q124608269.jpg",
+      "sha256": "654733442272e3218cdb6a525cf812ecb23e3771e3ca71bbea437325f7630c2b",
+      "reason": "旧主图是泛用乡间建筑远景，未呈现改造学校男生、校长或关校危机。",
+      "evidence": "Netflix Tudum 2025《Steve》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q124608269",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q124608269.webp",
+      "sha256": "17d912f9ca065fa025eb0fd97f517dd9a18c53a494e9da35fee35ebb96381958",
+      "reason": "旧概念图把核心谈话对象画为少女，和片方明确的男生改造学校与男学生主线冲突。",
+      "evidence": "Netflix Tudum 2025《Steve》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
