@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T00:41:21.530343+08:00",
+  "updated_at": "2026-12-06T02:55:40.286760+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10236,6 +10236,20 @@
       "sha256": "1c9099fa1227fc5386af104c5ba1522e9fd3b9c944e5697bd20abce7af540178",
       "reason": "同片别名 ID 的旧男女对谈主图无可核片目身份、模型或授权，且会导致双卡；归并后退役。",
       "evidence": "戛纳《Un Poeta / A Poet》官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q129370495",
+      "src": "film-ai/goal9438/src-wd-q129370495.jpg",
+      "sha256": "e19b240e6ed529915bc8c69c5d234f74166effa0ac2da16b4c0aa1f08fb83b16",
+      "reason": "旧主图把片中拍摄的《冰雪女王》布景画成真实奇幻冰宫，与影片的 1970 年代片场故事不符。",
+      "evidence": "Sitges《The Ice Tower》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q129370495",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-the-ice-tower-2025-gpt.webp",
+      "sha256": "6b53fdb2da84179b1dc541ad823c211df251a731bf7c5d722b008c62b4ea9faf",
+      "reason": "旧片场概念的生成来源与使用许可未证；五张原生 GPT Image 上线后退役。",
+      "evidence": "Sitges《The Ice Tower》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
