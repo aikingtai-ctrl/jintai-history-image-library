@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T18:32:08.936349+08:00",
+  "updated_at": "2026-12-05T20:32:53.011960+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10187,6 +10187,20 @@
       "sha256": "8020f50c704dd78c094c06f7d267b39410d3cf372dfa988f970c6167a83ca2fc",
       "reason": "旧图让成年女儿在练习场打高尔夫，片方明确其目标是赴巴黎学芭蕾，故不再用于本片展示。",
       "evidence": "Netflix Tudum《Happy Gilmore 2》官方角色与剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q117336433",
+      "src": "film-ai/src-wd-q117336433.jpg",
+      "sha256": "86dbe3e5c5f33f871ce23de61fd03f4b9e4f5eb42b7ae805d7294fdfab311498",
+      "reason": "旧主图只有泛用山村远景，没有受伤森林生物或护送回家的片目线索，不再代表本片。",
+      "evidence": "A24《The Legend of Ochi》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q117336433",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-src-wd-q117336433.webp",
+      "sha256": "9436fa605091a3c184a42240430537aca699c8949dd1f48cefb964571f577342",
+      "reason": "旧概念把幼年 Ochi 画成白脸猫兔状，与片方可见的蓝脸生物形态冲突，已逐图拒收。",
+      "evidence": "A24《The Legend of Ochi》官方剧情、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
