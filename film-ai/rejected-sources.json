@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T11:35:16.612746+08:00",
+  "updated_at": "2026-12-05T13:02:43.159062+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10103,6 +10103,27 @@
       "sha256": "8389fba0ca4e0c5e61776cf6b891ae95a5019ef3c4681ad719130004efcddd4e",
       "reason": "旧恢复图属于此前已撤下的近似走廊候选，不再进入当前五图。",
       "evidence": "固定 Git blob f4c6ae6feb82fe0074f154cda01f0581d01bb917 与原字节 SHA-256；2026-11-27 五张 GPT Image 替换决策和原图目视"
+    },
+    {
+      "wid": "sabar-bonda-2025",
+      "src": "film-ai/shots/WORKCONCEPT-20261118-sabar-bonda-2025.webp",
+      "sha256": "e46548b7c7083399e7ad86034f865727f77874c5ab0bba80902906649aaa0f3e",
+      "reason": "旧主图和新山路放牧画面语义近似，避免出现第六张。",
+      "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
+    },
+    {
+      "wid": "sabar-bonda-2025",
+      "src": "film-ai/src-wd-q131716628.jpg",
+      "sha256": "cf2fafb4c60ab2f589663e07e6ce071b331951f6c6306d522272b2d45fb84b82",
+      "reason": "旧代表图为果园男女互动，偏离片方确认的两名男子主线。",
+      "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
+    },
+    {
+      "wid": "sabar-bonda-2025",
+      "src": "film-ai/shots/YS-20261103-CW112-src-wd-q131716628-002.webp",
+      "sha256": "f211aadfaa0b46946a5f3693cdaaed66930a2b8f031d2b898ffd467d82667311",
+      "reason": "旧山路放牧概念与新第三张语义近似，避免出现第六张。",
+      "evidence": "片方官网剧情、逐张GPT Image复核与同片双ID交叉核验"
     }
   ]
 }
