@@ -550,9 +550,9 @@ table.fp-mat tbody tr:hover td{color:#fff}
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=fe4a45dd47235c13"></script>
+<script src="film-ai/manifest.js?v=cf1d775de77b890c"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
-<script src="film-ai/shots-manifest.js?v=6ae61f9f85c09b95"></script>
+<script src="film-ai/shots-manifest.js?v=76ad056ae9576657"></script>
 <script src="film-ai/work-aliases.js?v=652386844b174231"></script>
 <script src="source-correction-film-asier.js?v=20261128-fb238a11"></script>
 <script src="source-correction-film-road.js?v=20261206-212567cf"></script>
@@ -980,6 +980,7 @@ function filmCardSummary(w,fallback,hero){
  if(w.wid==='src-wd-q132192625')summary='2025 年 Julia Ducournau 执导电影《Alpha》中，13 岁少女 Alpha 带着手臂上的纹身回到与单亲母亲同住的家，在虚构的疫情与社会恐惧之下，她的家庭关系被迫改变。本站展示 5 张不同的 GPT Image 原创概念画面，具体场景为想象创作，非原片帧或演员肖像。';
  if(w.wid==='src-wd-q119206814')summary='2025 年 James Hawes 执导电影《The Amateur / 復仇反擊戰》中，CIA 兰利总部地下室解码员 Charlie Heller 在妻子死于伦敦恐袭、上级拒绝追查后，凭借情报能力跨国追踪涉案者并躲避追捕。本站展示 5 张不同的 GPT Image 原创概念画面，具体场景为想象创作，非原片帧或演员肖像。';
  if(w.wid==='src-wd-q131360679')summary='2025 年 Dominik Moll 执导电影《Dossier 137 / 137號檔案》中，IGPN 女调查员 Stéphanie 追查黄背心示威中青年遭 LBD 击伤的责任，在证词、视频证据和警队内部压力之间寻找真相。本站展示 5 张不同的 GPT Image 原创概念画面，具体场景为想象创作，非原片帧或演员肖像。';
+ if(w.wid==='src-wd-q3702502')summary='1937 年列宁电影制片厂 Vladimir Petrov 执导的《Пётр Первый》第一部，从 1704 年纳尔瓦战事展开，以彼得一世的战争、军需、治国和家族冲突为题。本站展示 5 张不同的 GPT Image 原创黑白概念画面，造船、铸炮、军政议事等构图为剧情相关想象，非原片帧或演员肖像；与 1939 年第二部不合并。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
  return hero?.kind!=='原片截帧'&&hero?.kind!=='真实截帧'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()

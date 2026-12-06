@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T05:12:47.115131+08:00",
+  "updated_at": "2026-12-07T07:22:55.459914+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10530,6 +10530,20 @@
       "sha256": "79fe8e839532de5664cd44ea2d74f2308e07d99bd0b6bce2bef4dedc77573432",
       "reason": "旧工作图为巴黎雨夜女子独自看卷宗，人物身份与具体剧情关联未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "戛纳电影节《Dossier 137》(2025) 片目与官方 press kit、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q3702502",
+      "src": "film-ai/shots/YS-20261112B7-M46-src-wd-q3702502-001.webp",
+      "sha256": "28f8e94399a780bd47806af09a24faa956abb9aa212a7fd55d2a70f607110398",
+      "reason": "旧黑白造船画面与彼得一世题材相联，但生成模型、人物身份与原片帧身份未核；移出活跃路由，由有原生血缘的五张原创概念图替代。",
+      "evidence": "Lenfilm《Пётр Первый》1937 第一部片目与回顾、LOC 分部书目、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q3702502",
+      "src": "film-ai/shots/YS-20261112B7-M46-src-wd-q3702502-002.webp",
+      "sha256": "4e27881d80a66a56a22de6e0373f5d0eecade248fb0092811b9353b8ce1849e7",
+      "reason": "旧黑白议事画面与题材相联，但生成模型、人物身份与原片帧身份未核；移出活跃路由，由有原生血缘的五张原创概念图替代。",
+      "evidence": "Lenfilm《Пётр Первый》1937 第一部片目与回顾、LOC 分部书目、旧原图目视与五张 GPT Image 差异验收"
     }
   ]
 }
