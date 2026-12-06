@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T08:17:55.332152+08:00",
+  "updated_at": "2026-12-06T09:48:48.996939+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10334,6 +10334,20 @@
       "sha256": "c227bdaa5b11087f48f71858a46ff932df0795bae4f8fd30536ff49828c311d1",
       "reason": "旧海滨屋内整理物件概念图虽语义贴近，GPT 来源和使用许可未证；由五张可追溯原图替换。",
       "evidence": "戛纳《Ástin sem eftir er》正式片目和主创采访、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q137462305",
+      "src": "film-ai/goal9438/src-wd-q137462305.jpg",
+      "sha256": "366e2403c0a8c86cc340e6c216f0db87c21a4c373f56bc500e4412d29d5ab072",
+      "reason": "旧主图把片名误读成医院紧急出口，画面为医院走廊，与巴士公路叙事不符；退役。",
+      "evidence": "El Viaje Films 制片方、戈雅奖与 Rizoma 电影节片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q137462305",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-emergency-exit-2025-gpt.webp",
+      "sha256": "ed53f4d53db2278da6ba77423701b1400d0d4dfa3b4c39b934909eac249b1bc9",
+      "reason": "旧巴士概念图虽语义贴近，GPT 来源和使用许可未证；由五张可追溯原图替换。",
+      "evidence": "El Viaje Films 制片方、戈雅奖与 Rizoma 电影节片目、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
