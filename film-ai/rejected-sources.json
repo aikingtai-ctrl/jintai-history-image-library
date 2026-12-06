@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T11:08:29.123853+08:00",
+  "updated_at": "2026-12-06T13:00:32.924745+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10362,6 +10362,20 @@
       "sha256": "3278e9ad6cae1008a4bcb7954e87a9670fc80367faf3d14b2910803213538c42",
       "reason": "旧工地青年与年长同伴概念图虽语义贴近，GPT 来源和使用许可未证；由五张可追溯原图替换。",
       "evidence": "戛纳导演双周《Enzo》英法正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q124811245",
+      "src": "film-ai/goal9438/src-wd-q124811245.jpg",
+      "sha256": "5fe4182a0f4093a65d7bd90c48283a386aa6007f9876ecf5fe680436115d5e48",
+      "reason": "旧主图将人物名 Tornado 错译为气象龙卷风，完全偏离日本女子与父亲在 1790 年代英国的木偶戏、逃亡与复仇故事；退役。",
+      "evidence": "Screen Scotland《Tornado》正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q124811245",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-tornado-2025-gpt.webp",
+      "sha256": "dbd667367373e09665880c4236adcb7b4a798695cf2f66b9f46538b89b4ef8dc",
+      "reason": "旧木偶戏工作图虽有剧情锚点，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "Screen Scotland《Tornado》正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
