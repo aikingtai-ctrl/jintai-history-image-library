@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T09:48:48.996939+08:00",
+  "updated_at": "2026-12-06T11:08:29.123853+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10348,6 +10348,20 @@
       "sha256": "ed53f4d53db2278da6ba77423701b1400d0d4dfa3b4c39b934909eac249b1bc9",
       "reason": "旧巴士概念图虽语义贴近，GPT 来源和使用许可未证；由五张可追溯原图替换。",
       "evidence": "El Viaje Films 制片方、戈雅奖与 Rizoma 电影节片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q133875560",
+      "src": "film-ai/goal9438/src-wd-q133875560.jpg",
+      "sha256": "c652c4941b6a3151f9b6342e81fe75050d5a60ed0f94ef74eba050bd9ca67c77",
+      "reason": "旧海岸日落书信/行囊主图没有 Enzo、砌砖学徒或家庭与 Vlad 主线锚点，不能作为该片代表图；退役。",
+      "evidence": "戛纳导演双周《Enzo》英法正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q133875560",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-enzo-2025-gpt.webp",
+      "sha256": "3278e9ad6cae1008a4bcb7954e87a9670fc80367faf3d14b2910803213538c42",
+      "reason": "旧工地青年与年长同伴概念图虽语义贴近，GPT 来源和使用许可未证；由五张可追溯原图替换。",
+      "evidence": "戛纳导演双周《Enzo》英法正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
