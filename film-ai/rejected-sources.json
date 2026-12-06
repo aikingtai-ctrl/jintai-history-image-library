@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T16:07:35.478106+08:00",
+  "updated_at": "2026-12-06T17:17:57.452499+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10404,6 +10404,20 @@
       "sha256": "41eac05eaa219f9b51a9a1bb88efdc1bb9842a6b885c450c08885a98dc9a3b53",
       "reason": "旧相机与玻璃底片工作图虽贴近摄影主题，但生成来源和使用许可未证；由五张可追溯的 GPT Image 原图替换。",
       "evidence": "戛纳电影节《La Venue de l'avenir》正式片目与导演访谈、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q125020375",
+      "src": "film-ai/goal9438/src-wd-q125020375.jpg",
+      "sha256": "1604f9ad1fda651b48815973c0001c43d66a7fce19ee03e56546c7f8decfad76",
+      "reason": "旧主图画成未来科幻废土、装甲残骸和环形巨构，与片方战后拆屋装车、公路追逐的剧情不符；退役。",
+      "evidence": "Sony Pictures《Sisu: Road to Revenge》正式剧情、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q125020375",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-sisu-road-to-revenge-2025-gpt.webp",
+      "sha256": "4141c116614e80c106ae387f91e3df3df2c61ae8875189bb57cb16cf2e5c2369",
+      "reason": "旧装车工作图虽贴合片方剧情，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "Sony Pictures《Sisu: Road to Revenge》正式剧情、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
