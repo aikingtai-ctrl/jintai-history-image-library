@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T20:15:18.685448+08:00",
+  "updated_at": "2026-12-06T21:08:44.774211+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10439,6 +10439,20 @@
       "sha256": "03d2fd6c468a2505c041470587946dd0b53019811934c11be9077d511b01fed0",
       "reason": "1967 年台湾李行《路》的代表图实际为 Audrey Hepburn 与 Albert Finney 的《Two for the Road》剧照；隔离错配图，保留文件供审计。",
       "evidence": "金马奖第 6 届官方获奖页；Wikidata Q22100282→tt7176712；IMDb/EIDR tt0062407→Two for the Road；本轮原图目视与公网 SHA256 复核"
+    },
+    {
+      "wid": "src-wd-q5924145",
+      "src": "film-ai/goal9438/src-wd-q5924145.jpg",
+      "sha256": "3fcaeb1c6317e54fb051f37f22155810ea49d50c39993a9d3694186436d313e4",
+      "reason": "旧主图呈现代摩托车山路，缺少 1979 年 Paveh 调解任务和山城冲突的剧情锚点；片目错配，退役。",
+      "evidence": "iFilm 与 Apple TV《Che / چ》片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q5924145",
+      "src": "film-ai/quality-reviewed/src-wd-q5924145.png",
+      "sha256": "cf027d3b571a104984f405aa502c810561b6478f7c975bcf3c15d8389c6a8a30",
+      "reason": "旧山城战事工作图在语义上接近，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "iFilm 与 Apple TV《Che / چ》片目、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
