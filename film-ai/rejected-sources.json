@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T19:32:48.556536+08:00",
+  "updated_at": "2026-12-06T20:15:18.685448+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10432,6 +10432,13 @@
       "sha256": "46f3a5e22a8bb85cac9fc85edd8ace206dc62e8237eb6dab904e019a95a1774c",
       "reason": "旧工地隔栏谈判工作图虽贴近剧情，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "纽约电影节《The Fence / Le Cri des Gardes》正式片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-212567cf6648b055",
+      "src": "film-ai/src-212567cf6648b055.jpg",
+      "sha256": "03d2fd6c468a2505c041470587946dd0b53019811934c11be9077d511b01fed0",
+      "reason": "1967 年台湾李行《路》的代表图实际为 Audrey Hepburn 与 Albert Finney 的《Two for the Road》剧照；隔离错配图，保留文件供审计。",
+      "evidence": "金马奖第 6 届官方获奖页；Wikidata Q22100282→tt7176712；IMDb/EIDR tt0062407→Two for the Road；本轮原图目视与公网 SHA256 复核"
     }
   ]
 }
