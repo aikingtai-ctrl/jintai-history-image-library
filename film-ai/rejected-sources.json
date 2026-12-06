@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T00:35:53.211850+08:00",
+  "updated_at": "2026-12-07T01:37:47.543693+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10474,6 +10474,20 @@
       "sha256": "2d7600374bd92631283f8717e92fa6c6a379b0a9ecead1cec509005749fd212f",
       "reason": "代表 JPG 实为 Disney《Tomorrowland》乔治·克鲁尼农舍画面，错绑法国纪录片《Demain》；停止正式选路，旧 blob 留存审计。",
       "evidence": "固定 Git d4/p_src-wd-q21855700.js 三条 tt1964418 来源页与代表图目视；作品身份见 Unifrance https://www.unifrance.org/film/39638/demain"
+    },
+    {
+      "wid": "src-wd-q133282969",
+      "src": "film-ai/goal9438/src-wd-q133282969.jpg",
+      "sha256": "c4275458ee87aa47b2b5adc757591f00fc6e71340c740bec35de7372e194d7fc",
+      "reason": "旧主图仅有战时厨房、炖锅和餐盘，缺少被迫试食的女性与中毒恐惧；不再用作本片代表图。",
+      "evidence": "Palace Films 与 Filmitalia《The Tasters》片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q133282969",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-the-tasters-2025-gpt.webp",
+      "sha256": "faad511f66b2910176dc1f9a3a498b5c22d0eab357a0996ae1215c9dd3969495",
+      "reason": "旧四名女性同桌工作图语义契合试食，但生成来源与使用许可未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "Palace Films 与 Filmitalia《The Tasters》片目、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
