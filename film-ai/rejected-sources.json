@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T06:50:12.465150+08:00",
+  "updated_at": "2026-12-06T08:17:55.332152+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10320,6 +10320,20 @@
       "sha256": "40d9b116be2d1424d29733f10ff7ef9dc788aadd8fe4d6447c2635fc8c158d10",
       "reason": "别名旧准入图的镜面酒店走廊虽语义贴近，GPT 来源和使用许可未证；由可追溯五图替换。",
       "evidence": "柏林与 Tribeca 电影节本片官方片目、同片双 ID、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131750758",
+      "src": "film-ai/goal9438/src-wd-q131750758.jpg",
+      "sha256": "9901332bc58fe173d95768369b5c3ce534fbf260a6494c60ad438a4d8edc872e",
+      "reason": "旧主图仅为儿童画、戒指与雨窗，未呈现可核的 Anna、Magnus 与三孩分居日常；退役。",
+      "evidence": "戛纳《Ástin sem eftir er》正式片目和主创采访、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131750758",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-the-love-that-remains-2025-gpt.webp",
+      "sha256": "c227bdaa5b11087f48f71858a46ff932df0795bae4f8fd30536ff49828c311d1",
+      "reason": "旧海滨屋内整理物件概念图虽语义贴近，GPT 来源和使用许可未证；由五张可追溯原图替换。",
+      "evidence": "戛纳《Ástin sem eftir er》正式片目和主创采访、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
