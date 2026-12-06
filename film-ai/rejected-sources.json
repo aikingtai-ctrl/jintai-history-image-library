@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T03:35:11.175486+08:00",
+  "updated_at": "2026-12-07T05:12:47.115131+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10516,6 +10516,20 @@
       "sha256": "c833c134d75c6d76d47a1d7909a33a5ca9258075071f3e3099a67b43298eb872",
       "reason": "旧工作图为戴眼镜男子查看纸张和地图，人物与剧情关联未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "20th Century Studios《The Amateur》(2025) 正式片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131360679",
+      "src": "film-ai/goal9438/src-wd-q131360679.jpg",
+      "sha256": "f28e99425b1a4512e1ad2d9ef484f17b1d4292d41adb61ae95ea4c3519962c56",
+      "reason": "旧主图只有档案室桌面与编号137卷宗，缺少 IGPN 女调查员、示威伤情及调查过程；不再用作本片代表图。",
+      "evidence": "戛纳电影节《Dossier 137》(2025) 片目与官方 press kit、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q131360679",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-case-137-2025-gpt.webp",
+      "sha256": "79fe8e839532de5664cd44ea2d74f2308e07d99bd0b6bce2bef4dedc77573432",
+      "reason": "旧工作图为巴黎雨夜女子独自看卷宗，人物身份与具体剧情关联未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "戛纳电影节《Dossier 137》(2025) 片目与官方 press kit、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
