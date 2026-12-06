@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T02:48:56.782134+08:00",
+  "updated_at": "2026-12-07T03:35:11.175486+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10502,6 +10502,20 @@
       "sha256": "0a215bc39267cd6983d61b7fab285da9ccd2f892045b1f41250a93e1f7900feb",
       "reason": "旧工作图只有独坐厨房桌旁的成年女性，缺少少女及纹身情节，无法充分辨识本片；由五张可追溯 GPT Image 原图替换。",
       "evidence": "戛纳电影节与 Diaphana《Alpha》(2025) 片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q119206814",
+      "src": "film-ai/goal9438/src-wd-q119206814.jpg",
+      "sha256": "f4ba5593591f357ee6f8500e9cc607a5acf1cb3037bb63bd6a5c79c2dbed6913",
+      "reason": "旧主图只有雨夜港口枪箱、子弹与地图，缺少解码员 Charlie Heller、妻子遇害及智谋追踪的剧情锚点；不再用作本片代表图。",
+      "evidence": "20th Century Studios《The Amateur》(2025) 正式片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q119206814",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-the-amateur-2025-gpt.webp",
+      "sha256": "c833c134d75c6d76d47a1d7909a33a5ca9258075071f3e3099a67b43298eb872",
+      "reason": "旧工作图为戴眼镜男子查看纸张和地图，人物与剧情关联未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "20th Century Studios《The Amateur》(2025) 正式片目、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
