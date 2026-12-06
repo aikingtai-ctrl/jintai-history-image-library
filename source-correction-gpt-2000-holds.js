@@ -551,7 +551,7 @@
 
   accepted("HL-SHANG-CO-0009", "旧提示词把十九岁、旧伤、服饰和陶器写成已知事实，并要求双手捧器却又垂下。甲骨文“奚”“妾”等词与女性服役／奴隶身份的解释见研究，但社会身份的细分仍有争议，也不能据此还原某一人的相貌与服装；本图为 GPT Image 人物想象。", ["https://ccj.pku.edu.cn/article/info?id=271016642", "https://www.cssn.cn/lsx/lsx_zgs/202210/t20221021_5550929.shtml"]);
   accepted("HL-SHANG-CO-0011", "国家博物馆资料可证晚商甲骨契刻与贞人记录；旧题“史官”的职分、具体刻具和服饰缺少直接依据，旧提示词的持物与垂手也互相矛盾。首张 GPT Image 候选骨片像长方板而剔除；现图用宽扇形、骨嵴和一端关节示意牛肩胛骨，仍不冒充考古原件。", ["https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32392.shtml", "https://m.chnmuseum.cn/fw/zx_1010/gbxw/201911/t20191119_170999.shtml"]);
-  accepted("HL-SHANG-CO-0015", "国家博物馆甲骨文展说明殷墟卜辞记录疾患占卜与祈祷；旧“巫医”提示词附加骨匕、草药、羽冠和牙饰，并非可证的个体服饰或治疗法。本图改为疾患占卜想象，不把角色职业和具体医疗技术当作考古事实。", ["https://www.chnmuseum.cn/portals/0/web/zt/20191022jiagu/", "https://www.cssn.cn/skgz/bwyc/202208/t20220803_5458770.shtml"]);
+  accepted("HL-SHANG-CO-0015", "国家博物馆甲骨文展介绍甲骨的制作与贞人；贾海燕、王秦江的出土涉医文献研究指出，商周出土涉医材料多见疾病占卜、宁疾祭祷，商代疾病资料主要在殷墟甲骨占卜中。旧“巫医”提示词附加骨匕、草药、羽冠和牙饰，并非可证的个体服饰或治疗法。本图改为疾患占卜想象，不把角色职业和具体医疗技术当作考古事实。", ["https://www.chnmuseum.cn/portals/0/web/zt/20191022jiagu/", "https://www.cssn.cn/skgz/bwyc/202208/t20220803_5458770.shtml"]);
 
   const acceptedTitles=Object.freeze({
     'HT-E20261023-G001':'二里头3号基址M3绿松石龙形器与铜铃·发掘示意',
