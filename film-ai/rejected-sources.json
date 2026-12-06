@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T01:37:47.543693+08:00",
+  "updated_at": "2026-12-07T02:48:56.782134+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10488,6 +10488,20 @@
       "sha256": "faad511f66b2910176dc1f9a3a498b5c22d0eab357a0996ae1215c9dd3969495",
       "reason": "旧四名女性同桌工作图语义契合试食，但生成来源与使用许可未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "Palace Films 与 Filmitalia《The Tasters》片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q132192625",
+      "src": "film-ai/goal9438/src-wd-q132192625.jpg",
+      "sha256": "cfe36b5a2808e5be422e87c35648954ddb91746d830c411d9d92695b24d31f61",
+      "reason": "旧主图仅有萧瑟建筑外景与红色器物，缺少女孩 Alpha、母亲、纹身等剧情识别锚点；不再用作本片代表图。",
+      "evidence": "戛纳电影节与 Diaphana《Alpha》(2025) 片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q132192625",
+      "src": "film-ai/shots/WORKCONCEPT-20261125-alpha-2025-gpt.webp",
+      "sha256": "0a215bc39267cd6983d61b7fab285da9ccd2f892045b1f41250a93e1f7900feb",
+      "reason": "旧工作图只有独坐厨房桌旁的成年女性，缺少少女及纹身情节，无法充分辨识本片；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "戛纳电影节与 Diaphana《Alpha》(2025) 片目、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
