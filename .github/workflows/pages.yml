@@ -61,6 +61,10 @@ jobs:
 
           idx_html = git_bytes("show", "HEAD:index.html").decode("utf-8", errors="ignore")
           brw_html = git_bytes("show", "HEAD:browser.html").decode("utf-8", errors="ignore")
+          index_scripts = [src.split("?", 1)[0] for src in re.findall(r'<script src="([^"]+)"></script>', idx_html)]
+          for required in ("source-correction-film-asier.js", "source-correction-film-road.js",
+                           "source-correction-film-white-snake.js"):
+              assert index_scripts.count(required) == 1, f"Verified film source overlay missing or duplicated: {required}"
           def active_index_chunks(html):
               match = re.search(r"const IDX_CHUNKS\s*=\s*(\[[^\n]*\]);", html)
               assert match, "IDX_CHUNKS not found"
