@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T23:27:21.986679+08:00",
+  "updated_at": "2026-12-07T00:35:53.211850+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10467,6 +10467,13 @@
       "sha256": "9100d09285326bc89314d16bf1d8964842ad8b95afb86f3e5bd2638398d44797",
       "reason": "旧男子与神秘老人工作图有情节方向，但人物身份、生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "汉堡电影节《Das Leben der Wünsche》片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q21855700",
+      "src": "film-ai/src-wd-q21855700.jpg",
+      "sha256": "2d7600374bd92631283f8717e92fa6c6a379b0a9ecead1cec509005749fd212f",
+      "reason": "代表 JPG 实为 Disney《Tomorrowland》乔治·克鲁尼农舍画面，错绑法国纪录片《Demain》；停止正式选路，旧 blob 留存审计。",
+      "evidence": "固定 Git d4/p_src-wd-q21855700.js 三条 tt1964418 来源页与代表图目视；作品身份见 Unifrance https://www.unifrance.org/film/39638/demain"
     }
   ]
 }

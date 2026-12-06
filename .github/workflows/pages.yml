@@ -61,10 +61,25 @@ jobs:
 
           idx_html = git_bytes("show", "HEAD:index.html").decode("utf-8", errors="ignore")
           brw_html = git_bytes("show", "HEAD:browser.html").decode("utf-8", errors="ignore")
-          index_scripts = [src.split("?", 1)[0] for src in re.findall(r'<script src="([^"]+)"></script>', idx_html)]
-          for required in ("source-correction-film-asier.js", "source-correction-film-road.js",
-                           "source-correction-film-white-snake.js"):
-              assert index_scripts.count(required) == 1, f"Verified film source overlay missing or duplicated: {required}"
+          required_film_sources = ("source-correction-film-asier.js", "source-correction-film-road.js",
+                                   "source-correction-film-white-snake.js", "source-correction-film-sing-tomorrow-v1.js")
+          film_source_overlay = git_bytes("show", "HEAD:source-correction-film-sing-tomorrow-v1.js").decode("utf-8")
+          for required_hook in ("window.isJintaiFilmPromptQuarantined =", "window.filterJintaiFilmPrompts =",
+                                "window.filterJintaiFilmFrames ="):
+              assert required_hook in film_source_overlay, f"Film source overlay quarantine definition missing: {required_hook}"
+          for film_entry in ("index.html", "film.html", "影视参考图集.html", "影视来源目录.html"):
+              film_html = idx_html if film_entry == "index.html" else git_bytes("show", "HEAD:" + film_entry).decode("utf-8", errors="ignore")
+              film_scripts = [src.split("?", 1)[0] for src in re.findall(r'<script src="([^"]+)"></script>', film_html)]
+              for required in required_film_sources:
+                  assert film_scripts.count(required) == 1, f"{film_entry}: film source overlay missing or duplicated: {required}"
+              if film_entry in ("film.html", "影视参考图集.html"):
+                  assert film_scripts.count("source-correction-film-sisu-official-v1.js") == 1, f"{film_entry}: Sisu overlay missing or duplicated"
+                  assert "if(window.applyJintaiFilmWorkCorrection)works.forEach(window.applyJintaiFilmWorkCorrection)" in film_html, f"{film_entry}: work correction hook missing"
+                  assert "window.isJintaiFilmPromptQuarantined&&window.isJintaiFilmPromptQuarantined(r)" in film_html, f"{film_entry}: prompt quarantine hook missing"
+              if film_entry == "影视来源目录.html":
+                  assert "if(window.applyJintaiFilmCatalogueCorrection)WORKS.forEach(window.applyJintaiFilmCatalogueCorrection)" in film_html, "Catalogue correction hook missing"
+                  assert "window.filterJintaiFilmPrompts?window.filterJintaiFilmPrompts(id,visible):visible" in film_html, "Catalogue prompt filter hook missing"
+                  assert "window.filterJintaiFilmFrames?window.filterJintaiFilmFrames(id,records):records" in film_html, "Catalogue frame filter hook missing"
           def active_index_chunks(html):
               match = re.search(r"const IDX_CHUNKS\s*=\s*(\[[^\n]*\]);", html)
               assert match, "IDX_CHUNKS not found"
