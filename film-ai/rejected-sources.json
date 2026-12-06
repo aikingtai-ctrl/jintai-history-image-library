@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T13:00:32.924745+08:00",
+  "updated_at": "2026-12-06T14:13:51.358700+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10376,6 +10376,20 @@
       "sha256": "dbd667367373e09665880c4236adcb7b4a798695cf2f66b9f46538b89b4ef8dc",
       "reason": "旧木偶戏工作图虽有剧情锚点，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "Screen Scotland《Tornado》正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q127602909",
+      "src": "film-ai/goal9438/src-wd-q127602909.jpg",
+      "sha256": "6a7f1177d73d8b5b7368d78e60d8485b9a9cc99e759ab9a3b5619423aa74a5cd",
+      "reason": "旧主图为外星巨行星和荒漠卫星站，误将近未来巴黎的 AI 警务悬疑画成太空科幻；缺乏巴黎三区、ALMA 与调查主线；退役。",
+      "evidence": "威尼斯电影节及联合制片方《Chien 51》正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q127602909",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-dog-51-2025-gpt.webp",
+      "sha256": "553ea0fc30f5d6b4599961d01399bc8f09c844e08741c697711293bccdffb0f1",
+      "reason": "旧雨夜双警工作图虽可作都市警探构思，但缺乏三区或 ALMA 锚点且 GPT 来源和使用许可未证；退役。",
+      "evidence": "威尼斯电影节及联合制片方《Chien 51》正式片目、旧原图逐张目视及五张 GPT Image 差异验收"
     }
   ]
 }
