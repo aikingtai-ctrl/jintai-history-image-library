@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T21:08:44.774211+08:00",
+  "updated_at": "2026-12-06T23:27:21.986679+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10453,6 +10453,20 @@
       "sha256": "cf027d3b571a104984f405aa502c810561b6478f7c975bcf3c15d8389c6a8a30",
       "reason": "旧山城战事工作图在语义上接近，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "iFilm 与 Apple TV《Che / چ》片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q135285562",
+      "src": "film-ai/goal9438/src-wd-q135285562.jpg",
+      "sha256": "ba8761492a91e253f2898b9a4b72b9870a633db7d12d3e7dbd3ddb89ccfb9d27",
+      "reason": "旧主图只呈科隆夕照与许愿纸条瓶，按片名字面化，缺少 Felix 的家庭、失业、许愿及失控剧情锚点；退役。",
+      "evidence": "汉堡电影节《Das Leben der Wünsche》片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q135285562",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-the-life-of-wishes-2025-gpt.webp",
+      "sha256": "9100d09285326bc89314d16bf1d8964842ad8b95afb86f3e5bd2638398d44797",
+      "reason": "旧男子与神秘老人工作图有情节方向，但人物身份、生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "汉堡电影节《Das Leben der Wünsche》片目、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
