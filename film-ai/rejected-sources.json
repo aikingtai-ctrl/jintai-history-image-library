@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T17:17:57.452499+08:00",
+  "updated_at": "2026-12-06T19:32:48.556536+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10418,6 +10418,20 @@
       "sha256": "4141c116614e80c106ae387f91e3df3df2c61ae8875189bb57cb16cf2e5c2369",
       "reason": "旧装车工作图虽贴合片方剧情，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
       "evidence": "Sony Pictures《Sisu: Road to Revenge》正式剧情、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q132491956",
+      "src": "film-ai/goal9438/src-wd-q132491956.jpg",
+      "sha256": "7a6379c2e95e13595475447071e76ee63e7abbb5d55a16f6d244176aaa5871e6",
+      "reason": "旧主图只是海边围栏和日落，误将片名里的围栏字面化；没有西非工地、Albouny 索回兄弟遗体与工头隐情；退役。",
+      "evidence": "纽约电影节《The Fence / Le Cri des Gardes》正式片目、旧原图目视及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q132491956",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-the-fence-2025-gpt.webp",
+      "sha256": "46f3a5e22a8bb85cac9fc85edd8ace206dc62e8237eb6dab904e019a95a1774c",
+      "reason": "旧工地隔栏谈判工作图虽贴近剧情，但生成来源和使用许可未证；由五张可追溯 GPT Image 原图替换。",
+      "evidence": "纽约电影节《The Fence / Le Cri des Gardes》正式片目、旧原图目视及五张 GPT Image 差异验收"
     }
   ]
 }
