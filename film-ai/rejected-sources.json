@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T02:15:39+08:00",
+  "updated_at": "2026-12-08T03:18:40+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10754,6 +10754,13 @@
       "sha256": "a1ec1ae3381b166517372bf0a4f500cb6ee45b2abe3e587250213366b6796e9d",
       "reason": "代表 JPEG 是爵士俱乐部萨克斯手，与 Sony 官方《REC 2》隔离公寓恐怖片作品描述不符；旧 IMDb tt1319743 又是另一部电影。原图保留归档，禁止作为《REC 2》首图路由。",
       "evidence": "第22批 v608 公网完整 GET/解码与固定 Git 同字节回执；Sony Pictures《REC 2》官方作品页；IMDb 官方 suggestion 纠错；REC2_vs_SmokinAces2_待核代表图.jpg；REC2错源错图核证_v622.md"
+    },
+    {
+      "wid": "src-010a2b950d5278bb",
+      "src": "film-ai/src-010a2b950d5278bb.jpg",
+      "sha256": "edf78eb58b775392c2446ab5e52c6a88a524529912486db1056771fcd6bec675",
+      "reason": "《God Didn't Give Me a Week's Notice》是 Richard Dailey 关于 Margaret Holloway 的纪录短片；旧 IMDb tt0192897 实为 BBC《Film '72》。旧代表 JPEG 显示拆楼旁的胡须男子，缺少可验证的该纪录片单帧出处，已撤下活动首图并保留 Git 原字节待核。",
+      "evidence": "第23批 v635 公网 JPEG 完整 GET/解码与固定 Git 同字节回执；导演 Vimeo 原视频 oEmbed 标题/作者/简介；IMDb 自有 suggestion tt0192897；第23批God与Sizzle原页及目录核证_v645.json；src-010a2b950d5278bb_身份待核代表图.jpg"
     }
   ]
 }
