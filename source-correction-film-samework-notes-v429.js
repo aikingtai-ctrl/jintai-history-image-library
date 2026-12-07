@@ -8,8 +8,11 @@
     if(!target||record.verification===verification)return record;
     const [wid,topic]=target, film=config.get(wid);
     if(!film||record.source_url||record.frame_id)return record;
+    const sourceWid=record.source_work_id||record.work_id;
+    if(sourceWid&&sourceWid!==wid)return record;
     if(record.source_page&&record.source_page!==film.url)return record;
-    const tags=record.tags||{};
+    const tags=record.tags||{size:record.size,angle:record.angle,lens_type:record.lens_type,
+      dof:record.dof,move:record.move,light:record.light,comp:record.comp,time:record.time};
     const brief=[tags.size,tags.angle,tags.lens_type,tags.dof,
       ...(Array.isArray(tags.move)?tags.move:[]),...(Array.isArray(tags.light)?tags.light:[]),
       ...(Array.isArray(tags.comp)?tags.comp:[])].filter(Boolean).join('、');
@@ -28,6 +31,11 @@
     record.source_note='本条无单帧图像或时间码来源，仅为创作练习。Swiss Films 官方片页列《'+film.title+
       '》（2024）导演 '+film.director+'、摄影 '+film.dp+'：'+film.url+
       '。该片级资料不认证本条为原片镜头，不证明具体器材、拍法、图片首发或使用权；旧归因已撤。';
+    if(Object.prototype.hasOwnProperty.call(record,'sc')){
+      record.sc=record.scene;record.pl=record.place;record.wh=record.when;
+      record.note=record.analysis;record.pr=record.prompt;record.en=record.keywords_en;
+      record.search_text=[record.sc,record.note,record.pr,record.en,record.source_note].filter(Boolean).join(' ');
+    }
     record.verification=verification;
     return record;
   }
