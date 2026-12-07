@@ -54,3 +54,6 @@ window.FILM_AI_GENERATED_WIDS=Array.from(new Set([...(window.FILM_AI_GENERATED_W
 
 window.FILM_AI_IMAGES=Object.assign(window.FILM_AI_IMAGES||{}, {"src-wd-q160259":"film-ai/src-wd-q160259-20261207-concept.png","src-wd-q1810167":"film-ai/src-wd-q1810167-20261207-concept.png","src-wd-q1848742":"film-ai/src-wd-q1848742-20261207-concept.png","src-wd-q2336453":"film-ai/src-wd-q2336453-20261207-concept.png","src-wd-q3067606":"film-ai/src-wd-q3067606-20261207-concept.png"});
 window.FILM_AI_REFERENCE_LABELS=Object.assign(window.FILM_AI_REFERENCE_LABELS||{}, {"src-wd-q160259":"AI原创概念图（非原片帧）","src-wd-q1810167":"AI原创概念图（非原片帧）","src-wd-q1848742":"AI原创概念图（非原片帧）","src-wd-q2336453":"AI原创概念图（非原片帧）","src-wd-q3067606":"AI原创概念图（非原片帧）"});
+
+window.FILM_AI_IMAGES=Object.assign(window.FILM_AI_IMAGES||{}, {"src-wd-q3156595":"film-ai/src-wd-q3156595-20261207-concept.png","src-wd-q514531":"film-ai/src-wd-q514531-20261207-concept.png","src-wd-q542527":"film-ai/src-wd-q542527-20261207-concept.png","src-wd-q705893":"film-ai/src-wd-q705893-20261207-concept.png","src-wd-q919444":"film-ai/src-wd-q919444-20261207-concept.png"});
+window.FILM_AI_REFERENCE_LABELS=Object.assign(window.FILM_AI_REFERENCE_LABELS||{}, {"src-wd-q3156595":"AI原创概念图（非原片帧）","src-wd-q514531":"AI原创概念图（非原片帧）","src-wd-q542527":"AI原创概念图（非原片帧）","src-wd-q705893":"AI原创概念图（非原片帧）","src-wd-q919444":"AI原创概念图（非原片帧）"});
