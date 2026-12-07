@@ -550,9 +550,9 @@ table.fp-mat tbody tr:hover td{color:#fff}
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=84887f19b9896c4a"></script>
+<script src="film-ai/manifest.js?v=b466d6527200be07"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
-<script src="film-ai/shots-manifest.js?v=5fdf01f1e5589525"></script>
+<script src="film-ai/shots-manifest.js?v=dae0709b7e8ec88a"></script>
 <script src="film-ai/work-aliases.js?v=652386844b174231"></script>
 <script src="source-correction-film-asier.js?v=20261128-fb238a11"></script>
 <script src="source-correction-film-road.js?v=20261206-212567cf"></script>
@@ -988,6 +988,7 @@ function filmCardSummary(w,fallback,hero){
  if(w.wid==='src-wd-q116971304')summary='2025 年 Scott Derrickson 执导的《禁谷 / The Gorge》：两名特工分守保密深谷两侧的塔楼，隔空建立联系，并在谷中未知威胁显现后协作。本站展示 5 张不同的 GPT Image 原创概念画面；塔内布置、航拍地貌、望远镜、暴雨楼梯与谷底活动是剧情相关想象，非原片帧或演员肖像；不将雷达、紫光或瀑布当作片方已证情节。';
  if(w.wid==='src-1c0b1199d8cee968')summary='1989 年 James Cameron 编导的《深渊 / The Abyss》：海底钻井平台参与沉没核潜艇的搜救，遭遇进水危机与未知智慧体。本站展示 5 张不同的 GPT Image 原创概念画面，依次为海底平台、潜艇搜救、机舱抢修、水形来访和深沟独潜；具体机械造型、人物面孔、水体形状与海沟光源均是艺术想象，非原片帧、原片布景或演员肖像。';
  if(w.wid==='a-brighter-summer-day-1991')summary='杨德昌1991年执导的《牯岭街少年杀人事件 / A Brighter Summer Day》：1960年代初台北，少年小四游走于夜校、家庭、片厂、摇滚文化与帮派张力。本站展示5张不同的GPT Image原创概念画面；具体人物、建筑、道具、服装与机位为艺术想象，非原片帧、原片布景或演员肖像。';
+ if(w.wid==='kaili-blues-2015')summary='毕赣2015年执导的《路边野餐 / Kaili Blues》：贵州凯里雨中的小诊所里，医生陈升受年长女医生托付旧照片、衬衫与卡带，踏上寻找兄长遗弃孩子的旅途，途中经过时间感失序的小镇。本站展示5张不同的GPT Image原创概念画面；具体建筑、交通工具、人物、路线与机位为艺术想象，非原片帧、原片布景或演员肖像。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
  return hero?.kind!=='原片截帧'&&hero?.kind!=='真实截帧'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()

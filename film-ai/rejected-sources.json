@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T16:24:41.478768+08:00",
+  "updated_at": "2026-12-07T17:13:13.598827+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10621,6 +10621,20 @@
       "sha256": "6f2001490f2ba87e0b2da606bf62ee17e5ad91edce857c8826bcca1b54ca5043",
       "reason": "旧封面为少年持手电筒在暗光片厂，与旧 AI 主图语义和场景相近；原片帧、演员及图像来源未证。由新主图替代。",
       "evidence": "Criterion《A Brighter Summer Day》影片页与影评、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "kaili-blues-2015",
+      "src": "film-ai/representatives-20261130-b44/kaili-blues-2015.jpg",
+      "sha256": "f698b2d7538ae288508a1289375200aaf4ddc25115c6c7191269e7b5b4fda4d5",
+      "reason": "旧 AI 主图为灰雾山景前廊台两把空木椅，与贵州潮湿山地氛围相容但缺本片专属剧情标识；原片帧及图像来源未证。由可追溯的五张原创概念图替代。",
+      "evidence": "台北金马影展《Kaili Blues》片目、Grasshopper Film 发行方简介、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "kaili-blues-2015",
+      "src": "film-ai/decks/film-kaili-blues-2015.webp",
+      "sha256": "5bcd21d6862fd0f9c5434d1b52b9d3aaec5ad5be83f7cd71ad5bd6c782347611",
+      "reason": "旧封面为潮湿破旧诊所内两名医生分坐窗边，与片目情节相关，但原片帧、演员及图像来源未证。由五张新图的主图替代。",
+      "evidence": "台北金马影展《Kaili Blues》片目、Grasshopper Film 发行方简介、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
     }
   ]
 }
