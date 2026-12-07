@@ -856,7 +856,7 @@ async function updateWorkGalleryManifest(){
  if(location.protocol==='file:'){await loadScriptOnce('film-ai/work-galleries.js?v=20261126-five-distinct',8000);return;}
  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),8000);
  try{
-  const url=IS_GH_FILM?`https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/film-ai/work-galleries.js?v=${Date.now()}`:`film-ai/work-galleries.js?v=20261126-five-distinct`;
+  const url=IS_GH_FILM?new URL(`film-ai/work-galleries.js?v=${Date.now()}`,location.href).href:`film-ai/work-galleries.js?v=20261126-five-distinct`;
   const response=await fetch(url,{cache:'no-store',signal:ctl.signal});if(!response.ok)return;
   const body=await response.text(),match=/window\.FILM_WORK_GALLERIES\s*=\s*(\{[^\n]*?\})\s*;/.exec(body);if(!match)return;
   const gallery=JSON.parse(match[1]);if(gallery&&typeof gallery==='object'&&!Array.isArray(gallery)){for(const [wid,items] of Object.entries(gallery)){const safe=Array.isArray(items)?items.filter(x=>!isKnownBadFilmSource(typeof x==='string'?x:(x?.src||x?.path||''))):[];if(safe.length>1)gallery[wid]=safe;else delete gallery[wid];}window.FILM_WORK_GALLERIES=gallery;}
