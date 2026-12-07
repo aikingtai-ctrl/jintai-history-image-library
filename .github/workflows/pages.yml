@@ -63,7 +63,8 @@ jobs:
           brw_html = git_bytes("show", "HEAD:browser.html").decode("utf-8", errors="ignore")
           required_film_sources = ("source-correction-film-asier.js", "source-correction-film-road.js",
                                    "source-correction-film-white-snake.js", "source-correction-film-sing-tomorrow-v1.js",
-                                   "source-correction-film-samework-notes-v429.js")
+                                   "source-correction-film-samework-notes-v429.js",
+                                   "source-correction-film-house-bunny-notes-v446.js")
           film_source_overlay = git_bytes("show", "HEAD:source-correction-film-sing-tomorrow-v1.js").decode("utf-8")
           for required_hook in ("window.isJintaiFilmPromptQuarantined =", "window.filterJintaiFilmPrompts =",
                                 "window.filterJintaiFilmFrames ="):
