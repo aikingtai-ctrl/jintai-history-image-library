@@ -6718,10 +6718,11 @@ function openFilmCard(r){
   const safe=srcs.filter(x=>{try{return new URL(x.url).protocol==='https:';}catch{return false;}});
   const link=info.url||('film.html?wid='+encodeURIComponent(info.wid||''));
   const sources=safe.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.site||'片目身份来源')} ↗</a></li>`).join('');
+  const caution=r.source_caution||info.source_caution||'';
   $('dmeta').innerHTML=`<div class="dlg-meta"><span class="dlg-tag">影视参考</span><span class="dlg-tag">${esc(info.year||'')} · ${esc(info.region||'')}</span><span>#${esc(r.id)}</span></div>
     <h2>${esc(r.title)}</h2><p>${esc(r.brief||'')}</p>
     <p><a href="${esc(link)}" target="_blank" rel="noopener noreferrer">打开影视参考图集中的本片镜头与原页 ↗</a></p>
-    <p style="color:#63706a">片目身份来源：</p><ul>${sources}</ul>`;
+    <p style="color:#63706a">片目身份来源：</p><ul>${sources}</ul>${caution?`<p style="color:#63706a">来源核验：${esc(caution)}</p>`:''}`;
   $('dtabs').innerHTML='';
   $('dprompt').textContent='此卡是可检索的影片参考记录。镜头描述、画面来源和图片验收状态请在影片原页查看。';
   for(const id of ['copy','go','copyAll','dl'])$(id).hidden=true;
