@@ -269,6 +269,7 @@ header.top{background:var(--paper)}
 <script src="source-correction-film-batch24-official-v677.js?v=20261208-7"></script>
 <script src="source-correction-film-weak10-v692.js?v=20261208-10"></script>
 <script src="source-correction-film-batch25-seven-v694.js?v=20261208-9"></script>
+<script src="source-correction-film-batch26-v714.js?v=20261208-11"></script>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const p=new URL(u);return ['http:','https:'].includes(p.protocol)?p.href:'';}catch{return '';}};
@@ -453,7 +454,7 @@ function filter(keepPage){const words=$('q').value.toLowerCase().trim().split(/\
  const sort=$('sort').value;list.sort((a,b)=>sort==='frames'?(b.ref_count||0)-(a.ref_count||0):sort==='newest'?(Number(b.year)||0)-(Number(a.year)||0):sort==='oldest'?(Number(a.year)||9999)-(Number(b.year)||9999):sort==='prompts'?Number(promptCount(b)>0)-Number(promptCount(a)>0)||priorityRank(b)-priorityRank(a):priorityRank(b)-priorityRank(a));if(keepPage!==true)page=0;render();}
 function renderFrames(){const max=Math.max(1,Math.ceil(frames.length/FPS));fpage=Math.max(0,Math.min(fpage,max-1));syncPager(fpage,max,'f',p=>{fpage=p;renderFrames();});
  $('frames').innerHTML=frames.slice(fpage*FPS,(fpage+1)*FPS).map((f,i)=>`<article class="card frame"><div><b>来源画面 ${fpage*FPS+i+1}</b><p>${esc(f[1])}</p><small class="muted">${esc(f[0])}<br>标签待补 · 时间码待核</small></div><div>${link(f[2],'查看来源画面')}${link(f[3],'作品画廊')}</div></article>`).join('');}
-async function openFrames(id){if(CROSSFILM_WIDS.has(id))return;const w=WORKS.find(w=>w.id===id);if(!w)return;const token=++requestId;$('dtitle').textContent=w.title+'（'+w.year+'）';$('dinfo').textContent=`${w.ref_count} 条去重来源画面 · 原站图名不是场景分析`;$('dsource').innerHTML=w.sources.map(s=>link(s.url,s.site+' 作品资料')).join('');$('frames').textContent='正在载入…';$('detail').showModal();
+async function openFrames(id){if(CROSSFILM_WIDS.has(id))return;const w=WORKS.find(w=>w.id===id);if(!w)return;const token=++requestId;$('dtitle').textContent=w.title+'（'+w.year+'）';$('dinfo').textContent=`${w.ref_count} 条去重来源画面 · 原站图名不是场景分析`;$('dsource').innerHTML=w.sources.map(s=>link(s.url,s.site+' 作品资料')).join('')+(w.source_caution?'<p class="muted">来源核验：'+esc(w.source_caution)+'</p>':'');$('frames').textContent='正在载入…';$('detail').showModal();
  try{if(!cache.has(id)){const records=await loadD4Script(encodeURIComponent(id)+'.js?v='+encodeURIComponent(S.version||S.date),()=>{if(!Array.isArray(window.FILM_SOURCE_FRAMES))throw new Error('bad');return window.FILM_SOURCE_FRAMES;},'来源分片载入失败，请保留同名数据文件夹并重试。');cache.set(id,window.filterJintaiFilmFrames?window.filterJintaiFilmFrames(id,records):records);}
  if(token!==requestId)return;frames=cache.get(id);fpage=0;renderFrames();}catch(e){if(token===requestId)$('frames').textContent=e.message;}}
 const TAG_LABELS={size:'景别',angle:'角度',frame:'画面人物',lens_type:'视觉透视',dof:'景深',light:'灯光',ld:'光向',time:'时段',weather:'天气',ie:'内外景',loc:'场所',place:'地点',color:'色彩',comp:'构图',pos:'主体位置',emo:'情绪'};

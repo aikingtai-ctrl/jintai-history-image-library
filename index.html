@@ -662,6 +662,7 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
 <script src="source-correction-film-batch24-official-v677.js?v=20261208-7"></script>
 <script src="source-correction-film-weak10-v692.js?v=20261208-10"></script>
 <script src="source-correction-film-batch25-seven-v694.js?v=20261208-9"></script>
+<script src="source-correction-film-batch26-v714.js?v=20261208-11"></script>
 <script src="source-correction-met-g157.js?v=20261128-49560"></script>
 <script src="source-correction-met-g156.js?v=20261128-45862"></script>
 <script src="source-correction-met-g076.js?v=20261128-52010"></script>
@@ -6750,7 +6751,7 @@ async function openCard(r){
     ${histArchitectureAlternative(r.id)?`<p><button type="button" id="dHistArchAlt" title="打开这张卡片的另一版本原始文件">查看另一版本原图 ↗</button></p>`:''}
     ${histSouthernSongAlternative(r.id)?`<p><button type="button" id="dHistSongAlt" title="打开已验收的另一张南宋原始 PNG">查看南宋 ${histSouthernSongAlternativeKind(r.id)} 原图（另一版本） ↗</button></p>`:''}
     ${r.story?`<div style="color:#63706a;font-size:14pt;margin-bottom:4px">典籍/题材：${esc(r.story)}</div>`:''}
-    ${r.src?`<div style="color:#63706a;font-size:13.5pt;margin-bottom:4px">考证出处：${esc(r.src)}${r.hold?'（'+esc(r.hold)+'）':''}</div>`:''}
+    ${r.src?`<div style="color:#63706a;font-size:13.5pt;margin-bottom:4px">考证出处：${esc(r.src)}${r.hold?'（'+esc(r.hold)+'）':''}</div>`:''}${r.source_caution?`<div style="color:#63706a;font-size:12pt;margin-bottom:4px">来源核验：${esc(r.source_caution)}</div>`:''}
     <p style="color:#45534d;margin:6px 0 10px;line-height:1.6">${esc(r.brief||'')}</p>`;
   if($('dHistZoom')){
     $('dHistZoom').title=histOriginalLabel(r.id);
