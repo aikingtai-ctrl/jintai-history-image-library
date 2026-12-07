@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T10:53:56.797659+08:00",
+  "updated_at": "2026-12-07T14:35:07.326985+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10586,6 +10586,27 @@
       "sha256": "23441670d7b38847f05a046b8a20d8ed3a48f3072309dc484db82de9afbc3c33",
       "reason": "旧蓝灰雷达站、紫光谷底与瀑布图缺两名守卫和远距联系剧情锚点，雷达及紫光未获片方证实；原片帧与来源未证。移出 AI 主图路由，由五张可追溯原创概念图替代。",
       "evidence": "Apple TV Press《The Gorge》2025 影片页、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-1c0b1199d8cee968",
+      "src": "film-ai/quality-reviewed/src-1c0b1199d8cee968.png",
+      "sha256": "93d5d8326a2dc49be02b3f4a1798a9b7d74b3ecfabe4fbe48cc72a776b94d07e",
+      "reason": "旧海底站内多人望窗外蓝光，与旧封面在情境和构图上近似；原片帧、演员身份、生成来源未证。移出作品主图，由可追溯的外景概念主图替代。",
+      "evidence": "20th Century Studios《The Abyss》1989 影片页、AFI Catalog、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-1c0b1199d8cee968",
+      "src": "film-ai/decks/film-src-1c0b1199d8cee968.webp",
+      "sha256": "95f291a405102a9dae240b9126f01ade675e6f9a84b5c219bbf5d568b13a27bc",
+      "reason": "旧封面为深海站内四人望蓝色水柱，与旧作品主图语义和构图近似；原片帧、演员身份、生成来源未证。移出封面路由，由五张不同概念图的主图替代。",
+      "evidence": "20th Century Studios《The Abyss》1989 影片页、AFI Catalog、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-1c0b1199d8cee968",
+      "src": "film-ai/src-1c0b1199d8cee968.jpg",
+      "sha256": "4cf0f58c19d115f9b0d411792161139c92e1da4cc1cfca3f3b7673ac085b63dd",
+      "reason": "旧 AI 主图为东亚人陆上工业室内群像，无深海、潜水、平台或潜艇等本片识别信息，片目关联失配；具体来源作品未查明。移出活跃路由。",
+      "evidence": "20th Century Studios《The Abyss》1989 影片页、AFI Catalog、旧原图目视与五张 GPT Image 差异验收"
     }
   ]
 }
