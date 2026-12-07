@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T23:32:01+08:00",
+  "updated_at": "2026-12-08T00:25:15.654202+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10712,6 +10712,34 @@
       "sha256": "d3b57e3f20dfa8ea5ae51d03c73e340dce548e2e5ba2ed40e4cc9bba3a5b1d34",
       "reason": "现存代表 JPEG 图面标有“BRASIL 94”，与 Nike 1998 年《Airport》广告身份不符；旧 IMDb tt0133966 另属《Alptraum im Airport》。隔离误导图片，保留原文件和哈希供复核。",
       "evidence": "Nike 官方广告史；Wieden+Kennedy 官方 1998 广告说明；IMDb 官方 suggestion tt0133966；第20批 v545 公网完整 GET 与固定 Git 字节验收；旧图目视"
+    },
+    {
+      "wid": "spring-in-a-small-town-1948",
+      "src": "film-ai/representatives-20261130-b44/spring-in-a-small-town-1948.jpg",
+      "sha256": "8e638c7b89d40c94bbde0c693c2d49e10c01147b4a8596f9035eecddb66beed5",
+      "reason": "旧 AI 主图仅见残破城墙与藤篮，缺人物关系；与未路由源 PNG 同一画面导出，来源及1948原片帧身份未证。以五张可追溯原创概念图替代。",
+      "evidence": "中国电影资料馆《小城之春》1948官方馆藏片目、BFI原作片目、旧图与未路由导出原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "spring-in-a-small-town-1948",
+      "src": "film-ai/decks/film-spring-in-a-small-town-1948.webp",
+      "sha256": "7027149e1a4af3a6e9a7a3b8c907d5f14a503f1ba33402210d9812b0ad8e480e",
+      "reason": "旧封面为提篮女子走过城墙，与旧主图像素不同却重复城墙藤篮母题；不能凭黑白风格证明属于费穆1948原作而非2002重拍。替换为新概念主图。",
+      "evidence": "中国电影资料馆《小城之春》1948官方馆藏片目、BFI原作片目、旧图与未路由导出原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "spring-in-a-small-town-1948",
+      "src": "film-ai/representatives-20261130-b44/originals/spring-in-a-small-town-1948.png",
+      "sha256": "1730e648c2d4bdf89f665415d2842baa0960058b274c9339b01c74b165282051",
+      "reason": "未路由源 PNG 与旧 AI 主图为同一画面导出变体，pHash/dHash 0/0；封堵未来重复接入，不删除 Git 原资产。",
+      "evidence": "中国电影资料馆《小城之春》1948官方馆藏片目、BFI原作片目、旧图与未路由导出原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "spring-in-a-small-town-1948",
+      "src": "film-ai/restored/spring-in-a-small-town-1948.jpg",
+      "sha256": "9ba0cb9b9cc3f0ecf52dfef8b32a551992c62839ea360d5ff802510f9eb1d38d",
+      "reason": "未路由旧缩图再次使用提篮女子行走残墙的近似母题，原片版本与来源未证；封堵未来误接，不删除 Git 原资产。",
+      "evidence": "中国电影资料馆《小城之春》1948官方馆藏片目、BFI原作片目、旧图与未路由导出原字节目视、Git冻结账及五张GPT Image差异验收"
     }
   ]
 }
