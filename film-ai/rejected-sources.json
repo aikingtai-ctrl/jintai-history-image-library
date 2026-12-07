@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T03:18:40+08:00",
+  "updated_at": "2026-12-08T03:37:47.904600+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10761,6 +10761,34 @@
       "sha256": "edf78eb58b775392c2446ab5e52c6a88a524529912486db1056771fcd6bec675",
       "reason": "《God Didn't Give Me a Week's Notice》是 Richard Dailey 关于 Margaret Holloway 的纪录短片；旧 IMDb tt0192897 实为 BBC《Film '72》。旧代表 JPEG 显示拆楼旁的胡须男子，缺少可验证的该纪录片单帧出处，已撤下活动首图并保留 Git 原字节待核。",
       "evidence": "第23批 v635 公网 JPEG 完整 GET/解码与固定 Git 同字节回执；导演 Vimeo 原视频 oEmbed 标题/作者/简介；IMDb 自有 suggestion tt0192897；第23批God与Sizzle原页及目录核证_v645.json；src-010a2b950d5278bb_身份待核代表图.jpg"
+    },
+    {
+      "wid": "infernal-affairs-2002",
+      "src": "film-ai/representatives-20261130-b44/infernal-affairs-2002.jpg",
+      "sha256": "95bc32b036c136620ea6f6a5b002985f64e791f351e49b0e9147c5cd1198fac1",
+      "reason": "旧 AI 主图只有佛堂、佛像与香炉，没有可证影片人物或双卧底关系；与未路由原始 PNG 同画面导出。来源与原片帧身份未证，改用五景原创概念图。",
+      "evidence": "香港电影资料馆《无间道》2002片目、寰亚发行方片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "infernal-affairs-2002",
+      "src": "film-ai/decks/film-infernal-affairs-2002.webp",
+      "sha256": "cba70983f48a2421d41d23b8231e0bb44683fa6f1e4c0da4f2ff497190d033e5",
+      "reason": "旧封面再次采用佛堂、佛像、线香与黑帮仪式母题；与主图构图不同但语义近似，旧场次及来源未证。",
+      "evidence": "香港电影资料馆《无间道》2002片目、寰亚发行方片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "infernal-affairs-2002",
+      "src": "film-ai/representatives-20261130-b44/originals/infernal-affairs-2002.png",
+      "sha256": "c603d859d277d66f8e98825631892826f7cbd469a7e526034b8aa9ddcfb95da8",
+      "reason": "未路由原始 PNG 与旧 AI 主图 pHash/dHash 0/0，为同一画面导出变体；封堵未来重复接入，保留 Git 原资产。",
+      "evidence": "香港电影资料馆《无间道》2002片目、寰亚发行方片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "infernal-affairs-2002",
+      "src": "film-ai/restored/infernal-affairs-2002.jpg",
+      "sha256": "4d0d333941ae88ce2e405835a48d86ed096d7bbf9676561d876734557e0ef165",
+      "reason": "未路由旧缩图仍重复佛堂与礼仪队列母题，片目关联和来源未证；封堵未来误接，保留 Git 原资产。",
+      "evidence": "香港电影资料馆《无间道》2002片目、寰亚发行方片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收"
     }
   ]
 }
