@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T00:25:15.654202+08:00",
+  "updated_at": "2026-12-08T01:09:08+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10740,6 +10740,13 @@
       "sha256": "9ba0cb9b9cc3f0ecf52dfef8b32a551992c62839ea360d5ff802510f9eb1d38d",
       "reason": "未路由旧缩图再次使用提篮女子行走残墙的近似母题，原片版本与来源未证；封堵未来误接，不删除 Git 原资产。",
       "evidence": "中国电影资料馆《小城之春》1948官方馆藏片目、BFI原作片目、旧图与未路由导出原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "john-lewis-the-long-wait-2011",
+      "src": "film-ai/john-lewis-the-long-wait-2011.jpg",
+      "sha256": "6d6f2fd02a2c2a8b75b05cf05f679f1784a18cee5c788418be3784eb0729eec2",
+      "reason": "代表 JPEG 画面为 CATCH PHRASE 电视竞猜节目录影棚主持人，明显不属于 John Lewis 2011 年《The Long Wait》圣诞广告；旧 IMDb tt0329864 另属 2002–2003 年菲律宾同名剧集。隔离错图，保留归档原文件及摘要。",
+      "evidence": "John Lewis 品牌历年广告官方原页；IMDb 官方 suggestion tt0329864；第21批 v577 公网完整 GET/解码、固定 Git 同字节验收与本地目视图；JohnLewis错源错图核证_v589.md"
     }
   ]
 }
