@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T21:22:05.947154+08:00",
+  "updated_at": "2026-12-07T23:32:01+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10705,6 +10705,13 @@
       "sha256": "e6ca79f5f13c4b6679adf5ffc4cf3498bc6e061938c1a0b50634ed7e0d09ee9f",
       "reason": "未路由旧缩图再次使用拥挤船舱与江岸，和旧封面语义近似；来源未证，封堵未来误接，不删除 Git 原资产。",
       "evidence": "威尼斯电影节《Sanxia haoren》官方片目、发行方剧情介绍、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "nike-airport-1998",
+      "src": "film-ai/nike-airport-1998.jpg",
+      "sha256": "d3b57e3f20dfa8ea5ae51d03c73e340dce548e2e5ba2ed40e4cc9bba3a5b1d34",
+      "reason": "现存代表 JPEG 图面标有“BRASIL 94”，与 Nike 1998 年《Airport》广告身份不符；旧 IMDb tt0133966 另属《Alptraum im Airport》。隔离误导图片，保留原文件和哈希供复核。",
+      "evidence": "Nike 官方广告史；Wieden+Kennedy 官方 1998 广告说明；IMDb 官方 suggestion tt0133966；第20批 v545 公网完整 GET 与固定 Git 字节验收；旧图目视"
     }
   ]
 }
