@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T01:09:08+08:00",
+  "updated_at": "2026-12-08T02:15:39+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10747,6 +10747,13 @@
       "sha256": "6d6f2fd02a2c2a8b75b05cf05f679f1784a18cee5c788418be3784eb0729eec2",
       "reason": "代表 JPEG 画面为 CATCH PHRASE 电视竞猜节目录影棚主持人，明显不属于 John Lewis 2011 年《The Long Wait》圣诞广告；旧 IMDb tt0329864 另属 2002–2003 年菲律宾同名剧集。隔离错图，保留归档原文件及摘要。",
       "evidence": "John Lewis 品牌历年广告官方原页；IMDb 官方 suggestion tt0329864；第21批 v577 公网完整 GET/解码、固定 Git 同字节验收与本地目视图；JohnLewis错源错图核证_v589.md"
+    },
+    {
+      "wid": "src-0e3b742ee32ab984",
+      "src": "film-ai/src-0e3b742ee32ab984.jpg",
+      "sha256": "a1ec1ae3381b166517372bf0a4f500cb6ee45b2abe3e587250213366b6796e9d",
+      "reason": "代表 JPEG 是爵士俱乐部萨克斯手，与 Sony 官方《REC 2》隔离公寓恐怖片作品描述不符；旧 IMDb tt1319743 又是另一部电影。原图保留归档，禁止作为《REC 2》首图路由。",
+      "evidence": "第22批 v608 公网完整 GET/解码与固定 Git 同字节回执；Sony Pictures《REC 2》官方作品页；IMDb 官方 suggestion 纠错；REC2_vs_SmokinAces2_待核代表图.jpg；REC2错源错图核证_v622.md"
     }
   ]
 }
