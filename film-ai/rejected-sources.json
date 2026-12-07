@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T03:37:47.904600+08:00",
+  "updated_at": "2026-12-08T05:52:43.728303+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10789,6 +10789,34 @@
       "sha256": "4d0d333941ae88ce2e405835a48d86ed096d7bbf9676561d876734557e0ef165",
       "reason": "未路由旧缩图仍重复佛堂与礼仪队列母题，片目关联和来源未证；封堵未来误接，保留 Git 原资产。",
       "evidence": "香港电影资料馆《无间道》2002片目、寰亚发行方片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收"
+    },
+    {
+      "wid": "vertigo-1958",
+      "src": "film-ai/representatives-20261130-b44/vertigo-1958.jpg",
+      "sha256": "692ec106b23f613fdff9b6866231a669a8e5f49919eaacb4e7b235ab214a7521",
+      "reason": "旧 AI 主图为俯看木楼梯，与未路由原始 PNG 是同一画面导出；原片帧来源未证，改用五景原创概念图。",
+      "evidence": "AFI/BFI《Vertigo》1958片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "vertigo-1958",
+      "src": "film-ai/decks/film-vertigo-1958.webp",
+      "sha256": "0d3ced46eca1b6833f72aac0392ada6e985d1c0b80bfec6ed7ffd05fdfc0eda2",
+      "reason": "旧封面红色餐厅场景虽与片目情节相符，但原片帧来源和使用权未证；统一改用明示身份的五张 GPT Image 原创概念图，不判定其串片。",
+      "evidence": "AFI/BFI《Vertigo》1958片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "vertigo-1958",
+      "src": "film-ai/restored/vertigo-1958.jpg",
+      "sha256": "8c8e1b2cfcb531df995cefa2f3ee6284e2922260ab3508f58749aded6395d2ea",
+      "reason": "旧准入缩图为教堂木楼梯，与旧 AI 主图语义近似但非同构图；原片帧来源未证，统一改用原创概念图。",
+      "evidence": "AFI/BFI《Vertigo》1958片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "vertigo-1958",
+      "src": "film-ai/representatives-20261130-b44/originals/vertigo-1958.png",
+      "sha256": "45768bc294b7b8f2513f95061225a492d02ee9ca22a20d68190919eb452e991b",
+      "reason": "未路由原始 PNG 与旧 AI 主图 pHash/dHash 0/0，为同画面导出变体；封堵未来误接，保留 Git 原资产。",
+      "evidence": "AFI/BFI《Vertigo》1958片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
     }
   ]
 }
