@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T09:50:21.285698+08:00",
+  "updated_at": "2026-12-07T10:53:56.797659+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10572,6 +10572,20 @@
       "sha256": "399bf552418dfcc135dc1670d8a507e63615f4b5c1e3e1ed96e4e78e58f16e78",
       "reason": "旧红灯空车厢图缺窃贼与遥控对抗的剧情锚点，原片帧及来源未证；移出 AI 主图路由，由五张可追溯原创概念图替代。",
       "evidence": "Paramount《Locked》2025 片目、The Avenue 发行页、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q116971304",
+      "src": "film-ai/shots/WORKCONCEPT-20261126-the-gorge-2025-gpt.webp",
+      "sha256": "64df5f8d18f7661fb13ad588454c80b7a09038ae340a760f6b3afb8ff2da46b9",
+      "reason": "旧日落雾谷双塔两人挥手图与影片远距联系主题相符，但原片帧、演员身份及生成模型未证；文件名含 gpt 不足以证明模型。移出活跃路由，由五张可追溯原创概念图替代。",
+      "evidence": "Apple TV Press《The Gorge》2025 影片页、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q116971304",
+      "src": "film-ai/goal9438/src-wd-q116971304.jpg",
+      "sha256": "23441670d7b38847f05a046b8a20d8ed3a48f3072309dc484db82de9afbc3c33",
+      "reason": "旧蓝灰雷达站、紫光谷底与瀑布图缺两名守卫和远距联系剧情锚点，雷达及紫光未获片方证实；原片帧与来源未证。移出 AI 主图路由，由五张可追溯原创概念图替代。",
+      "evidence": "Apple TV Press《The Gorge》2025 影片页、旧原图目视与五张 GPT Image 差异验收"
     }
   ]
 }
