@@ -550,9 +550,9 @@ table.fp-mat tbody tr:hover td{color:#fff}
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=3dd49c709bf27216"></script>
+<script src="film-ai/manifest.js?v=2dede1397182b6f8"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
-<script src="film-ai/shots-manifest.js?v=fbdd7c3c6b3363f7"></script>
+<script src="film-ai/shots-manifest.js?v=7d3f21b585397069"></script>
 <script src="film-ai/work-aliases.js?v=652386844b174231"></script>
 <script src="source-correction-film-asier.js?v=20261128-fb238a11"></script>
 <script src="source-correction-film-road.js?v=20261206-212567cf"></script>
@@ -982,6 +982,7 @@ function filmCardSummary(w,fallback,hero){
  if(w.wid==='src-wd-q131360679')summary='2025 年 Dominik Moll 执导电影《Dossier 137 / 137號檔案》中，IGPN 女调查员 Stéphanie 追查黄背心示威中青年遭 LBD 击伤的责任，在证词、视频证据和警队内部压力之间寻找真相。本站展示 5 张不同的 GPT Image 原创概念画面，具体场景为想象创作，非原片帧或演员肖像。';
  if(w.wid==='src-wd-q3702502')summary='1937 年列宁电影制片厂 Vladimir Petrov 执导的《Пётр Первый》第一部，从 1704 年纳尔瓦战事展开，以彼得一世的战争、军需、治国和家族冲突为题。本站展示 5 张不同的 GPT Image 原创黑白概念画面，造船、铸炮、军政议事等构图为剧情相关想象，非原片帧或演员肖像；与 1939 年第二部不合并。';
  if(w.wid==='src-wd-q3651174')summary='1959 年格鲁吉亚电影制片厂黑白影片《დღე უკანასკნელი, დღე პირველი》，Siko Dolidze 执导。老邮差 Giorgi 退休，最后工作日带年轻继任者 Lamara 认识多年来服务的人们。本站展示 5 张不同的 GPT Image 原创黑白概念画面；庭院、钢工车间与教授书房等具体场景是想象构图，非原片帧或演员肖像；与其他同名影片不合并。';
+ if(w.wid==='src-wd-q124370375')summary='2025 年 David Yarovesky 执导的《Locked》：窃贼 Eddie Barrish 闯入豪华 SUV 后被困，车主 William 远程操控，车辆变成高速生存陷阱。本站展示 5 张不同的 GPT Image 原创概念画面；停车场、车主书房、雨路与街边求助的具体构图是剧情相关想象，非原片帧或演员肖像；与原作《4x4》不合并。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
  return hero?.kind!=='原片截帧'&&hero?.kind!=='真实截帧'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()
