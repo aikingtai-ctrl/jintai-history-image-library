@@ -550,9 +550,9 @@ table.fp-mat tbody tr:hover td{color:#fff}
  </div>
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
-<script src="film-ai/manifest.js?v=ca23544f3fdccf4e"></script>
+<script src="film-ai/manifest.js?v=b07efde5cf9c8b07"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
-<script src="film-ai/shots-manifest.js?v=094cf8ead73b544f"></script>
+<script src="film-ai/shots-manifest.js?v=3e400770ecb6c846"></script>
 <script src="film-ai/work-aliases.js?v=652386844b174231"></script>
 <script src="source-correction-film-asier.js?v=20261128-fb238a11"></script>
 <script src="source-correction-film-road.js?v=20261206-212567cf"></script>
@@ -992,6 +992,7 @@ function filmCardSummary(w,fallback,hero){
  if(w.wid==='a-brighter-summer-day-1991')summary='杨德昌1991年执导的《牯岭街少年杀人事件 / A Brighter Summer Day》：1960年代初台北，少年小四游走于夜校、家庭、片厂、摇滚文化与帮派张力。本站展示5张不同的GPT Image原创概念画面；具体人物、建筑、道具、服装与机位为艺术想象，非原片帧、原片布景或演员肖像。';
  if(w.wid==='kaili-blues-2015')summary='毕赣2015年执导的《路边野餐 / Kaili Blues》：贵州凯里雨中的小诊所里，医生陈升受年长女医生托付旧照片、衬衫与卡带，踏上寻找兄长遗弃孩子的旅途，途中经过时间感失序的小镇。本站展示5张不同的GPT Image原创概念画面；具体建筑、交通工具、人物、路线与机位为艺术想象，非原片帧、原片布景或演员肖像。';
  if(w.wid==='long-days-journey-into-night-2018')summary='毕赣2018年执导的《地球最后的夜晚 / Long Day’s Journey Into Night》：罗紘武回到贵州凯里寻找难以忘怀的万绮雯，追忆旧友；走入废弃影院戴上3D眼镜后，叙事转入梦境。本站展示5张不同的GPT Image原创概念画面，围绕雨后归来、旧友记忆、夜间寻人、影院入口和梦中飞行；具体场景、人物、动作与机位为艺术想象，非原片帧、原片布景或演员肖像。';
+ if(w.wid==='black-coal-thin-ice-2014')summary='刁亦男2014年执导的《白日焰火 / Black Coal, Thin Ice》：1999年北方小城发生命案，受伤离职的警员张自力转任工厂保安；五年后他与旧同事追查新案，线索通向干洗店职员吴志贞。本站展示5张不同的GPT Image原创概念画面，依次借煤场、值班室、干洗店、案卷会面与白昼焰火象征呈现；具体场所、人物、动作及焰火画面为艺术想象，非原片帧、原片布景或演员肖像。';
  if(w.wid==='as-tears-go-by-1988')summary=summary.replace(/《旺角卡門》[（(]1989[）)]/u,'《旺角卡門》（1988）');
  return hero?.kind!=='原片截帧'&&hero?.kind!=='真实截帧'
   ?summary.replace(/\s*[·｜|]\s*源帧[^·｜|]*$/u,'').trim()
