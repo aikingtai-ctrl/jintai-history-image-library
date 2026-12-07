@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T14:35:07.326985+08:00",
+  "updated_at": "2026-12-07T16:24:41.478768+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10607,6 +10607,20 @@
       "sha256": "4cf0f58c19d115f9b0d411792161139c92e1da4cc1cfca3f3b7673ac085b63dd",
       "reason": "旧 AI 主图为东亚人陆上工业室内群像，无深海、潜水、平台或潜艇等本片识别信息，片目关联失配；具体来源作品未查明。移出活跃路由。",
       "evidence": "20th Century Studios《The Abyss》1989 影片页、AFI Catalog、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "a-brighter-summer-day-1991",
+      "src": "film-ai/representatives-20261130-b44/a-brighter-summer-day-1991.jpg",
+      "sha256": "8de2aa63847001133663cae325dd872b86a0ccc964eef1077cecd872e746fa52",
+      "reason": "旧 AI 主图为暗光片厂与手电筒，情节关联成立，但与旧封面语义和场景相近；原片帧、演员及图像来源未证。由可追溯的五张不同原创概念图替代。",
+      "evidence": "Criterion《A Brighter Summer Day》影片页与影评、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "a-brighter-summer-day-1991",
+      "src": "film-ai/decks/film-a-brighter-summer-day-1991.webp",
+      "sha256": "6f2001490f2ba87e0b2da606bf62ee17e5ad91edce857c8826bcca1b54ca5043",
+      "reason": "旧封面为少年持手电筒在暗光片厂，与旧 AI 主图语义和场景相近；原片帧、演员及图像来源未证。由新主图替代。",
+      "evidence": "Criterion《A Brighter Summer Day》影片页与影评、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
     }
   ]
 }
