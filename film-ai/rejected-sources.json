@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T07:22:55.459914+08:00",
+  "updated_at": "2026-12-07T08:23:15.334848+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10544,6 +10544,20 @@
       "sha256": "4e27881d80a66a56a22de6e0373f5d0eecade248fb0092811b9353b8ce1849e7",
       "reason": "旧黑白议事画面与题材相联，但生成模型、人物身份与原片帧身份未核；移出活跃路由，由有原生血缘的五张原创概念图替代。",
       "evidence": "Lenfilm《Пётр Первый》1937 第一部片目与回顾、LOC 分部书目、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q3651174",
+      "src": "film-ai/shots/YS-20261112B7-M46-src-wd-q3651174-001.webp",
+      "sha256": "eecf507cf52672af719f31db7e7ea290537ee6b1dff69af76e4928f9108f0cde",
+      "reason": "旧坡街交接邮包图与影片职业传承主题相关，但原片帧、演员身份与生成来源未证；与另一旧图叙事近似，移出活跃路由并由可追溯的五张原创概念图替代。",
+      "evidence": "Georgian Cinema《დღე უკანასკნელი, დღე პირველი》1959 片目及角色表、旧原图目视与五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "src-wd-q3651174",
+      "src": "film-ai/shots/YS-20261112B7-M46-src-wd-q3651174-002.webp",
+      "sha256": "d4ed6bee786ee6f498f78b1705d706395e4663bca14560383de33dd5e0afabcb",
+      "reason": "旧邮局交接钥匙图与影片职业传承主题相关，但原片帧、演员身份与生成来源未证；与另一旧图叙事近似，移出活跃路由并由可追溯的五张原创概念图替代。",
+      "evidence": "Georgian Cinema《დღე უკანასკნელი, დღე პირველი》1959 片目及角色表、旧原图目视与五张 GPT Image 差异验收"
     }
   ]
 }
