@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T18:34:17.834419+08:00",
+  "updated_at": "2026-12-07T19:41:19.827174+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10649,6 +10649,34 @@
       "sha256": "3b346683d87ac1c94cef3770805e0c970c7bb11afc3c0d8826fe2dc7b9fa1f17",
       "reason": "旧封面为绿调漏雨旧屋、红门前绿裙女子与前景接水盆；与旧主图语义近似而非像素重复，未证为原片场景或演员肖像，替换为可追溯原创概念图。",
       "evidence": "戛纳电影节《Di Qiu Zui Hou De Ye Wan》片目及毕赣访谈、华策片方简介、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "black-coal-thin-ice-2014",
+      "src": "film-ai/representatives-20261130-b44/black-coal-thin-ice-2014.jpg",
+      "sha256": "84b19bfb8a19a6837cf63ebca00f64653fefa0c0fda439284a0790e6c060b4a1",
+      "reason": "旧 AI 主图为积雪公路隧道及摩托车，无本片专属剧情锚点；与旧封面语义近似但像素不同，图像来源及原片帧身份未证。以五张可追溯原创概念图替代。",
+      "evidence": "柏林电影节《Bai Ri Yan Huo》官方片目、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "black-coal-thin-ice-2014",
+      "src": "film-ai/decks/film-black-coal-thin-ice-2014.webp",
+      "sha256": "2986f08b6ddee2c606fd352ef462a8ec9e0ff5efac9a77444b4b8074841d4c10",
+      "reason": "旧封面重复雪夜隧道及摩托车母题，另有雪地蜷坐者；非旧主图像素重复，但具体场景、人物身份及来源未证，替换为新概念主图。",
+      "evidence": "柏林电影节《Bai Ri Yan Huo》官方片目、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "black-coal-thin-ice-2014",
+      "src": "film-ai/representatives-20261130-b44/originals/black-coal-thin-ice-2014.png",
+      "sha256": "158f7270b9a81bee54f3f26f98cf588e3eec3a80524a9e56e1024a84101c8f6c",
+      "reason": "未路由原始 PNG 与旧 AI 主图为同一视觉画面导出变体，pHash/dHash 0/0；封堵未来重复接入，不删除 Git 原资产。",
+      "evidence": "柏林电影节《Bai Ri Yan Huo》官方片目、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "black-coal-thin-ice-2014",
+      "src": "film-ai/restored/black-coal-thin-ice-2014.jpg",
+      "sha256": "d83c7c50598ef8f13279ef333e017822d0d3691ea3e9729a5a8ebb8e36504116",
+      "reason": "未路由旧缩图仍为雪夜隧道、摩托车与伏卧人物的近似母题，来源未证；封堵未来误接，不删除 Git 原资产。",
+      "evidence": "柏林电影节《Bai Ri Yan Huo》官方片目、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
     }
   ]
 }
