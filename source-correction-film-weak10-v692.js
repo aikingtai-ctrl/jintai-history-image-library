@@ -1,7 +1,7 @@
 /* Ten verified first-party work identities; cached image-frame provenance remains open. */
 (()=>{
   const rows=[
-    {wid:'little-women-1994',anchor:'https://en.wikipedia.org/wiki/Little_Women_(1994_film)',officials:[{site:'Sony Pictures《Little Women》1994 作品页',url:'https://www.sonypictures.com/movies/littlewomen1994'}],caution:'1994 版，不能与 Sony 的 2019 同名版混用'},
+    {wid:'little-women-1994',anchor:'https://www.imdb.com/title/tt0110367/mediaindex/',officials:[{site:'Sony Pictures《Little Women》1994 作品页',url:'https://www.sonypictures.com/movies/littlewomen1994'}],caution:'1994 版，不能与 Sony 的 2019 同名版混用'},
     {wid:'src-wd-q112054756',anchor:'https://en.wikipedia.org/wiki/Here_%282024_film%29',officials:[{site:'Sony Pictures《Here》2024 作品页',url:'https://www.sonypictures.com/movies/here'}]},
     {wid:'src-22930a8d1e3486cf',anchor:'https://en.wikipedia.org/wiki/The_Craft:_Legacy',officials:[{site:'Sony Pictures《The Craft: Legacy》2020 作品页',url:'https://www.sonypictures.com/movies/blumhousesthecraftlegacy'}],caution:'2020 续作，不能与 Sony 的 1996《The Craft》原作混用'},
     {wid:'src-2bc59642c996db8a',anchor:'https://en.wikipedia.org/wiki/Sleuth_(2007_film)',officials:[{site:'Sony Pictures《Sleuth》2007 作品页',url:'https://www.sonypictures.com/movies/sleuth'}],caution:'此处为 2007 版，不外推 1972 同名版'},
