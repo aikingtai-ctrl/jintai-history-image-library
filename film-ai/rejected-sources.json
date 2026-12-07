@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T17:13:13.598827+08:00",
+  "updated_at": "2026-12-07T18:34:17.834419+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10635,6 +10635,20 @@
       "sha256": "5bcd21d6862fd0f9c5434d1b52b9d3aaec5ad5be83f7cd71ad5bd6c782347611",
       "reason": "旧封面为潮湿破旧诊所内两名医生分坐窗边，与片目情节相关，但原片帧、演员及图像来源未证。由五张新图的主图替代。",
       "evidence": "台北金马影展《Kaili Blues》片目、Grasshopper Film 发行方简介、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "long-days-journey-into-night-2018",
+      "src": "film-ai/representatives-20261130-b44/long-days-journey-into-night-2018.jpg",
+      "sha256": "ad77e3061f2896e4476748a1cc2830653839fee992aa8187a4558a0a33fd3c95",
+      "reason": "旧 AI 主图为漏雨旧屋、蓝窗、空椅及接水盆；缺本片专属人物或事件锚点，与旧封面在场景和道具上语义近似，但原图哈希不同。原片帧及来源未证，替换为可追溯原创概念图。",
+      "evidence": "戛纳电影节《Di Qiu Zui Hou De Ye Wan》片目及毕赣访谈、华策片方简介、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "long-days-journey-into-night-2018",
+      "src": "film-ai/decks/film-long-days-journey-into-night-2018.webp",
+      "sha256": "3b346683d87ac1c94cef3770805e0c970c7bb11afc3c0d8826fe2dc7b9fa1f17",
+      "reason": "旧封面为绿调漏雨旧屋、红门前绿裙女子与前景接水盆；与旧主图语义近似而非像素重复，未证为原片场景或演员肖像，替换为可追溯原创概念图。",
+      "evidence": "戛纳电影节《Di Qiu Zui Hou De Ye Wan》片目及毕赣访谈、华策片方简介、旧原图目视、Git 原字节冻结账和五张 GPT Image 差异验收"
     }
   ]
 }
