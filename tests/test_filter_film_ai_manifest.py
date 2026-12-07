@@ -10,7 +10,10 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from filter_film_ai_manifest import filter_site_manifest, jpeg_dimensions, parse_manifest
+from filter_film_ai_manifest import (
+    GROOVE_WORK_IDS, GROOVE_WORK_IMAGE, GROOVE_WORK_LABEL,
+    filter_site_manifest, jpeg_dimensions, parse_manifest,
+)
 
 
 BASE_REVISION = "a" * 40
@@ -39,9 +42,10 @@ class FilmWorkCardJpegGateTests(unittest.TestCase):
                 '<script src="film-ai/manifest.js?v=source-pin"></script>\n', encoding="utf-8",
             )
 
-    def put_manifest(self, mapping: dict[str, str]) -> None:
+    def put_manifest(self, mapping: dict[str, str], labels: dict[str, str] | None = None) -> None:
         self.manifest.write_text(
             "window.FILM_AI_IMAGES=" + json.dumps(mapping, indent=2)
+            + ";\nwindow.FILM_AI_REFERENCE_LABELS=" + json.dumps(labels or {}, ensure_ascii=False)
             + ";\nwindow.FILM_AI_GENERATED_WIDS=[\"new\"];\n",
             encoding="utf-8",
         )
@@ -132,6 +136,27 @@ class FilmWorkCardJpegGateTests(unittest.TestCase):
         self.assertEqual(report["rejected_count"], 3)
         self.assertEqual({entry["reason"] for entry in report["rejected"]},
                          {"missing_staged_jpeg", "invalid_jpeg", "unverifiable_jpeg_reference"})
+
+    def test_only_labelled_swiss_work_page_image_survives_remote_jpeg_gate(self) -> None:
+        alias, canonical = sorted(GROOVE_WORK_IDS)
+        self.put_manifest({alias: GROOVE_WORK_IMAGE, canonical: GROOVE_WORK_IMAGE,
+                           "unrelated": GROOVE_WORK_IMAGE},
+                          {alias: GROOVE_WORK_LABEL, canonical: GROOVE_WORK_LABEL,
+                           "unrelated": GROOVE_WORK_LABEL})
+        baseline = {"schema": 1, "source_revision": BASE_REVISION,
+                    "mapping_count": 0, "mappings": {}}
+        report = filter_site_manifest(self.site, baseline, {}, CURRENT_REVISION, self.report_path)
+        self.assertEqual(self.read_mapping(), {alias: GROOVE_WORK_IMAGE, canonical: GROOVE_WORK_IMAGE})
+        self.assertEqual({row["wid"] for row in report["accepted_attributed_work_page_jpg"]},
+                         GROOVE_WORK_IDS)
+        self.assertEqual(report["rejected_count"], 1)
+        self.assertEqual(report["rejected"][0]["wid"], "unrelated")
+
+        self.put_manifest({alias: GROOVE_WORK_IMAGE}, {alias: "原片帧"})
+        report = filter_site_manifest(self.site, baseline, {}, CURRENT_REVISION, self.report_path)
+        self.assertEqual(self.read_mapping(), {})
+        self.assertEqual(report["accepted_attributed_work_page_jpg"], [])
+        self.assertEqual(report["rejected_count"], 1)
 
     def test_jpeg_dimensions_and_exact_threshold(self) -> None:
         self.put_jpeg("threshold.jpg", 1280, 720)

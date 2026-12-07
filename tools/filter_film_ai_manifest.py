@@ -22,12 +22,17 @@ MANIFEST_REL = "film-ai/manifest.js"
 MIN_WIDTH = 1280
 MIN_HEIGHT = 720
 MANIFEST_RE = re.compile(r"(window\.FILM_AI_IMAGES\s*=\s*)(\{.*?\})(\s*;)", re.S)
+REFERENCE_LABELS_RE = re.compile(r"window\.FILM_AI_REFERENCE_LABELS\s*=\s*(\{.*?\})\s*;", re.S)
 SCRIPT_PIN_RE = re.compile(
     r"(<script\b[^>]*\bsrc\s*=\s*['\"])film-ai/manifest\.js\?v=[^'\"]+(['\"][^>]*>)",
     re.I,
 )
 SOF_MARKERS = {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7,
                0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}
+GROOVE_WORK_IMAGE = "https://www.swissfilms.ch/upload/media/movies/18692/thumb_movies_teaser/better-not-kill-the-groove_2024.jpg"
+GROOVE_WORK_IDS = frozenset(("src-de0c8812bf9d5a72", "src-d41507f4c5e9bc4b"))
+GROOVE_WORK_LABEL = "Swiss Films 片页配图 · 原片帧未证"
+GROOVE_WORK_IMAGE_SHA256 = "0a6aeb6e1685fb1c4c5507ded3faf84e99d2f3ab5ab99d7449fec4412601e03e"
 
 
 def git_bytes(repo: Path, *args: str) -> bytes:
@@ -156,6 +161,8 @@ def filter_site_manifest(site: Path, baseline: dict, current_blobs: dict[str, st
     manifest_path = site / MANIFEST_REL
     source = manifest_path.read_text(encoding="utf-8")
     match, mapping = parse_manifest(source)
+    labels_match = REFERENCE_LABELS_RE.search(source)
+    labels = json.loads(labels_match.group(1)) if labels_match else {}
     report = {
         "schema": 1,
         "baseline_revision": baseline["source_revision"],
@@ -164,11 +171,22 @@ def filter_site_manifest(site: Path, baseline: dict, current_blobs: dict[str, st
         "grandfathered_jpg": 0,
         "accepted_changed_jpg": 0,
         "verified_from_cache_jpg": 0,
+        "accepted_attributed_work_page_jpg": [],
         "rejected_count": 0,
         "rejected": [],
     }
     for wid, reference in list(mapping.items()):
         if not is_jpeg_reference(reference):
+            continue
+        # This exact 658x370 work-page image has a verified source URL and a
+        # separate public-byte receipt. It is a labelled reference thumbnail,
+        # not a local HD film-frame replacement. Keep all other remote JPEGs
+        # behind the existing rejection gate.
+        if wid in GROOVE_WORK_IDS and reference == GROOVE_WORK_IMAGE and labels.get(wid) == GROOVE_WORK_LABEL:
+            report["accepted_attributed_work_page_jpg"].append({
+                "wid": wid, "url": reference, "sha256_at_source_review": GROOVE_WORK_IMAGE_SHA256,
+                "scope": "Swiss Films work-page image; frame, first publication and rights unverified",
+            })
             continue
         prior = original.get(wid)
         oid = current_blobs.get(reference)
