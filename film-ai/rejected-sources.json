@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T19:41:19.827174+08:00",
+  "updated_at": "2026-12-07T21:22:05.947154+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10677,6 +10677,34 @@
       "sha256": "d83c7c50598ef8f13279ef333e017822d0d3691ea3e9729a5a8ebb8e36504116",
       "reason": "未路由旧缩图仍为雪夜隧道、摩托车与伏卧人物的近似母题，来源未证；封堵未来误接，不删除 Git 原资产。",
       "evidence": "柏林电影节《Bai Ri Yan Huo》官方片目、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "still-life-2006",
+      "src": "film-ai/representatives-20261130-b44/still-life-2006.jpg",
+      "sha256": "f13d57bdfad532c8b94e78774d4d8423bcdc77540cb5bea2304095f79a6c6a5d",
+      "reason": "旧 AI 主图为船舱空桌、茶杯与江岸，与旧封面反复使用船舱母题；具体人物和剧情锚点不足，原片帧身份未证。以五张可追溯原创概念图替代。",
+      "evidence": "威尼斯电影节《Sanxia haoren》官方片目、发行方剧情介绍、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "still-life-2006",
+      "src": "film-ai/decks/film-still-life-2006.webp",
+      "sha256": "225befa89dd8cb01995fda98c760270d8ce40beefb10ae24a81ad09dfcd4f43f",
+      "reason": "旧封面仍为船舱乘客、牌局与对岸拆迁，和旧主图并非像素重复，却是语义近似的同一船舱视角；来源及原片帧身份未证，替换为新概念主图。",
+      "evidence": "威尼斯电影节《Sanxia haoren》官方片目、发行方剧情介绍、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "still-life-2006",
+      "src": "film-ai/representatives-20261130-b44/originals/still-life-2006.png",
+      "sha256": "31aa5ca3f84236f968e4ef6e6c331e126028b4a9151f48bd1ef316d8b698c0f2",
+      "reason": "未路由原始 PNG 与旧 AI 主图是同一画面的格式及缩放变体，pHash/dHash 0/0；封堵未来重复接入，不删除 Git 原资产。",
+      "evidence": "威尼斯电影节《Sanxia haoren》官方片目、发行方剧情介绍、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
+    },
+    {
+      "wid": "still-life-2006",
+      "src": "film-ai/restored/still-life-2006.jpg",
+      "sha256": "e6ca79f5f13c4b6679adf5ffc4cf3498bc6e061938c1a0b50634ed7e0d09ee9f",
+      "reason": "未路由旧缩图再次使用拥挤船舱与江岸，和旧封面语义近似；来源未证，封堵未来误接，不删除 Git 原资产。",
+      "evidence": "威尼斯电影节《Sanxia haoren》官方片目、发行方剧情介绍、旧图与未路由导出原字节目视、Git 冻结账及五张 GPT Image 差异验收"
     }
   ]
 }
