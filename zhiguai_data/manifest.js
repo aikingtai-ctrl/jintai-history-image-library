@@ -1,1 +1,1 @@
-window.SPEC_ALL_MANIFEST={"page":"zhiguai31.html","dir":"zhiguai_data","version":"f335ba99212f","meta_shard":"zg_meta.js","total_items":8000,"chunk_size":2000,"item_shards":["zg_000.js","zg_001.js","zg_002.js","zg_003.js"]};
+window.SPEC_ALL_MANIFEST={"page":"zhiguai31.html","dir":"zhiguai_data","version":"0b49f06b1a5a","meta_shard":"zg_meta.js","total_items":8000,"chunk_size":2000,"item_shards":["zg_000.js","zg_001.js","zg_002.js","zg_003.js"]};
