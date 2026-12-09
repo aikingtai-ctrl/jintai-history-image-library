@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T05:52:43.728303+08:00",
+  "updated_at": "2026-12-09T09:36:36.320812+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10817,6 +10817,41 @@
       "sha256": "45768bc294b7b8f2513f95061225a492d02ee9ca22a20d68190919eb452e991b",
       "reason": "未路由原始 PNG 与旧 AI 主图 pHash/dHash 0/0，为同画面导出变体；封堵未来误接，保留 Git 原资产。",
       "evidence": "AFI/BFI《Vertigo》1958片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "lawrence-of-arabia-1962",
+      "src": "film-ai/representatives-20261130-b44/lawrence-of-arabia-1962.jpg",
+      "sha256": "c2733b7e637ec9002c8bbb5db487a776700dcdb028905d2252be940d6d517a4e",
+      "reason": "旧 AI 主图仅有沙丘夕照，与未路由原 PNG 是近同一画面导出；原片帧来源未证，改用五景原创概念图。",
+      "evidence": "AFI/BFI《Lawrence of Arabia》1962片目、五张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "lawrence-of-arabia-1962",
+      "src": "film-ai/shots/YS-0024-01.webp",
+      "sha256": "daf62c82c8252639296e29c84f03f331a4173f0b9e0c37deff6d7d0fe0e8298d",
+      "reason": "旧准入图只有低红日和黑沙丘；与旧封面均集中在日落母题，原片帧来源未证，退役并保留 Git 原资产。",
+      "evidence": "AFI/BFI《Lawrence of Arabia》1962片目、五张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "lawrence-of-arabia-1962",
+      "src": "film-ai/decks/film-lawrence-of-arabia-1962.webp",
+      "sha256": "733e40d379db514d46e9fa98cbd8bc9dbf23c245415a1859fb0708284ca02439",
+      "reason": "旧封面再次使用沙丘落日与极小行者，虽与旧镜头图并非同帧但语义近似；原片帧来源未证，退役。",
+      "evidence": "AFI/BFI《Lawrence of Arabia》1962片目、五张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "lawrence-of-arabia-1962",
+      "src": "film-ai/restored/lawrence-of-arabia-1962.jpg",
+      "sha256": "e3c21a94a0f4c71aba50e7c388458733a1943d09d43c90637c633ec440ffe13b",
+      "reason": "未路由低清图仍为红日/黑色地平线；与旧准入镜头图 dHash 距离 2 但 pHash 34，不断言同帧，封堵未来误接。",
+      "evidence": "AFI/BFI《Lawrence of Arabia》1962片目、五张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "lawrence-of-arabia-1962",
+      "src": "film-ai/representatives-20261130-b44/originals/lawrence-of-arabia-1962.png",
+      "sha256": "b83c83d895b1aed9817ec5e7e9473dabb9c82a0312e3d395b1ade9c99de2b131",
+      "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 2/1，为同画面导出变体；封堵未来重复接入。",
+      "evidence": "AFI/BFI《Lawrence of Arabia》1962片目、五张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
     }
   ]
 }
