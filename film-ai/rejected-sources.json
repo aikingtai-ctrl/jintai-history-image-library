@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T13:36:07.986998+08:00",
+  "updated_at": "2026-12-09T13:51:28.137528+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10992,6 +10992,41 @@
       "sha256": "9b17a1fd94e9e5e26d8117cbd2480f9e4aaadaebc7c05e91a701c97f8325ab7e",
       "reason": "旧钢厂画面与现有五张已准入农场概念图展示不一致；重复或来源授权未证，退役并保留 Git 原字节。",
       "evidence": "AFI/BFI 1978片目、九份旧图Git字节冻结账和已准入五图逐张目视/差异审查；不将旧图判作已证串片。"
+    },
+    {
+      "wid": "apocalypse-now-1979",
+      "src": "film-ai/representatives-20261130-b44/apocalypse-now-1979.jpg",
+      "sha256": "0c66b95406f5e18cbbb30347018678fddc846bb185d490a7fa59140c431f3d49",
+      "reason": "旧候选集中于直升机、棕榈火光与橙烟同一场景族，主图与原 PNG 近同画面；以五景原创概念图替换，原字节保留 Git。",
+      "evidence": "AFI/BFI 1979片目、五份旧图Git字节与视觉冻结账、五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "apocalypse-now-1979",
+      "src": "film-ai/shots/YS-0029-01.webp",
+      "sha256": "c8f8bcceaf1c758382844ec45cf32fb12464342b4c3984c267ce745892aa5208",
+      "reason": "旧候选集中于直升机、棕榈火光与橙烟同一场景族，主图与原 PNG 近同画面；以五景原创概念图替换，原字节保留 Git。",
+      "evidence": "AFI/BFI 1979片目、五份旧图Git字节与视觉冻结账、五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "apocalypse-now-1979",
+      "src": "film-ai/decks/film-apocalypse-now-1979.webp",
+      "sha256": "f4bacf7642f372ddedd8d1abd052fa5d279ede31854c008f2f70952ed5809908",
+      "reason": "旧候选集中于直升机、棕榈火光与橙烟同一场景族，主图与原 PNG 近同画面；以五景原创概念图替换，原字节保留 Git。",
+      "evidence": "AFI/BFI 1979片目、五份旧图Git字节与视觉冻结账、五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "apocalypse-now-1979",
+      "src": "film-ai/restored/apocalypse-now-1979.jpg",
+      "sha256": "f82d566cab99011db6d0834a750fe33c18e6644c210803672ade6f725e6192ec",
+      "reason": "旧候选集中于直升机、棕榈火光与橙烟同一场景族，主图与原 PNG 近同画面；以五景原创概念图替换，原字节保留 Git。",
+      "evidence": "AFI/BFI 1979片目、五份旧图Git字节与视觉冻结账、五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "apocalypse-now-1979",
+      "src": "film-ai/representatives-20261130-b44/originals/apocalypse-now-1979.png",
+      "sha256": "d6b64b4d426c11611d6e147886a55e77e1a527e9ee2eea3947f3e40bbb24cf8f",
+      "reason": "旧候选集中于直升机、棕榈火光与橙烟同一场景族，主图与原 PNG 近同画面；以五景原创概念图替换，原字节保留 Git。",
+      "evidence": "AFI/BFI 1979片目、五份旧图Git字节与视觉冻结账、五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
     }
   ]
 }
