@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T09:36:36.320812+08:00",
+  "updated_at": "2026-12-09T10:08:22.483336+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10852,6 +10852,20 @@
       "sha256": "b83c83d895b1aed9817ec5e7e9473dabb9c82a0312e3d395b1ade9c99de2b131",
       "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 2/1，为同画面导出变体；封堵未来重复接入。",
       "evidence": "AFI/BFI《Lawrence of Arabia》1962片目、五张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "levis-drugstore-1995",
+      "src": "film-ai/levis-drugstore-1995.jpg",
+      "sha256": "0e5686e0714c96a362477c246542306a838b7c7069a2089518e335c460f29120",
+      "reason": "旧 JPEG 是乐高女性脸特写，未发现与 1995 Levi's Drugstore 广告同帧依据；旧 IMDb ID 属 2003 Gondry 合辑。先隔离首图，待原片帧证据。",
+      "evidence": "第27批固定旧JPEG SHA256 0e5686e0714c96a362477c246542306a838b7c7069a2089518e335c460f29120；British Arrows 1995 Drugstore 原页；IMDb tt0384700 精确负控；本地画面审看 v757"
+    },
+    {
+      "wid": "loteria-de-navidad-justino-2015",
+      "src": "film-ai/loteria-de-navidad-justino-2015.jpg",
+      "sha256": "10b25ba4690f73df43573e26d58aa298a84ca86f68f8b73461f37523de0eeaee",
+      "reason": "旧 JPEG 画面正中写明 DANIELLE，属 2017 广告主题；目录作品为 2015 Justino 动画广告。隔离首图，保留原字节供复核。",
+      "evidence": "第27批固定旧JPEG SHA256 10b25ba4690f73df43573e26d58aa298a84ca86f68f8b73461f37523de0eeaee；RTVE 2015 Justino 报道；IMDb tt7632816=2017 Danielle 精确负控；本地画面审看 v757"
     }
   ]
 }

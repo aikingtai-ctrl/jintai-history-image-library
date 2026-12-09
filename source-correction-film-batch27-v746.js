@@ -1,4 +1,4 @@
-/* Two verified official work pages added while retaining the IMDb media links. */
+/* Six verified work identities added; two wrong IMDb IDs removed and image cards held. */
 (()=>{
   const rows=[
     {
@@ -26,6 +26,92 @@
             }
         ],
         "caution": "Screen Ireland 播出资讯与 Hulu 官方作品页只核 2020 年同版剧集身份；旧 JPEG 原帧归属与许可待核"
+    },
+    {
+        "wid": "baby-reindeer-2024",
+        "anchor": "https://www.imdb.com/title/tt13649112/mediaindex/",
+        "officials": [
+            {
+                "site": "Netflix 企业新闻（作品身份辅助）",
+                "url": "https://about.netflix.com/en/news/andrew-scott-and-will-ferrell-and-harper-steele-queue-issue-17"
+            }
+        ],
+        "caution": "Netflix 企业新闻为多作品编辑文章，仅辅助核对《Baby Reindeer》剧集身份；文章日期不作首播年；旧 JPEG 原帧归属与许可待核"
+    },
+    {
+        "wid": "exhuma-2024",
+        "anchor": "https://www.imdb.com/title/tt27802490/mediaindex/",
+        "officials": [
+            {
+                "site": "柏林电影节 2024 作品页",
+                "url": "https://www.berlinale.de/en/2024/programme/202409500.html"
+            }
+        ],
+        "caution": "柏林电影节作品页只核《Exhuma》2024 同版电影身份；旧 JPEG 原帧归属与许可待核"
+    },
+    {
+        "wid": "purple-butterfly-2003",
+        "anchor": "https://www.imdb.com/title/tt0363290/mediaindex/",
+        "officials": [
+            {
+                "site": "戛纳电影节 2003 作品页",
+                "url": "https://www.festival-cannes.com/en/f/purple-butterfly/"
+            }
+        ],
+        "caution": "戛纳电影节作品页只核《紫蝴蝶》2003 同版电影身份；旧 JPEG 原帧归属与许可待核"
+    },
+    {
+        "wid": "dae-jang-geum-2003",
+        "anchor": "https://www.imdb.com/title/tt0409546/mediaindex/",
+        "officials": [
+            {
+                "site": "MBC 官方剧集页",
+                "url": "https://content.mbc.co.kr/program/drama/2604956_64284.html"
+            }
+        ],
+        "caution": "MBC 官方剧集页只核《大长今》2003 电视剧身份；旧 JPEG 原帧归属与许可待核"
+    },
+    {
+        "wid": "levis-drugstore-1995",
+        "anchor": "https://www.imdb.com/title/tt0384700/mediaindex/",
+        "officials": [
+            {
+                "site": "British Arrows 1995 获奖作品页",
+                "url": "https://www.britisharrows.com/films/british-arrows/1995/drugstore-levi-strauss-co-europe-s-a"
+            },
+            {
+                "site": "British Arrows 回顾文章",
+                "url": "https://www.britisharrows.com/news/the-art-of-the-great-british-ad"
+            }
+        ],
+        "invalid": [
+            {
+                "url": "https://www.imdb.com/title/tt0384700/mediaindex/",
+                "reason": "2003 年 Gondry 导演作品合辑，非 1995 年 Levi's Drugstore 广告"
+            }
+        ],
+        "caution": "旧 IMDb tt0384700 为 2003 年 Gondry 导演作品合辑，非《Drugstore》广告，已从有效来源移除；British Arrows 记录 1995 获奖，首播年份仍待核；旧 JPEG 乐高人物画面同帧依据缺失，已隔离，原帧归属与许可待核"
+    },
+    {
+        "wid": "loteria-de-navidad-justino-2015",
+        "anchor": "https://www.imdb.com/title/tt7632816/mediaindex/",
+        "officials": [
+            {
+                "site": "RTVE 2015 发布报道",
+                "url": "https://www.rtve.es/rtve/20151116/emotivo-cortometraje-animacion-protagoniza-por-primera-vez-campana-loteria-navidad/1255100.shtml"
+            },
+            {
+                "site": "The One Club 获奖作品记录",
+                "url": "https://www.oneclub.org/awards/theoneshow/-award/23955/justino/"
+            }
+        ],
+        "invalid": [
+            {
+                "url": "https://www.imdb.com/title/tt7632816/mediaindex/",
+                "reason": "2017 年 Danielle 广告，非 2015 年 Justino 动画广告"
+            }
+        ],
+        "caution": "旧 IMDb tt7632816 为 2017 年《Danielle》，非 2015 年《Justino》，已从有效来源移除；旧 JPEG 画面写明 DANIELLE，已隔离；The One Club 的 2016 年为获奖年，旧图原帧归属与许可待核"
     }
 ];
   const byWid=Object.fromEntries(rows.map(row=>[row.wid,row]));
