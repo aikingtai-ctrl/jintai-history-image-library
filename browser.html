@@ -5685,6 +5685,15 @@ loadAll();
     frame.appendChild(image);
     container.appendChild(frame);
   }
+  function originalActionLabel(info, groupMain) {
+    if (groupMain) return '查看十态组主图原生 PNG';
+    if (info.method === 'museum_open_access_original') {
+      if (info.original && info.original === info.source_image && info.original_sha256 === info.sha256) return '查看馆藏原图';
+      return /\.jpe?g$/i.test(info.filename || '') ? '查看馆藏 JPEG 浏览版' : '查看馆藏 PNG 版';
+    }
+    if (/\bGPT[\s-]*Image\b/i.test([info.source, info.model].filter(Boolean).join(' '))) return '查看 GPT Image 原生图';
+    return '查看或下载原图 PNG';
+  }
   function addControls(container, id, info) {
     const line = document.createElement('div');
     line.className = 'jt-original-tools';
@@ -5694,7 +5703,7 @@ loadAll();
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'jt-original-open';
-    const actionLabel = groupMain ? '查看十态组主图原生 PNG' : '查看或下载原图 PNG';
+    const actionLabel = originalActionLabel(info, groupMain);
     button.setAttribute('aria-label', actionLabel);
     button.title = actionLabel;
     button.addEventListener('click', event => openOriginal(event, id));
