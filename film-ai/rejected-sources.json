@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T12:32:04.237595+08:00",
+  "updated_at": "2026-12-09T13:36:07.986998+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10964,6 +10964,34 @@
       "sha256": "47920a998d55a3a38a2352616cc862d29da392bbd2b6025e2f0080f47c3a6442",
       "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 0/0，为同画面导出变体；封堵未来重复接入。",
       "evidence": "AFI/BFI《Taxi Driver》1976片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "days-of-heaven-1978",
+      "src": "film-ai/representatives-20261130-b44/days-of-heaven-1978.jpg",
+      "sha256": "65ff4bd1b957c678e911b136fd47de914578dc024784488f167c885ebaa21d74",
+      "reason": "旧钢厂画面与现有五张已准入农场概念图展示不一致；重复或来源授权未证，退役并保留 Git 原字节。",
+      "evidence": "AFI/BFI 1978片目、九份旧图Git字节冻结账和已准入五图逐张目视/差异审查；不将旧图判作已证串片。"
+    },
+    {
+      "wid": "days-of-heaven-1978",
+      "src": "film-ai/decks/film-days-of-heaven-1978.webp",
+      "sha256": "2390ee54411e07b8c77d9c2c299f462c4ce8bb65206945a161b2587a464e79ab",
+      "reason": "旧钢厂画面与现有五张已准入农场概念图展示不一致；重复或来源授权未证，退役并保留 Git 原字节。",
+      "evidence": "AFI/BFI 1978片目、九份旧图Git字节冻结账和已准入五图逐张目视/差异审查；不将旧图判作已证串片。"
+    },
+    {
+      "wid": "days-of-heaven-1978",
+      "src": "film-ai/restored/days-of-heaven-1978.jpg",
+      "sha256": "73ef62d789dc946eb9052dc91428b3e45b44e0d0ca18ce6f37061cbbd14aad12",
+      "reason": "旧钢厂画面与现有五张已准入农场概念图展示不一致；重复或来源授权未证，退役并保留 Git 原字节。",
+      "evidence": "AFI/BFI 1978片目、九份旧图Git字节冻结账和已准入五图逐张目视/差异审查；不将旧图判作已证串片。"
+    },
+    {
+      "wid": "days-of-heaven-1978",
+      "src": "film-ai/representatives-20261130-b44/originals/days-of-heaven-1978.png",
+      "sha256": "9b17a1fd94e9e5e26d8117cbd2480f9e4aaadaebc7c05e91a701c97f8325ab7e",
+      "reason": "旧钢厂画面与现有五张已准入农场概念图展示不一致；重复或来源授权未证，退役并保留 Git 原字节。",
+      "evidence": "AFI/BFI 1978片目、九份旧图Git字节冻结账和已准入五图逐张目视/差异审查；不将旧图判作已证串片。"
     }
   ]
 }
