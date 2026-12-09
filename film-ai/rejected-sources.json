@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T15:02:07.199528+08:00",
+  "updated_at": "2026-12-09T15:40:16.876521+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -11062,6 +11062,13 @@
       "sha256": "05763f2b715f3ef81d0baa184dbd03dcd9023156b85ec0c51f42704efd2d8042",
       "reason": "旧候选都集中于山湖公路行车同一场景族，AI JPG 与原 PNG 同图；以五景原创概念图替换，原资产保留 Git。",
       "evidence": "AFI/BFI 1980片目、四份旧图Git原字节冻结账与五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "jay-chou-mojito-2020",
+      "src": "film-ai/jay-chou-mojito-2020.jpg",
+      "sha256": "1ebc05395137a4219b37b506bbb79009d02b2d6cb6b04b41a09687e9ce1c5aa4",
+      "reason": "旧 JPEG 是金发留胡须的卡通人物、紫色长袍与室内坐垫；唱片公司原始说明及官方 MV 指向 2020 年古巴实景、老爷车、夏衫与萨尔萨舞。图面与作品身份显著不符，暂停展示；旧图真实来源未证。",
+      "evidence": "第31批旧图固定原字节完整 GET v851、首图重放 v852、联系表 v858；索尼音乐官方作品说明 https://sonymusic.com.cn/周式音乐魔法一新歌迷耳目-周杰伦带来夏日音乐特/ ；周杰伦官方 MV https://www.youtube.com/watch?v=-biOGdYiF-I ；GPT Image 新图原件与 WebP SHA-256 留档。"
     }
   ]
 }
