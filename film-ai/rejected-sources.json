@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T11:57:26.315192+08:00",
+  "updated_at": "2026-12-09T12:32:04.237595+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10936,6 +10936,34 @@
       "sha256": "a32edde28b23c7c1203aec2e1e2b6cf5bbf7ca9fca3bf0afe2dfaf9f679507cd",
       "reason": "旧 JPEG 为室内白衬衫胡须男士与地球仪；Diageo 记载2009广告由 Robert Carlyle 主演，The One Club 官方奖项记载该广告为最长连续跟拍且无隐形切点，旧图与该广告影像形态不符。先隔离首图，未证旧图确切出处。",
       "evidence": "第29批固定JPEG完整GET及SHA256 v792；本地逐图目视 v800；Diageo https://www.diageo.com/en/news-and-media/stories/2024/making-strides-reflecting-on-25-years-of-keep-walking-and-its-future ；The One Club https://www.oneclub.org/awards/theoneshow/-award/12479/the-man-who-walked-around-the-world/ ；旧图确切原帧及授权未证"
+    },
+    {
+      "wid": "taxi-driver-1976",
+      "src": "film-ai/representatives-20261130-b44/taxi-driver-1976.jpg",
+      "sha256": "e29076870a9846fcfce605ecfe149252b1f361d25c89aa96657dfa5350a73ae6",
+      "reason": "旧 AI 主图与未路由 PNG 均是同一出租车后座雨窗画面；改用五景原创概念图。",
+      "evidence": "AFI/BFI《Taxi Driver》1976片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "taxi-driver-1976",
+      "src": "film-ai/decks/film-taxi-driver-1976.webp",
+      "sha256": "8d9dc96357d3b0057ab16444649a354c696c1190ca10a444df982e7128d81ed8",
+      "reason": "旧封面重复黄出租车与蒸汽夜街主题，单帧出处与授权未证；退役保留 Git 原资产。",
+      "evidence": "AFI/BFI《Taxi Driver》1976片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "taxi-driver-1976",
+      "src": "film-ai/restored/taxi-driver-1976.jpg",
+      "sha256": "d7414e308ffe31784273ce5fb24e78eb6a25f62fc6807833abf6543474ecb99b",
+      "reason": "旧修复图仍重复黄车、夜街与蒸汽主题，单帧出处与授权未证；退役。",
+      "evidence": "AFI/BFI《Taxi Driver》1976片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "taxi-driver-1976",
+      "src": "film-ai/representatives-20261130-b44/originals/taxi-driver-1976.png",
+      "sha256": "47920a998d55a3a38a2352616cc862d29da392bbd2b6025e2f0080f47c3a6442",
+      "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 0/0，为同画面导出变体；封堵未来重复接入。",
+      "evidence": "AFI/BFI《Taxi Driver》1976片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
     }
   ]
 }
