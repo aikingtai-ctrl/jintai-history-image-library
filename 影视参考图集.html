@@ -865,7 +865,7 @@ async function updateLiveShotManifest(){
  }catch(e){console.warn('在线镜头画面清单暂不可用，使用站点内置版本',e);}finally{clearTimeout(timer);}
 }
 const REJECTED_FILM_SOURCES=new Set(["film-ai/dune-2021.jpg","film-ai/avatar-2009.jpg","film-ai/battle-royale-2000.jpg","film-ai/cold-war-2018.jpg","film-ai/restored/princess-mononoke-1997.jpg","film-ai/gladiator-2000.jpg","film-ai/src-212567cf6648b055.jpg","film-ai/nike-airport-1998.jpg","film-ai/src-0e3b742ee32ab984.jpg","film-ai/levis-drugstore-1995.jpg","film-ai/loteria-de-navidad-justino-2015.jpg","film-ai/life-is-beautiful-1997.jpg","film-ai/johnnie-walker-the-man-who-walked-around-the-world-2009.jpg"]);
-const FILM_IMAGE_HOLD_WIDS=new Set(["levis-drugstore-1995","loteria-de-navidad-justino-2015","life-is-beautiful-1997","johnnie-walker-the-man-who-walked-around-the-world-2009"]);
+const FILM_IMAGE_HOLD_WIDS=new Set(["levis-drugstore-1995","loteria-de-navidad-justino-2015"]);
 const SAFE_FILM_FALLBACKS={"dune-2021":"film-ai/shots/YS-20261028-C15-dune-2021-11.webp","avatar-2009":"film-ai/decks/film-avatar-2009.webp","battle-royale-2000":"film-ai/quality-reviewed/battle-royale-2000.png","cold-war-2018":"film-ai/shots/YS-20261110-2300-cold-war-2018-06.webp","princess-mononoke-1997":"film-ai/decks/film-princess-mononoke-1997.webp","gladiator-2000":"film-ai/decks/film-gladiator-2000.webp"};
 function isKnownBadFilmSource(src){if(!src)return false;const value=String(src).split(/[?#]/)[0].toLowerCase(),at=value.lastIndexOf("film-ai/");return REJECTED_FILM_SOURCES.has(value)||(at>=0&&REJECTED_FILM_SOURCES.has(value.slice(at)));}
 window.FILM_BAD_SOURCE_CHECK=isKnownBadFilmSource;
@@ -889,7 +889,7 @@ async function updateWorkGalleryManifest(){
   const gallery=JSON.parse(match[1]);if(gallery&&typeof gallery==='object'&&!Array.isArray(gallery)){for(const [wid,items] of Object.entries(gallery)){const safe=Array.isArray(items)?items.filter(x=>!isKnownBadFilmSource(typeof x==='string'?x:(x?.src||x?.path||''))):[];if(safe.length>1)gallery[wid]=safe;else delete gallery[wid];}window.FILM_WORK_GALLERIES=gallery;}
  }catch(e){console.warn('影片图库清单暂不可用，使用影片主图',e);}finally{clearTimeout(timer);}
 }
-function visual(r,W,big){const f=frOf(r);if(f)return`<img loading="lazy" src="${FRAME_DIR}/${esc(big?f.f:f.t)}" alt="${esc(r.W.t)} 截帧">`;const ai=shotImageSrc(r.id);if(ai)return`<img loading="lazy" src="${esc(ai)}" alt="${esc(r.W.t)} · ${isWorkRepresentativeShot(r.id)?'同片代表图，非该镜原帧':esc(r.sc||'')+'，AI 原创参考画面'}">`;const rep=getFilmAiSrc(r.W.wid);if(rep)return`<img loading="lazy" src="${esc(rep)}" alt="${esc(r.W.t)} · 同片代表图，非该镜原帧">`;return r.origin==='visual'?sourceVisual(r):schem(r,W);}
+function visual(r,W,big){const f=frOf(r);if(f)return`<img loading="lazy" src="${FRAME_DIR}/${esc(big?f.f:f.t)}" alt="${esc(r.W.t)} 截帧">`;const ai=shotImageSrc(r.id);if(ai)return`<img loading="lazy" src="${esc(ai)}" alt="${esc(r.W.t)} · ${isWorkRepresentativeShot(r.id)?'同片代表图，非该镜原帧':esc(r.sc||'')+'，AI 原创参考画面'}">`;const rep=getFilmAiSrc(r.W.wid);if(rep)return`<img loading="lazy" src="${esc(rep)}" alt="${esc(r.W.t)} · ${esc((window.FILM_AI_REFERENCE_LABELS||{})[r.W.wid]||'同片代表图，非该镜原帧')}">`;return r.origin==='visual'?sourceVisual(r):schem(r,W);}
 function visualHasImage(r){return !!(frOf(r)||shotImageSrc(r.id)||getFilmAiSrc(r.W.wid));}
 function palHTML(r){const p=palOf(r);return p.length?`<div class="pal">${p.map(c=>`<span style="background:${c}"></span>`).join('')}</div>`:'<div class="pal pal-empty" title="色板待测"></div>';}
 /* ---------- 智能搜索 ---------- */
@@ -961,7 +961,7 @@ function renderActive(E){let h='';QP.tags.forEach(t=>{const[k,v]=t.split(':');h+
   else if(b.dataset.x==='work')QP.work=null;else if(b.dataset.x==='wid')WID=null;else if(b.dataset.x==='color')COLOR=null;else if(b.dataset.x==='img')IMGPAL=null;apply();});
  const tol=$('tol');if(tol)tol.onchange=()=>{COLOR.tol=+tol.value;apply();};}
 function card(r,opts={}){const w=r.W,f=frOf(r),ai=shotImageSrc(r.id),rep=!f&&!ai&&getFilmAiSrc(w.wid),inD=DECKS.cur&&deckHas(r.id),inC=CMP.includes(r.id);
- return`<div class="card" data-id="${r.id}"><div class="thumb${r.origin==='visual'&&!f&&!ai&&!rep?' source':''}${f||ai||rep?' opens-image':''}" data-open="${r.id}" title="${f||ai||rep?'点击打开画面文件':'点击查看镜头详情'}">${visual(r,560)}<span class="badge${f?' fr':''}">${f?'截帧 · 实测色':ai?(isWorkRepresentativeShot(r.id)?'同片代表图 · 非该镜原帧':'AI 原创参考画面'):rep?'同片代表图 · 非该镜原帧':r.origin==='visual'?'来源静帧 · 标签待标注':'示意图 · 估色'}</span></div>${palHTML(r)}
+ return`<div class="card" data-id="${r.id}"><div class="thumb${r.origin==='visual'&&!f&&!ai&&!rep?' source':''}${f||ai||rep?' opens-image':''}" data-open="${r.id}" title="${f||ai||rep?'点击打开画面文件':'点击查看镜头详情'}">${visual(r,560)}<span class="badge${f?' fr':''}">${f?'截帧 · 实测色':ai?(isWorkRepresentativeShot(r.id)?'同片代表图 · 非该镜原帧':'AI 原创参考画面'):rep?esc((window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'同片代表图 · 非该镜原帧'):r.origin==='visual'?'来源静帧 · 标签待标注':'示意图 · 估色'}</span></div>${palHTML(r)}
  <div class="cap" data-open="${r.id}"><b>${esc(w.t)}</b> <span class="y">${esc(w.y||'年份待核')}${r.ep?' · '+esc(r.ep):''}</span><p>${esc(r.sc)}</p></div>
  <div class="tg">${[r.size,r.time,r.ie,(r.light||[]).slice(0,2).join('·'),(r.color||[]).slice(0,2).join('·'),(r.emo||[])[0]].filter(Boolean).map(esc).join(' · ')||'摄影标签待标注'}</div>
  <div class="acts"><button data-add="${r.id}" class="${inD?'in':''}">${inD?'✓ 已在图集':'＋图集'}</button><button data-cmp="${r.id}" class="${inC?'in':''}">${inC?'✓ 对照中':'对照'}</button></div></div>`;}
@@ -1087,10 +1087,10 @@ async function openDetail(id){let r=BYID.get(id);if(!r){const rw=resolveWorkFrom
  const P=palOf(r);const same=(BYW.get(r.w)||[]).filter(x=>x.id!==r.id),sim=similar(r,8);
  const camExtra=(w.camera&&w.camera!==w.cam)?' '+esc(w.camera):'',opticChips=(w.optic&&w.optic!==w.lensb)?tags('optic',w.optic):'',lensExtra=(w.lens&&w.lens!==w.lensb&&w.lens!==w.optic)?' '+esc(w.lens):'';
  const noteFailed=(r.note===undefined);
- const workAiSrc=getFilmAiSrc(w.wid);
+ const workAiSrc=getFilmAiSrc(w.wid),workAiLabel=(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||(isFilmGptCover(w.wid,workAiSrc)?'GPT Image 原创概念代表图 · 非原片帧':isFilmConceptCover(w.wid,workAiSrc)?'H3 原创概念代表图 · 非原片帧':'AI 代表图');
  $('dBody').innerHTML=`<div class="dbody"><div><div class="vis${visualHasImage(r)?' opens-image':''}" id="dVisZoom" title="点击全屏放大检视">${visual(r,1100,true)}</div>
  <div class="palbig">${P.map(c=>`<div style="background:${c}" data-hex="${c}" title="点击复制色值"><span>${c}</span></div>`).join('')}</div>
- ${workAiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" title="点击打开《${esc(w.t)}》图片文件" style="margin:10px 0"><img src="${esc(workAiSrc)}" alt="${esc(w.t)} ${isFilmGptCover(w.wid,workAiSrc)?'GPT Image 原创概念代表图，非原片帧':isFilmConceptCover(w.wid,workAiSrc)?'原创概念代表图，非原片帧':'AI 代表图'}" loading="lazy"><span class="film-ai-badge">${isFilmGptCover(w.wid,workAiSrc)?'GPT Image 原创概念代表图 · 非原片帧':isFilmConceptCover(w.wid,workAiSrc)?'H3 原创概念代表图 · 非原片帧':'AI 代表图 · '+esc(w.t)}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:''}
+ ${workAiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" title="点击打开《${esc(w.t)}》图片文件" style="margin:10px 0"><img src="${esc(workAiSrc)}" alt="${esc(w.t)} · ${esc(workAiLabel)}" loading="lazy"><span class="film-ai-badge">${esc(workAiLabel)}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:''}
  <p class="muted small">${f?'真实截帧 · 色板为实测（本机内部版）':shotImageSrc(r.id)?(isWorkRepresentativeShot(r.id)?'同片高清代表图，用于替换该处 SVG 示意图；不是该镜原帧。镜头标签与色板仍待原片核验。点击画面可放大或在新窗口查看图片文件。':'AI 原创参考画面，依据本镜描述生成；不是影片原帧。色板仍为估色，镜头标签仍待对照原片核验。点击画面可放大或在新窗口查看图片文件。'):pending?'依据对应来源静帧撰写画面分析，无本机截帧。摄影标签待标注，色板待测；不能据此确认运镜、器材或精确参数。经典代表性仍待逐片精选。':'示意图：按标签自动绘制（画幅、主光方向、剪影大小与位置、构图线、天气），色板为估色，不是影片原帧。看原片画面用下面的外链。'}</p>
  ${pending?`<p class="muted small">核验状态：${esc(r.verification||'观图待人工核')}</p>`:''}${limits?`<p class="muted small">画面限制：${esc(limits)}</p>`:''}${r.review?`<p class="muted small">复核记录：${esc(r.review)}</p>`:''}
  <h3>这一镜</h3><p class="note">${esc(r.sc)}${r.wh?`<br><span class="muted small">位置：${esc(r.wh)}${r.pl?' · '+esc(r.pl):''}</span>`:r.pl?`<br><span class="muted small">${esc(r.pl)}</span>`:''}</p>
@@ -1191,7 +1191,7 @@ function getFilteredDecks(){const q=($('dq')?.value||'').trim().toLowerCase(),ca
 function renderDeckQuadHTML(d){
   if(d.kind==='filmStub')d=makeFilmDeckObj(d.w);
   if(d.filmDeckWid){const w=d._w||WORK_BY_WID.get(d.filmDeckWid),photo=filmGroupPhotoEntries(w)[0];
-   if(photo)return `<div class="dk-cover"><img src="${esc(photo.src)}" alt="${esc(d.name)} · 单片主图" loading="lazy" decoding="async"><span class="dk-cover-label">单片主图 · 最多 5 张不同画面</span><button class="dk-cover-zoom" type="button" data-dkcoverzoom="${esc(d.id)}" aria-label="查看${esc(d.name)}剧照"></button></div>`;
+   if(photo)return `<div class="dk-cover"><img src="${esc(photo.src)}" alt="${esc(d.name)} · ${esc(photo.kind||'单片主图')}" loading="lazy" decoding="async"><span class="dk-cover-label">${esc(photo.kind||'单片主图')} · 最多 5 张不同画面</span><button class="dk-cover-zoom" type="button" data-dkcoverzoom="${esc(d.id)}" aria-label="查看${esc(d.name)}${esc(photo.kind||'画面')}"></button></div>`;
    return `<div class="dk-cover"><div class="dk-slate"><span>${esc(w?.t||d.name)} · 暂无可用剧照</span></div></div>`;}
  const cover=(window.FILM_DECK_COVERS||{})[d.id];
  if(cover)return `<div class="dk-cover"><img src="${esc(resolveFilmAiAsset(cover))}" alt="${esc(d.name)} · GPT Image 创作示意封面" loading="lazy" decoding="async"><span class="dk-cover-label">GPT Image · AI 创作示意</span><button class="dk-cover-zoom" type="button" data-dkcoverzoom="${esc(d.id)}" aria-label="放大查看${esc(d.name)}封面"></button></div>`;
@@ -1737,7 +1737,7 @@ function renderFP(){
      ${e.nWorks>1?`<button type="button" data-fpexpand="${e.idx}" style="font-size:15px;padding:4px 10px">展开代表片</button>`:''}
      <button type="button" data-fpgo="${e.idx}" style="font-size:15px;padding:4px 10px">看全部镜头</button>
     </div>
-    ${e.w&&getFilmAiSrc(e.w.wid)?`<div class="film-ai-preview" data-zoom-wid="${esc(e.w.wid)}" title="点击打开《${esc(e.w.t)}》图片文件" style="margin:8px 0"><img src="${esc(getFilmAiSrc(e.w.wid))}" alt="${esc(e.w.t)} AI 代表图" loading="lazy"><span class="film-ai-badge">AI 代表图</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:''}
+    ${e.w&&getFilmAiSrc(e.w.wid)?`<div class="film-ai-preview" data-zoom-wid="${esc(e.w.wid)}" title="点击打开《${esc(e.w.t)}》图片文件" style="margin:8px 0"><img src="${esc(getFilmAiSrc(e.w.wid))}" alt="${esc(e.w.t)} · ${esc((window.FILM_AI_REFERENCE_LABELS||{})[e.w.wid]||'AI 代表图')}" loading="lazy"><span class="film-ai-badge">${esc((window.FILM_AI_REFERENCE_LABELS||{})[e.w.wid]||'AI 代表图')}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:''}
     <div class="sec" style="margin-top:6px">全片时序色彩 DNA（片头 → 片尾）</div>
     <div class="dna-strip">${dna.map(c=>`<span style="background:${c}" title="${c}"></span>`).join('')}</div>
     <div class="sec">五大主导色阶（点击色块复制 HEX）</div>
@@ -1885,7 +1885,7 @@ function renderWorks(){const token=++WORKS_RENDER_TOKEN,q=$('wq').value.trim().t
   const aiGeneratedWebp=FILM_AI_GENERATED_WIDS.has(w.wid)&&/(?:^|\/)film-ai\/src-[^/?#]+\.webp(?:[?#]|$)/i.test(aiSrc||'');
   const aiGoal3377=/(?:^|\/)film-ai\/goal3377\/[^?#]+\.jpe?g(?:[?#]|$)/i.test(aiSrc||'');
   const aiBadge=isFilmGptCover(w.wid,aiSrc)?'GPT Image 原创概念代表图 · 非原片帧':isFilmConceptCover(w.wid,aiSrc)?'H3 原创概念代表图 · 非原片帧':(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||(aiSrc?.includes('/gallery-reviewed/')?groupHero?.kind:'')||((window.FILM_AI_FIRST_SHOT_GOAL_WIDS||{})[w.wid]?'首镜头 AI 参考图':(window.FILM_SHOT_WORK_ROLES||{})[w.wid]||(aiReviewed||aiGoal3377?'原创概念图·高清':aiGeneratedJpg?'AI 小图·待升级':aiGeneratedWebp?'AI 代表图':aiWorkConcept?'原创概念图·高清':aiHires?'高清 AI 参考图':aiDeckCover?'原创概念图·高清':'旧版小图·待替换'));
-  const aiPreview=aiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" role="button" tabindex="0" title="点击查看《${esc(w.t)}》图片文件" aria-label="点击查看 ${esc(w.t)} 图片文件"><img src="${esc(aiSrc)}" alt="${esc(w.t)} ${isFilmGptCover(w.wid,aiSrc)?'GPT Image 原创概念代表图，非原片帧':isFilmConceptCover(w.wid,aiSrc)?'原创概念代表图，非原片帧':'AI 代表图'}" loading="lazy"><span class="film-ai-badge">${aiBadge}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:'<div class="film-ai-preview empty">等待 AI 代表图</div>';
+  const aiPreview=aiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" role="button" tabindex="0" title="点击查看《${esc(w.t)}》图片文件" aria-label="点击查看 ${esc(w.t)} 图片文件"><img src="${esc(aiSrc)}" alt="${esc(w.t)} · ${esc(aiBadge)}" loading="lazy"><span class="film-ai-badge">${aiBadge}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:'<div class="film-ai-preview empty">等待 AI 代表图</div>';
   return`<div class="wc"><h4>${esc(w.t)} <span class="muted" style="font-size:18px">${enShow?esc(enShow)+' · ':''}${esc(w.y||'')}${w.year_status==='待核'?'（年份待核）':''}</span></h4>
  <div class="m">${esc(metaParts)}</div>
  ${aiPreview}
