@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T10:08:22.483336+08:00",
+  "updated_at": "2026-12-09T10:13:03.922328+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10866,6 +10866,34 @@
       "sha256": "10b25ba4690f73df43573e26d58aa298a84ca86f68f8b73461f37523de0eeaee",
       "reason": "旧 JPEG 画面正中写明 DANIELLE，属 2017 广告主题；目录作品为 2015 Justino 动画广告。隔离首图，保留原字节供复核。",
       "evidence": "第27批固定旧JPEG SHA256 10b25ba4690f73df43573e26d58aa298a84ca86f68f8b73461f37523de0eeaee；RTVE 2015 Justino 报道；IMDb tt7632816=2017 Danielle 精确负控；本地画面审看 v757"
+    },
+    {
+      "wid": "2001-a-space-odyssey-1968",
+      "src": "film-ai/representatives-20261130-b42/2001-a-space-odyssey-1968.jpg",
+      "sha256": "3c08027a71f0d53b7be4f51e1ff79aff577c3a37bdbf3b66e14e70d2acde5da2",
+      "reason": "旧 AI 主图是通用白色重复舱道，与未路由原 PNG 为同一画面导出；改用五景原创概念图。",
+      "evidence": "AFI/BFI《2001: A Space Odyssey》1968片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "2001-a-space-odyssey-1968",
+      "src": "film-ai/decks/film-2001-a-space-odyssey-1968.webp",
+      "sha256": "8f7145dabc67e6383771303f7bbec236485e8076e6ecf3baa3314238d33d9661",
+      "reason": "旧准入环形舱人物画面与影片段落有关，但单帧出处和授权未证；退役并保留 Git 原资产。",
+      "evidence": "AFI/BFI《2001: A Space Odyssey》1968片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "2001-a-space-odyssey-1968",
+      "src": "film-ai/restored/2001-a-space-odyssey-1968.jpg",
+      "sha256": "f05dcf79dfa22d06bf0b13fe70cf1b7c7ba042850e68aa0765033ca6a1fb1269",
+      "reason": "旧准入抛骨画面与影片著名蒙太奇相关，但单帧出处和授权未证；退役。",
+      "evidence": "AFI/BFI《2001: A Space Odyssey》1968片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "2001-a-space-odyssey-1968",
+      "src": "film-ai/representatives-20261130-b42/originals/2001-a-space-odyssey-1968.png",
+      "sha256": "317443aea72e158ac81a9ac714ad21b861fc6fe770de6cdb5d17ea8e18f7dba1",
+      "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 2/1，为同画面导出变体；封堵未来重复接入。",
+      "evidence": "AFI/BFI《2001: A Space Odyssey》1968片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
     }
   ]
 }
