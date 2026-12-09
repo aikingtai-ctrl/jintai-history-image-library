@@ -7,56 +7,69 @@
 <style>
 html:not([data-jt-ok="1"]) body{display:none!important}
 *{box-sizing:border-box}
-body{margin:0;background:#f6f3ec;color:#1d1a16;font:16pt/1.62 "Microsoft YaHei","PingFang SC",sans-serif}
+body{margin:0;background:#0F0F0E;color:#F4F3EE;font:16pt/1.62 "Microsoft YaHei","PingFang SC",sans-serif}
 header,main{max-width:1720px;margin:auto;padding:22px 30px}
-h1{font-size:26pt;margin:6px 0;color:#3d1e54;font-family:"Noto Serif SC","SimSun",serif}
-h2{font-size:20pt;margin:12px 0;color:#4a2566}
-h3{font-size:17.5pt;margin:0 0 8px;color:#2c163d}
-a{color:#284b45;text-decoration:none}
+h1{font-size:26pt;margin:6px 0;color:#C9A8E8;font-family:"Noto Serif SC","SimSun",serif}
+h2{font-size:20pt;margin:12px 0;color:#C0A0E0}
+h3{font-size:17.5pt;margin:0 0 8px;color:#C9A8E8}
+a{color:#8FC7B5;text-decoration:none}
 a:hover{text-decoration:underline}
 .stats{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
-.stats span{background:#efe8fa;border:1px solid #cbb6e8;padding:7px 15px;border-radius:999px;font-size:13.5pt;color:#4a2566;font-weight:600}
-.notice{background:#fffdf8;border-left:5px solid #5b3277;padding:14px 18px;border-radius:8px;font-size:13.5pt;color:#3a3228;margin:14px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.stats span{background:#241D33;border:1px solid #463A55;padding:7px 15px;border-radius:999px;font-size:13.5pt;color:#C0A0E0;font-weight:600}
+.notice{background:#171716;border-left:5px solid #C0A0E0;padding:14px 18px;border-radius:8px;font-size:13.5pt;color:#E6E1D8;margin:14px 0;box-shadow:0 2px 8px rgba(0,0,0,.45)}
 .tabs{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-.tab{font:15pt "Microsoft YaHei";padding:10px 20px;border-radius:10px;border:1px solid #c5b4dc;background:#fff;color:#4a2566;cursor:pointer;transition:.15s}
-.tab.on{background:#5b3277;color:#fff;border-color:#5b3277;font-weight:bold;box-shadow:0 3px 10px rgba(91,50,119,.25)}
+.tab{font:15pt "Microsoft YaHei";padding:10px 20px;border-radius:10px;border:1px solid #463A55;background:#171716;color:#C0A0E0;cursor:pointer;transition:.15s}
+.tab.on{background:#F4F3EE;color:#0F0F0E;border-color:#F4F3EE;font-weight:bold;box-shadow:none}
 .bar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;align-items:center}
-input,select,button{font:13.5pt "Microsoft YaHei";padding:8px 14px;border-radius:8px;border:1px solid #c8bfb0;background:#fff;color:#1d1a16}
+input,select,button{font:13.5pt "Microsoft YaHei";padding:8px 14px;border-radius:8px;border:1px solid #3A3935;background:#171716;color:#F4F3EE}
 input{flex:1;min-width:280px}
 button{cursor:pointer}
-button.primary{background:#284b45;border-color:#284b45;color:#fff;font-weight:600}
-button.gold{background:#9e2a2b;border-color:#9e2a2b;color:#fff;font-weight:600}
+button.primary{background:#F4F3EE;border-color:#F4F3EE;color:#0F0F0E;font-weight:600}
+button.gold{background:#F4F3EE;border-color:#F4F3EE;color:#0F0F0E;font-weight:600}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.chip{padding:6px 14px;border-radius:999px;background:#fff;border:1px solid #c8bfb0;font-size:13pt;cursor:pointer;color:#4a4035}
-.chip.on{background:#5b3277;border-color:#5b3277;color:#fff;font-weight:bold}
+.chip{padding:6px 14px;border-radius:999px;background:#171716;border:1px solid #3A3935;font-size:13pt;cursor:pointer;color:#D8D5CE}
+.chip.on{background:#F4F3EE;border-color:#F4F3EE;color:#0F0F0E;font-weight:bold}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px}
-.card{background:#fff;border:1px solid #dcd3c4;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 8px rgba(0,0,0,.03)}
-.tag{display:inline-block;padding:3px 10px;border-radius:6px;background:#eef2f6;color:#2b4c7e;font-size:12pt;margin-right:6px;margin-bottom:4px;font-weight:600}
-.tag.book{background:#f3e8ff;color:#5b3277}
-.tag.role{background:#e6f4ea;color:#1e6b3b}
-.box{background:#faf7f0;border:1px solid #e6dfd3;border-radius:8px;padding:11px;font-size:13pt;color:#3a3228}
-.box b{color:#5b3277}
-textarea{width:100%;min-height:210px;background:#fcfaf5;color:#1d1a16;border:1px solid #d5cbb8;border-radius:8px;padding:11px;font:12.5pt/1.58 "Microsoft YaHei";resize:vertical}
+.card{background:#171716;border:1px solid #2B2A26;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.tag{display:inline-block;padding:3px 10px;border-radius:6px;background:#1A2027;color:#8FB4E0;font-size:12pt;margin-right:6px;margin-bottom:4px;font-weight:600}
+.tag.book{background:#241D33;color:#C0A0E0}
+.tag.role{background:#16241B;color:#7CC79A}
+.box{background:#171716;border:1px solid #2B2A26;border-radius:8px;padding:11px;font-size:13pt;color:#E6E1D8}
+.box b{color:#C0A0E0}
+textarea{width:100%;min-height:210px;background:#171716;color:#F4F3EE;border:1px solid #2B2A26;border-radius:8px;padding:11px;font:12.5pt/1.58 "Microsoft YaHei";resize:vertical}
 .pager{display:flex;gap:14px;align-items:center;margin:18px 0}
 @media(max-width:1100px){.grid{grid-template-columns:1fr}}
 
 /* === Minimalist Light Override (2026-11-03) === */
-body{background:#f6f5f1!important;color:#19231f!important}
-header.min-topbar{max-width:1640px;margin:0 auto;padding:10px 26px 8px!important;background:transparent!important;border-bottom:1px solid #e3dfd6!important;display:flex;flex-direction:column;gap:8px}
+body{background:#0F0F0E!important;color:#F4F3EE!important}
+header.min-topbar{max-width:1640px;margin:0 auto;padding:10px 26px 8px!important;background:transparent!important;border-bottom:1px solid #2B2A26!important;display:flex;flex-direction:column;gap:8px}
 header.min-topbar .top-line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;width:100%}
 header.min-topbar .brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-header.min-topbar .brand a{color:#1f5c48;text-decoration:none;font-size:14pt;font-weight:600}
-header.min-topbar .brand strong{font-size:17.5pt;color:#19231f}
+header.min-topbar .brand a{color:#8FC7B5;text-decoration:none;font-size:14pt;font-weight:600}
+header.min-topbar .brand strong{font-size:17.5pt;color:#F4F3EE}
 header.min-topbar .tabs{margin:0!important;gap:8px!important;display:flex;flex-wrap:wrap}
 header.min-topbar .tabs button{padding:5px 13px!important;font-size:13pt!important;border-radius:8px!important}
 header.min-topbar .topnav{display:flex;gap:14px;font-size:13.5pt}
-header.min-topbar .topnav a{color:#63706a;text-decoration:none}
-header.min-topbar .topnav a:hover{color:#1f5c48}
+header.min-topbar .topnav a{color:#A8A59C;text-decoration:none}
+header.min-topbar .topnav a:hover{color:#8FC7B5}
 main{max-width:1640px!important;padding:10px 26px 44px!important}
-.toolbar,.bar{background:#fff!important;border:1px solid #e3dfd6!important;border-radius:11px!important;padding:10px 14px!important;margin-bottom:14px!important;box-shadow:none!important}
-.toolbar input[type="search"],.toolbar input[id^="q"],.bar input[type="search"],.bar input[id^="q"]{font-size:16.5pt!important;padding:9px 14px!important;border:1.5px solid #c9c4b8!important;border-radius:9px!important}
+.toolbar,.bar{background:#171716!important;border:1px solid #2B2A26!important;border-radius:11px!important;padding:10px 14px!important;margin-bottom:14px!important;box-shadow:none!important}
+.toolbar input[type="search"],.toolbar input[id^="q"],.bar input[type="search"],.bar input[id^="q"]{font-size:16.5pt!important;padding:9px 14px!important;border:1.5px solid #2B2A26!important;border-radius:9px!important}
 details.chip-fold{margin-top:8px;width:100%}
-details.chip-fold summary{cursor:pointer;color:#63706a;font-size:13.5pt;padding:4px 0;user-select:none}
+details.chip-fold summary{cursor:pointer;color:#A8A59C;font-size:13.5pt;padding:4px 0;user-select:none}
+
+/* 黑底版 2026-12-03：只换配色 */
+html{color-scheme:dark}
+::selection{background:#C8402A;color:#fff}
+
+/* 黑底版 2026-12-03：口令门 #jt_lock_box 由 JS 写死浅色内联样式，用 CSS 覆盖（不动 script） */
+#jt_lock_box{background:#171716!important;color:#F4F3EE!important;border-color:#4A7A6B!important;box-shadow:0 10px 28px rgba(0,0,0,.5)!important}
+#jt_lock_box [style*="color:#1d3338"]{color:#F4F3EE!important}
+#jt_lock_box [style*="color:#4a5d54"]{color:#A8A59C!important}
+#jt_lock_box #jt_pw_box{background:#0F0F0E!important;color:#F4F3EE!important;border-color:#4A4B45!important}
+#jt_lock_box #jt_pw_btn{background:#F4F3EE!important;color:#0F0F0E!important}
+#jt_lock_box #jt_pw_err{color:#E88A7A!important}
+/* 黑底版 2026-12-03：JS 生成卡片的内联写死色，用 CSS 覆盖（不动 script） */
 </style>
 </head>
 <body>
