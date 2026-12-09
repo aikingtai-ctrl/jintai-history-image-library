@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T13:51:28.137528+08:00",
+  "updated_at": "2026-12-09T06:17:59.437766+00:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -11027,6 +11027,13 @@
       "sha256": "d6b64b4d426c11611d6e147886a55e77e1a527e9ee2eea3947f3e40bbb24cf8f",
       "reason": "旧候选集中于直升机、棕榈火光与橙烟同一场景族，主图与原 PNG 近同画面；以五景原创概念图替换，原字节保留 Git。",
       "evidence": "AFI/BFI 1979片目、五份旧图Git字节与视觉冻结账、五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "john-lewis-monty-the-penguin-2014",
+      "src": "film-ai/john-lewis-monty-the-penguin-2014.jpg",
+      "sha256": "ed07b19eb1a73e7ba78e14ff616ede83825fa5b10d7f670def042bbb57c6c710",
+      "reason": "旧 JPEG 呈现红衣小女孩且不见企鹅；广告主与 D&AD 2014 年作品记录均指向男孩 Sam 和企鹅 Monty。此图与作品身份明显不符，暂停展示；未证旧图具体来源。",
+      "evidence": "第30批固定原字节完整 GET v822、首图重放 v823、目视疑点 v832；John Lewis 官方原广告 https://www.youtube.com/watch?v=iccscUFY860 ；D&AD https://www.dandad.org/work/d-ad-awards-archive/montys-christmas"
     }
   ]
 }
