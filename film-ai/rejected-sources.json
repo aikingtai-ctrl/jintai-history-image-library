@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T10:13:03.922328+08:00",
+  "updated_at": "2026-12-09T11:29:53.556338+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10894,6 +10894,34 @@
       "sha256": "317443aea72e158ac81a9ac714ad21b861fc6fe770de6cdb5d17ea8e18f7dba1",
       "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 2/1，为同画面导出变体；封堵未来重复接入。",
       "evidence": "AFI/BFI《2001: A Space Odyssey》1968片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "the-godfather-1972",
+      "src": "film-ai/representatives-20261130-b44/the-godfather-1972.jpg",
+      "sha256": "9de339b16e2b3a45a87f8cbd775e914ecf923145c63a6612c7431e9c904be263",
+      "reason": "旧 AI 主图仅有空桌和黑猫，与未路由 PNG 为同画面导出；改用五景原创概念图。",
+      "evidence": "AFI/BFI《The Godfather》1972片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "the-godfather-1972",
+      "src": "film-ai/decks/film-the-godfather-1972.webp",
+      "sha256": "4af023b720cafc30f2c79e51cd59b27dcd262d260be3467273d3c9aa4885f9bc",
+      "reason": "旧准入书房首领抚猫画面单帧出处与授权未证，且与另一已准入画面语义重复；退役保留 Git 原资产。",
+      "evidence": "AFI/BFI《The Godfather》1972片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "the-godfather-1972",
+      "src": "film-ai/restored/the-godfather-1972.jpg",
+      "sha256": "5a320c77fad0281f5a9f0e5ca19232463e2a91c41fff6a57893db22314d95f61",
+      "reason": "旧准入低清书房首领抚猫画面重复前一景主题，单帧出处与授权未证；退役。",
+      "evidence": "AFI/BFI《The Godfather》1972片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "the-godfather-1972",
+      "src": "film-ai/representatives-20261130-b44/originals/the-godfather-1972.png",
+      "sha256": "04af88455ba750facce16c2d128a7952c993fe160644ac92e1c1fef08e89e5ae",
+      "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 0/1，为同画面导出变体；封堵未来重复接入。",
+      "evidence": "AFI/BFI《The Godfather》1972片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
     }
   ]
 }
