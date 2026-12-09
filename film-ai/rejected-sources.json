@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T06:17:59.437766+00:00",
+  "updated_at": "2026-12-09T15:02:07.199528+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -11034,6 +11034,34 @@
       "sha256": "ed07b19eb1a73e7ba78e14ff616ede83825fa5b10d7f670def042bbb57c6c710",
       "reason": "旧 JPEG 呈现红衣小女孩且不见企鹅；广告主与 D&AD 2014 年作品记录均指向男孩 Sam 和企鹅 Monty。此图与作品身份明显不符，暂停展示；未证旧图具体来源。",
       "evidence": "第30批固定原字节完整 GET v822、首图重放 v823、目视疑点 v832；John Lewis 官方原广告 https://www.youtube.com/watch?v=iccscUFY860 ；D&AD https://www.dandad.org/work/d-ad-awards-archive/montys-christmas"
+    },
+    {
+      "wid": "the-shining-1980",
+      "src": "film-ai/representatives-20261130-b44/the-shining-1980.jpg",
+      "sha256": "4fa3a90138d4e0fa7b27d8ef1136f8ad18cec398bdd0fa42327e18579eeb8295",
+      "reason": "旧候选都集中于山湖公路行车同一场景族，AI JPG 与原 PNG 同图；以五景原创概念图替换，原资产保留 Git。",
+      "evidence": "AFI/BFI 1980片目、四份旧图Git原字节冻结账与五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "the-shining-1980",
+      "src": "film-ai/decks/film-the-shining-1980.webp",
+      "sha256": "f60f880bee3fa2c135032d6b2586f0276d5a81ed6fc6e466233c85e817a85db3",
+      "reason": "旧候选都集中于山湖公路行车同一场景族，AI JPG 与原 PNG 同图；以五景原创概念图替换，原资产保留 Git。",
+      "evidence": "AFI/BFI 1980片目、四份旧图Git原字节冻结账与五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "the-shining-1980",
+      "src": "film-ai/restored/the-shining-1980.jpg",
+      "sha256": "d6f022131111bc89a22aa096cc7ff3c681fc9234079661903b2497184fd244e5",
+      "reason": "旧候选都集中于山湖公路行车同一场景族，AI JPG 与原 PNG 同图；以五景原创概念图替换，原资产保留 Git。",
+      "evidence": "AFI/BFI 1980片目、四份旧图Git原字节冻结账与五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
+    },
+    {
+      "wid": "the-shining-1980",
+      "src": "film-ai/representatives-20261130-b44/originals/the-shining-1980.png",
+      "sha256": "05763f2b715f3ef81d0baa184dbd03dcd9023156b85ec0c51f42704efd2d8042",
+      "reason": "旧候选都集中于山湖公路行车同一场景族，AI JPG 与原 PNG 同图；以五景原创概念图替换，原资产保留 Git。",
+      "evidence": "AFI/BFI 1980片目、四份旧图Git原字节冻结账与五张GPT Image原图差异验收；未将来源未证推断为已证串片。"
     }
   ]
 }
