@@ -182,10 +182,15 @@ jobs:
 
           raw_paths = [p.decode("utf-8") for p in git_bytes("ls-tree", "-r", "-z", "--name-only", "HEAD").split(b"\x00") if p]
           raw_paths_set = set(raw_paths)
-          m3k_prefix = "images/m3k-01/"
-          m3k_commit = "94b03dd51129e841a320d0a0d8b250f54481600f"
-          m3k_files = sorted(p for p in raw_paths if p.startswith(m3k_prefix))
-          assert m3k_files == [f"{m3k_prefix}M3K-{n:04d}.jpg" for n in range(1, 251)], "M3K-01 archive incomplete or changed"
+          m3k_archives = (
+              ("images/m3k-01/", "94b03dd51129e841a320d0a0d8b250f54481600f", 1, 250),
+              ("images/m3k-02/", "5c7bcaff207858bf436aad2f790781a811fe3f8b", 251, 500),
+          )
+          m3k_files_by_prefix = {}
+          for prefix, _commit, first, last in m3k_archives:
+              files = sorted(p for p in raw_paths if p.startswith(prefix))
+              assert files == [f"{prefix}M3K-{n:04d}.jpg" for n in range(first, last + 1)], f"{prefix} archive incomplete or changed"
+              m3k_files_by_prefix[prefix] = files
           # Keep saved JPEG evidence and expose only accepted GPT Image PNGs.
           history_pages = {
               "index.html": idx_html,
@@ -373,16 +378,18 @@ jobs:
               total_bytes += src.stat().st_size
               shutil.move(str(src), str(dst))
           assert all((site / rel).is_file() for rel in required_film_sources), "Film source overlay omitted from Pages artifact"
-          assert not any((site / rel).exists() for rel in m3k_files), "M3K JPEG unexpectedly staged"
-          m3k_links = site / m3k_prefix / "links.json"
-          m3k_links.parent.mkdir(parents=True, exist_ok=True)
-          m3k_raw_base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{m3k_commit}/{m3k_prefix}"
-          m3k_links.write_text(json.dumps({
-              "source": "GitHub Raw", "source_commit": m3k_commit,
-              "count": len(m3k_files),
-              "images": {path.rsplit("/", 1)[-1][:-4]: m3k_raw_base + path.rsplit("/", 1)[-1] for path in m3k_files},
-          }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-          total_bytes += m3k_links.stat().st_size
+          for prefix, commit, _first, _last in m3k_archives:
+              files = m3k_files_by_prefix[prefix]
+              assert not any((site / rel).exists() for rel in files), f"{prefix} JPEG unexpectedly staged"
+              links = site / prefix / "links.json"
+              links.parent.mkdir(parents=True, exist_ok=True)
+              raw_base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{commit}/{prefix}"
+              links.write_text(json.dumps({
+                  "source": "GitHub Raw", "source_commit": commit,
+                  "count": len(files),
+                  "images": {path.rsplit("/", 1)[-1][:-4]: raw_base + path.rsplit("/", 1)[-1] for path in files},
+              }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+              total_bytes += links.stat().st_size
           rejected_staged = site / "film-ai" / "rejected-sources.json"
           assert rejected_staged.is_file() and json.loads(rejected_staged.read_text(encoding="utf-8")) == rejected, "Film rejection ledger missing from Pages artifact"
           aliases_staged = site / "film-ai" / "work-aliases.js"
