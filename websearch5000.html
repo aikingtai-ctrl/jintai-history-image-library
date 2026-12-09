@@ -6,55 +6,72 @@
 <title>中国历史文化图库 · 全网搜索考证总馆藏 195,000 条提示词总专集（突破10万条里程碑 · 19,500组×10景）</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f4f2ed;color:#263a40;font:18pt/1.6 "Microsoft YaHei",sans-serif}
+body{margin:0;background:#0F0F0E;color:#F4F3EE;font:18pt/1.6 "Microsoft YaHei",sans-serif}
 header,main{max-width:1720px;margin:auto;padding:22px 32px}
-h1{font-size:30pt;margin:6px 0;color:#1d4d44}
+h1{font-size:30pt;margin:6px 0;color:#8ec9b5}
 .stats{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
-.stats span{background:#e4eade;padding:8px 16px;border-radius:8px;font-size:16pt;font-weight:bold}
-.notice{border-left:5px solid #1d4d44;background:#eef6f3;padding:12px 18px;font-size:16pt;color:#223;border-radius:0 8px 8px 0;margin:12px 0}
+.stats span{background:#1d2b25;padding:8px 16px;border-radius:8px;font-size:16pt;font-weight:bold}
+.notice{border-left:5px solid #3f8f7e;background:#1d2b25;padding:12px 18px;font-size:16pt;color:#F4F3EE;border-radius:0 8px 8px 0;margin:12px 0}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
-.row b{font-size:16pt;color:#5d6b63;min-width:95px}
-.chip{font-size:15pt;padding:6px 14px;border:1px solid #92a197;border-radius:20px;background:#fff;cursor:pointer}
-.chip.on{background:#1d4d44;color:#fff;border-color:#1d4d44}
-input,select,button{font:16pt "Microsoft YaHei";padding:9px 14px;border:1px solid #92a197;border-radius:6px;background:#fff;color:#263a40}
+.row b{font-size:16pt;color:#A8A59C;min-width:95px}
+.chip{font-size:15pt;padding:6px 14px;border:1px solid #3c424f;border-radius:20px;background:#171716;cursor:pointer}
+.chip.on{background:#1d4d44;color:#fff;border-color:#8ec9b5}
+input,select,button{font:16pt "Microsoft YaHei";padding:9px 14px;border:1px solid #3c424f;border-radius:6px;background:#171716;color:#F4F3EE}
 input{flex:1;min-width:280px}
 button{cursor:pointer}
-button.primary{background:#284b45;color:#fff;border-color:#284b45}
-button.red{background:#8a1c1c;color:#fff;border-color:#8a1c1c}
+button.primary{background:#284b45;color:#fff;border-color:#8ec9b5}
+button.red{background:#8a1c1c;color:#fff;border-color:#E0785F}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-.card{padding:18px;background:#fff;border:1px solid #d5ddd3;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.04)}
-.card h3{margin:0 0 8px;font-size:19pt;color:#1d3532}
-.tag{display:inline-block;background:#eef2f7;border-radius:6px;padding:2px 10px;margin-right:6px;font-size:13pt}
-.tag.era{background:#e4eade;color:#284b45;font-weight:bold}
-.tag.inst{background:#fdf3f3;color:#8a1c1c;font-weight:bold}
-.evidence{font-size:14pt;color:#444;background:#f9f8f4;border-left:4px solid #284b45;padding:8px 12px;margin:8px 0;border-radius:4px}
-textarea{width:100%;min-height:190px;font:14pt/1.55 "Microsoft YaHei";padding:12px;border:1px solid #b5c2b7;border-radius:6px;background:#fcfcfa;color:#1f3128;margin:8px 0;resize:vertical}
+.card{padding:18px;background:#171716;border:1px solid #2B2A26;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.card h3{margin:0 0 8px;font-size:19pt;color:#8ec9b5}
+.tag{display:inline-block;background:#262b35;border-radius:6px;padding:2px 10px;margin-right:6px;font-size:13pt}
+.tag.era{background:#1d2b25;color:#8ec9b5;font-weight:bold}
+.tag.inst{background:#2b1d1b;color:#E0785F;font-weight:bold}
+.evidence{font-size:14pt;color:#D8D2C5;background:#1d2b25;border-left:4px solid #3f8f7e;padding:8px 12px;margin:8px 0;border-radius:4px}
+textarea{width:100%;min-height:190px;font:14pt/1.55 "Microsoft YaHei";padding:12px;border:1px solid #3c424f;border-radius:6px;background:#171716;color:#F4F3EE;margin:8px 0;resize:vertical}
 .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.msg{color:#8a1c1c;font-size:14pt;font-weight:bold}
+.msg{color:#E0785F;font-size:14pt;font-weight:bold}
 .pager{display:flex;gap:14px;align-items:center;margin:20px 0;flex-wrap:wrap}
 @media(max-width:1100px){.grid{grid-template-columns:1fr}}
 
 /* === Minimalist Search-First Override (2026-11-03) === */
 [hidden]{display:none!important}
-body{background:#f6f5f1!important;color:#19231f!important}
+body{background:#0F0F0E!important;color:#F4F3EE!important}
 header.min-topbar{max-width:1640px;margin:0 auto;padding:10px 26px 6px!important;background:transparent!important;border:0!important;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header.min-topbar .brand{display:flex;align-items:baseline;gap:10px;font-size:14pt;color:#63706a}
-header.min-topbar .brand strong{font-size:17.5pt;color:#19231f}
-header.min-topbar .brand a{color:#1f5c48;text-decoration:none;font-weight:600}
+header.min-topbar .brand{display:flex;align-items:baseline;gap:10px;font-size:14pt;color:#A8A59C}
+header.min-topbar .brand strong{font-size:17.5pt;color:#F4F3EE}
+header.min-topbar .brand a{color:#8ec9b5;text-decoration:none;font-weight:600}
 header.min-topbar .topnav{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5pt}
-header.min-topbar .topnav a{color:#63706a;text-decoration:none}
-header.min-topbar .topnav a:hover{color:#1f5c48}
+header.min-topbar .topnav a{color:#A8A59C;text-decoration:none}
+header.min-topbar .topnav a:hover{color:#8ec9b5}
 main{max-width:1640px!important;padding:6px 26px 44px!important}
 .toolbar{background:transparent!important;border:0!important;padding:0!important;margin-bottom:8px!important;box-shadow:none!important}
-.search-top{position:sticky;top:0;z-index:35;background:rgba(246,245,241,.96);backdrop-filter:blur(8px);padding:10px 0 12px;border-bottom:1px solid #e3dfd6;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.search-top input[type="search"],.search-top input#q{flex:1 1 380px!important;font-size:16.5pt!important;padding:10px 14px!important;border:1.5px solid #c9c4b8!important;border-radius:10px!important;background:#fff!important;color:#19231f!important}
-.search-top input#q:focus{outline:none!important;border-color:#1f5c48!important;box-shadow:0 0 0 3px rgba(31,92,72,.12)!important}
-.search-top select,.search-top button{font-size:14pt!important;padding:9px 13px!important;border:1px solid #d2cdc2!important;border-radius:9px!important;background:#fff!important;color:#19231f!important;cursor:pointer}
-.search-top button.adv-btn{background:#fbfaf7!important;color:#35443e!important}
-.adv-box{margin-top:10px;background:#fff;border:1px solid #e3dfd6;border-radius:12px;padding:10px 16px;box-shadow:0 6px 20px rgba(0,0,0,.04);max-height:min(44vh,430px);overflow-y:auto;overscroll-behavior:contain}
-.pager{margin:8px 0 12px!important;font-size:13.5pt!important;color:#63706a}
-.card{border-color:#e3dfd6!important;border-radius:11px!important;box-shadow:none!important}
-.card:hover{border-color:#9ab8ac!important;box-shadow:0 6px 18px rgba(24,42,35,.06)!important}
+.search-top{position:sticky;top:0;z-index:35;background:rgba(15,15,14,.96);backdrop-filter:blur(8px);padding:10px 0 12px;border-bottom:1px solid #2B2A26;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search-top input[type="search"],.search-top input#q{flex:1 1 380px!important;font-size:16.5pt!important;padding:10px 14px!important;border:1.5px solid #3c424f!important;border-radius:10px!important;background:#171716!important;color:#F4F3EE!important}
+.search-top input#q:focus{outline:none!important;border-color:#8ec9b5!important;box-shadow:0 0 0 3px rgba(63,143,126,.25)!important}
+.search-top select,.search-top button{font-size:14pt!important;padding:9px 13px!important;border:1px solid #3c424f!important;border-radius:9px!important;background:#171716!important;color:#F4F3EE!important;cursor:pointer}
+.search-top button.adv-btn{background:#1E1E1C!important;color:#D8D2C5!important}
+.adv-box{margin-top:10px;background:#171716;border:1px solid #2B2A26;border-radius:12px;padding:10px 16px;box-shadow:0 6px 20px rgba(0,0,0,.35);max-height:min(44vh,430px);overflow-y:auto;overscroll-behavior:contain}
+.pager{margin:8px 0 12px!important;font-size:13.5pt!important;color:#A8A59C}
+.card{border-color:#2B2A26!important;border-radius:11px!important;box-shadow:none!important}
+.card:hover{border-color:#3f8f7e!important;box-shadow:0 6px 18px rgba(0,0,0,.35)!important}
+</style>
+
+<style>/* 黑底版 2026-12-03：只换配色，结构/功能/JS 不动 */
+:root{color-scheme:dark}
+
+/* 黑底版：密码门 #jt_lock_box（JS 内联浅色，不动 script，纯 CSS 覆盖） */
+#jt_lock_box{background:#171716!important;color:#F4F3EE!important;border-color:#3f8f7e!important;box-shadow:0 10px 28px rgba(0,0,0,.45)!important}
+#jt_lock_box div[style*="color:#1d3338"]{color:#F4F3EE!important}
+#jt_lock_box div[style*="color:#4a5d54"]{color:#A8A59C!important}
+#jt_lock_box #jt_pw_box{background:#0F0F0E!important;color:#F4F3EE!important;border-color:#3c424f!important}
+#jt_lock_box #jt_pw_box::placeholder{color:#A8A59C!important}
+#jt_lock_box #jt_pw_btn{background:#2e6b5e!important;color:#fff!important}
+#jt_lock_box #jt_pw_err{color:#E0785F!important}
+
+[style*="color:#1d4d44"]{color:#8ec9b5!important}
+
+::selection{background:var(--accent,#C8402A);color:#fff}
 </style>
 </head>
 <body>
@@ -74,7 +91,7 @@ main{max-width:1640px!important;padding:6px 26px 44px!important}
 <main>
 <div class="toolbar">
   <div class="search-top"><input id="q" type="search" autofocus placeholder="支持多关键词空格组合检索（如：渤海国 舍利、南诏 铁柱、西辽 铜镜、楼船、水运仪象台、攻城、战车）…">
-<select id="sort" style="font-size:15pt;padding:8px 12px;border:1px solid #d9d0be;border-radius:8px;background:#fff;font-weight:bold;color:#1d4d44">
+<select id="sort" style="font-size:15pt;padding:8px 12px;border:1px solid #3c424f;border-radius:8px;background:#171716;font-weight:bold;color:#8ec9b5">
   <option value="chrono">排序：按历史朝代与细分政权正序（夏→商→周→秦汉→魏晋→隋唐→宋元明清 · 推荐）</option>
   <option value="newest">排序：按最新扩充批次优先（最新→最早）</option>
   <option value="seq">排序：按专集入库序号（1→N）</option>
@@ -138,7 +155,7 @@ main{max-width:1640px!important;padding:6px 26px 44px!important}
   </div>
 </div>
 <div class="pager">
-<span id="count" style="font-weight:bold;color:#1d4d44"></span>
+<span id="count" style="font-weight:bold;color:#8ec9b5"></span>
 <button id="prev">上一页</button>
 <span id="pageInfo"></span>
 <button id="next">下一页</button>
