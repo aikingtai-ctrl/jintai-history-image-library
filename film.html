@@ -553,6 +553,7 @@ table.fp-mat tbody tr:hover td{color:#fff}
 </dialog>
 <div id="toast"></div><div id="printArea"></div>
 <script src="film-ai/manifest.js?v=7c01d551a52cb44d"></script>
+<script src="film-ai/concept-covers-manifest.js?v=8ff313f29ca5269e"></script>
 <script src="film-ai/decks/manifest.js?v=20261117-gpt-image-film-1827"></script>
 <script src="film-ai/shots-manifest.js?v=f5ef3fa6a9089b6c"></script>
 <script src="film-ai/work-aliases.js?v=652386844b174231"></script>
@@ -1085,7 +1086,7 @@ async function openDetail(id){let r=BYID.get(id);if(!r){const rw=resolveWorkFrom
  const workAiSrc=getFilmAiSrc(w.wid);
  $('dBody').innerHTML=`<div class="dbody"><div><div class="vis${visualHasImage(r)?' opens-image':''}" id="dVisZoom" title="点击全屏放大检视">${visual(r,1100,true)}</div>
  <div class="palbig">${P.map(c=>`<div style="background:${c}" data-hex="${c}" title="点击复制色值"><span>${c}</span></div>`).join('')}</div>
- ${workAiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" title="点击打开《${esc(w.t)}》图片文件" style="margin:10px 0"><img src="${esc(workAiSrc)}" alt="${esc(w.t)} AI 代表图" loading="lazy"><span class="film-ai-badge">AI 代表图 · ${esc(w.t)}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:''}
+ ${workAiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" title="点击打开《${esc(w.t)}》图片文件" style="margin:10px 0"><img src="${esc(workAiSrc)}" alt="${esc(w.t)} ${isFilmConceptCover(w.wid,workAiSrc)?'原创概念代表图，非原片帧':'AI 代表图'}" loading="lazy"><span class="film-ai-badge">${isFilmConceptCover(w.wid,workAiSrc)?'H3 原创概念代表图 · 非原片帧':'AI 代表图 · '+esc(w.t)}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:''}
  <p class="muted small">${f?'真实截帧 · 色板为实测（本机内部版）':shotImageSrc(r.id)?(isWorkRepresentativeShot(r.id)?'同片高清代表图，用于替换该处 SVG 示意图；不是该镜原帧。镜头标签与色板仍待原片核验。点击画面可放大或在新窗口查看图片文件。':'AI 原创参考画面，依据本镜描述生成；不是影片原帧。色板仍为估色，镜头标签仍待对照原片核验。点击画面可放大或在新窗口查看图片文件。'):pending?'依据对应来源静帧撰写画面分析，无本机截帧。摄影标签待标注，色板待测；不能据此确认运镜、器材或精确参数。经典代表性仍待逐片精选。':'示意图：按标签自动绘制（画幅、主光方向、剪影大小与位置、构图线、天气），色板为估色，不是影片原帧。看原片画面用下面的外链。'}</p>
  ${pending?`<p class="muted small">核验状态：${esc(r.verification||'观图待人工核')}</p>`:''}${limits?`<p class="muted small">画面限制：${esc(limits)}</p>`:''}${r.review?`<p class="muted small">复核记录：${esc(r.review)}</p>`:''}
  <h3>这一镜</h3><p class="note">${esc(r.sc)}${r.wh?`<br><span class="muted small">位置：${esc(r.wh)}${r.pl?' · '+esc(r.pl):''}</span>`:r.pl?`<br><span class="muted small">${esc(r.pl)}</span>`:''}</p>
@@ -1802,6 +1803,7 @@ let WPAGE=0,WORKS_RENDER_TOKEN=0,LAST_RENDERED_WORKS_COUNT=0;const WPS=100;const
 let WORKS_VIEW_MODE=(()=>{const u=new URLSearchParams(location.search).get('wview');if(u==='large'||u==='2col'||u==='grid')return u;try{const s=localStorage.getItem('jt_works_view_v2');if(s==='large'||s==='2col'||s==='grid')return s;}catch(e){}return'grid';})();
 function resolveFilmAiAsset(rel){if(!rel)return'';if(/^https?:/i.test(rel))return rel;return IS_GH_FILM?`https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/main/${rel}`:rel;}
 function resolveFilmAiLegacyAsset(rel){return resolveFilmAiAsset(rel);}
+function isFilmConceptCover(wid,src){const cover=(window.FILM_CONCEPT_COVERS||{})[wid];return !!(cover&&src&&resolveFilmAiAsset(cover)===resolveFilmAiAsset(src));}
 function getFilmAiSrc(wid){
  if(FILM_IMAGE_HOLD_WIDS.has(wid))return'';
  const batchRepresentative=(window.FILM_AI_IMAGES||{})[wid];if(typeof batchRepresentative==='string'&&(batchRepresentative.startsWith('film-ai/firstshot-')||batchRepresentative.startsWith('film-ai/contentref-20261127-batch2/')))return resolveFilmAiAsset(batchRepresentative);
@@ -1817,14 +1819,17 @@ function getFilmAiSrc(wid){
  if(generated)return shotImageSrc(generated.id);
  const deckCover=(window.FILM_DECK_COVERS||{})['film:'+wid];
  if(deckCover&&!isKnownBadFilmSource(deckCover))return resolveFilmAiAsset(deckCover);
- return resolveFilmAiLegacyAsset(representative||'');
+ if(representative)return resolveFilmAiLegacyAsset(representative);
+ const concept=(window.FILM_CONCEPT_COVERS||{})[wid];
+ return concept&&!isKnownBadFilmSource(concept)?resolveFilmAiAsset(concept):'';
 }
  function workPhotoEntries(w){if(!w||FILM_IMAGE_HOLD_WIDS.has(w.wid))return[];const out=[],seen=new Set(),kindNames={primary:'影片主图',representative:'单片代表图',cover:'AI 图集封面',shot:'逐镜参考图',work:'作品关联图',concept:'AI 概念参考图'};
   const add=(src,shotId='',kind='参考画面')=>{if(!src||out.length>=5||window.FILM_BAD_SOURCE_CHECK?.(src))return;const resolved=resolveFilmAiAsset(src),key=filmImageKey(resolved);if(seen.has(key))return;seen.add(key);const label=(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'';out.push({src:resolved,shotId,kind:kind==='primary'&&label.startsWith('GPT Image ·')?'AI 概念参考图':kindNames[kind]||kind});};
   const batchRepresentative=(window.FILM_AI_IMAGES||{})[w.wid];if(typeof batchRepresentative==='string'&&batchRepresentative.startsWith('film-ai/firstshot-'))add(batchRepresentative,'',(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'representative');
   const curated=(window.FILM_WORK_GALLERIES||{})[w.wid];
   if(Array.isArray(curated)&&curated.length){curated.forEach(x=>{if(typeof x==='string')add(x);else if(x)add(x.src||x.path,x.shotId||'',x.kind||'参考画面');});return out;}
-  add(getFilmAiSrc(w.wid),'',(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'单片代表图');
+  const selectedSrc=getFilmAiSrc(w.wid);
+  add(selectedSrc,'',isFilmConceptCover(w.wid,selectedSrc)?'原创概念代表图·非原片帧':((window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'单片代表图'));
   if(!out.length){for(const r of BYW.get(w.i)||[]){const f=frOf(r),src=f?`${FRAME_DIR}/${f.f}`:shotImageSrc(r.id);if(src){add(src,r.id,f?'原片截帧':'逐镜参考图');break;}}}
   return out;}
 function filmGroupWorks(w){if(!w)return[];const key=(window.FILM_WORK_ALIASES||{})[w.wid]||w.wid,canonical=WORK_BY_WID.get(key)||w;
@@ -1872,8 +1877,8 @@ function renderWorks(){const token=++WORKS_RENDER_TOKEN,q=$('wq').value.trim().t
   const aiGeneratedJpg=FILM_AI_GENERATED_WIDS.has(w.wid)&&/(?:^|\/)film-ai\/[^/?#]+\.jpe?g(?:[?#]|$)/i.test(aiSrc||'');
   const aiGeneratedWebp=FILM_AI_GENERATED_WIDS.has(w.wid)&&/(?:^|\/)film-ai\/src-[^/?#]+\.webp(?:[?#]|$)/i.test(aiSrc||'');
   const aiGoal3377=/(?:^|\/)film-ai\/goal3377\/[^?#]+\.jpe?g(?:[?#]|$)/i.test(aiSrc||'');
-  const aiBadge=(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||(aiSrc?.includes('/gallery-reviewed/')?groupHero?.kind:'')||((window.FILM_AI_FIRST_SHOT_GOAL_WIDS||{})[w.wid]?'首镜头 AI 参考图':(window.FILM_SHOT_WORK_ROLES||{})[w.wid]||(aiReviewed||aiGoal3377?'原创概念图·高清':aiGeneratedJpg?'AI 小图·待升级':aiGeneratedWebp?'AI 代表图':aiWorkConcept?'原创概念图·高清':aiHires?'高清 AI 参考图':aiDeckCover?'原创概念图·高清':'旧版小图·待替换'));
-  const aiPreview=aiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" role="button" tabindex="0" title="点击查看《${esc(w.t)}》图片文件" aria-label="点击查看 ${esc(w.t)} 图片文件"><img src="${esc(aiSrc)}" alt="${esc(w.t)} AI 代表图" loading="lazy"><span class="film-ai-badge">${aiBadge}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:'<div class="film-ai-preview empty">等待 AI 代表图</div>';
+  const aiBadge=isFilmConceptCover(w.wid,aiSrc)?'H3 原创概念代表图 · 非原片帧':(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||(aiSrc?.includes('/gallery-reviewed/')?groupHero?.kind:'')||((window.FILM_AI_FIRST_SHOT_GOAL_WIDS||{})[w.wid]?'首镜头 AI 参考图':(window.FILM_SHOT_WORK_ROLES||{})[w.wid]||(aiReviewed||aiGoal3377?'原创概念图·高清':aiGeneratedJpg?'AI 小图·待升级':aiGeneratedWebp?'AI 代表图':aiWorkConcept?'原创概念图·高清':aiHires?'高清 AI 参考图':aiDeckCover?'原创概念图·高清':'旧版小图·待替换'));
+  const aiPreview=aiSrc?`<div class="film-ai-preview" data-zoom-wid="${esc(w.wid)}" role="button" tabindex="0" title="点击查看《${esc(w.t)}》图片文件" aria-label="点击查看 ${esc(w.t)} 图片文件"><img src="${esc(aiSrc)}" alt="${esc(w.t)} ${isFilmConceptCover(w.wid,aiSrc)?'原创概念代表图，非原片帧':'AI 代表图'}" loading="lazy"><span class="film-ai-badge">${aiBadge}</span><span class="film-ai-zoom-hint" aria-hidden="true"></span></div>`:'<div class="film-ai-preview empty">等待 AI 代表图</div>';
   return`<div class="wc"><h4>${esc(w.t)} <span class="muted" style="font-size:18px">${enShow?esc(enShow)+' · ':''}${esc(w.y||'')}${w.year_status==='待核'?'（年份待核）':''}</span></h4>
  <div class="m">${esc(metaParts)}</div>
  ${aiPreview}
