@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T11:29:53.556338+08:00",
+  "updated_at": "2026-12-09T11:57:26.315192+08:00",
   "policy": "Path remains denied even if bytes change, until the source is visually re-reviewed and this entry is removed.",
   "sources": [
     {
@@ -10922,6 +10922,20 @@
       "sha256": "04af88455ba750facce16c2d128a7952c993fe160644ac92e1c1fef08e89e5ae",
       "reason": "未路由 PNG 与旧 AI 主图 pHash/dHash 0/1，为同画面导出变体；封堵未来重复接入。",
       "evidence": "AFI/BFI《The Godfather》1972片目、四张旧图原字节目视、Git冻结账及五张GPT Image差异验收；旧图来源未证不等同已证串片"
+    },
+    {
+      "wid": "life-is-beautiful-1997",
+      "src": "film-ai/life-is-beautiful-1997.jpg",
+      "sha256": "2c887da24b9f876ef93e2d3b2a39bc67133f9cc307c74111335fd5a83debb4eb",
+      "reason": "旧 JPEG 是黑白礼帽及小胡子人物室内照；Miramax 1997《Life Is Beautiful》官方片目列主演/导演 Roberto Benigni，旧图与该片身份存在重大视觉不一致。先隔离首图，未证旧图确切出处。",
+      "evidence": "第29批固定JPEG完整GET及SHA256 v792；本地逐图目视 v800；Miramax官方片页 https://www.miramax.com/movie/life-is-beautiful-la-vita-e-bella/ （1997，Roberto Benigni）；旧图确切原帧及授权未证"
+    },
+    {
+      "wid": "johnnie-walker-the-man-who-walked-around-the-world-2009",
+      "src": "film-ai/johnnie-walker-the-man-who-walked-around-the-world-2009.jpg",
+      "sha256": "a32edde28b23c7c1203aec2e1e2b6cf5bbf7ca9fca3bf0afe2dfaf9f679507cd",
+      "reason": "旧 JPEG 为室内白衬衫胡须男士与地球仪；Diageo 记载2009广告由 Robert Carlyle 主演，The One Club 官方奖项记载该广告为最长连续跟拍且无隐形切点，旧图与该广告影像形态不符。先隔离首图，未证旧图确切出处。",
+      "evidence": "第29批固定JPEG完整GET及SHA256 v792；本地逐图目视 v800；Diageo https://www.diageo.com/en/news-and-media/stories/2024/making-strides-reflecting-on-25-years-of-keep-walking-and-its-future ；The One Club https://www.oneclub.org/awards/theoneshow/-award/12479/the-man-who-walked-around-the-world/ ；旧图确切原帧及授权未证"
     }
   ]
 }
