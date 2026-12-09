@@ -333,8 +333,8 @@ jobs:
                   # History thumbnails are served from GitHub Raw (+ testingcf fallback), not Pages.
                   if name not in history_files and not rel.startswith(("history-ai/page21-museum-originals/", "history-ai/page22-museum-originals/")):
                       continue
-              elif rel.startswith(m3k_prefix):
-                  # The 250 JPEGs remain in Git; fixed-commit Raw links are published below.
+              elif re.fullmatch(r"images/m3k-\d{2}/M3K-\d{4}\.jpg", rel):
+                  # Keep archived M3K JPEG batches in Git; Pages publishes only lightweight links.
                   continue
               selected.append(rel)
 
