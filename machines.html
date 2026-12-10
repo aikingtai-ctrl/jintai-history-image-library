@@ -800,7 +800,7 @@ header.min-topbar .topnav a:hover,header.min-topbar .brand a:hover{color:var(--a
   function m3kImgUrl(id) {
     const n = parseInt(id.slice(4), 10);
     const shard = Math.ceil(n / 250);
-    return "images/m3k-" + ("0" + shard).slice(-2) + "/" + id + ".jpg";
+    return "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/0fb002c9304775cc66da749578af934945b18d7f/images/m3k-" + ("0" + shard).slice(-2) + "/" + id + ".jpg";
   }
 
   function renderPage() {
