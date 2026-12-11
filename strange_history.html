@@ -193,6 +193,26 @@ button, input, select { font-family: var(--font-sans); }
 }
 .sub-en { font-family: var(--font-mono); font-size: 13.5px; color: var(--muted); margin: 0; }
 .summary-p { margin: 0; font-size: 17px; color: var(--ink); }
+.case-image {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--surface-alt);
+  color: var(--ink);
+  text-decoration: none;
+}
+.case-image img { display: block; width: 100%; height: auto; }
+.case-image img[hidden] { display: none; }
+.case-image-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 6px 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.case-image-action { text-decoration: underline; }
 .quote-box {
   margin: 0;
   padding: 12px 16px;
@@ -360,8 +380,13 @@ button, input, select { font-family: var(--font-sans); }
 </div>
 
 <script src="strange_history_data/manifest.js"></script>
+<script src="strange_history_data/images.js"></script>
 <script>
 const ITEMS = [];
+const caseImages = window.__STRANGE_HISTORY_IMAGES__ || {};
+document.getElementById('listGrid').addEventListener('error', event => {
+  if (event.target.matches('.case-image img')) event.target.hidden = true;
+}, true);
 window.__SH_SHARDS__ = window.__SH_SHARDS__ || {};
 window.__SH_SHARD__ = function(code, rows) {
   if (Array.isArray(rows)) window.__SH_SHARDS__[code] = rows;
@@ -413,6 +438,12 @@ function render() {
     const zhBlock = (state.mode === 'both' || state.mode === 'zh') ? `<p class="prompt-zh">${esc(x.pz)}</p>` : '';
     const enBlock = (state.mode === 'both' || state.mode === 'en') ? `<pre class="prompt-en">${esc(x.pe)}</pre>` : '';
     const safeUrl = /^https:\/\//.test(x.su || '') ? esc(x.su) : '#';
+    const image = caseImages[x.i];
+    const illustration = image?.preview && /^https:\/\//.test(image.original || '') ? `
+      <a class="case-image" href="${esc(image.original)}" target="_blank" rel="noopener noreferrer" aria-label="查看原图 · ${esc(x.t)}">
+        <img src="${esc(image.preview)}" width="${esc(image.width)}" height="${esc(image.height)}" loading="lazy" decoding="async" alt="${esc(x.t)}的 AI 历史情境插图">
+        <span class="case-image-info"><span>AI 历史情境插图</span><span class="case-image-action">查看原图 ↗</span></span>
+      </a>` : '';
     return `<article class="item" data-id="${esc(x.i)}">
       <div class="item-head">
         <span class="badge">${esc(x.i)}</span>
@@ -422,6 +453,7 @@ function render() {
       </div>
       <h2>${esc(x.t)}</h2>
       <p class="sub-en">${esc(x.te)}</p>
+      ${illustration}
       <p class="summary-p">${esc(x.sm)}</p>
       <blockquote class="quote-box">
         <div>“${esc(x.qt)}”</div>
