@@ -63,3 +63,5 @@ window.FILM_AI_REFERENCE_LABELS=Object.assign(window.FILM_AI_REFERENCE_LABELS||{
 window.FILM_AI_REFERENCE_LABELS["john-lewis-monty-the-penguin-2014"]="GPT Image · 原创概念画面 · 非原广告帧";
 
 window.FILM_AI_REFERENCE_LABELS["jay-chou-mojito-2020"]="GPT Image · 原创概念画面 · 非原 MV 帧";
+window.FILM_AI_IMAGES=Object.assign(window.FILM_AI_IMAGES||{}, {"src-wd-q14772351":"film-ai/src-wd-q14772351-20261211-concept.png","src-wd-q1506824":"film-ai/src-wd-q1506824-20261211-concept.png","src-wd-q16980242":"film-ai/src-wd-q16980242-20261211-concept.png","src-wd-q21450470":"film-ai/src-wd-q21450470-20261211-concept.png","src-wd-q216720":"film-ai/src-wd-q216720-20261211-concept.png","src-wd-q2293972":"film-ai/src-wd-q2293972-20261211-concept.png"});
+window.FILM_AI_REFERENCE_LABELS=Object.assign(window.FILM_AI_REFERENCE_LABELS||{}, {"src-wd-q14772351":"AI原创概念图（非原片帧）","src-wd-q1506824":"AI原创概念图（非原片帧）","src-wd-q16980242":"AI原创概念图（非原片帧）","src-wd-q21450470":"AI原创概念图（非原片帧）","src-wd-q216720":"AI原创概念图（非原片帧）","src-wd-q2293972":"AI原创概念图（非原片帧）"});
