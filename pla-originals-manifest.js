@@ -560,6 +560,28 @@ window.JINTAI_PLA_IMAGES = {
     "model": "GPT Image",
     "method": "codex_builtin_imagegen_historical_reconstruction"
   },
+  "HL-PLA-CO-1033": {
+    "filename": "HL-PLA-CO-1033.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-CO-1033.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-CO-1033.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ae767dc2a8f88ee3335e85c0d3995321d7bb55ed8e8d2d2df9470f827f09ad42",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-CO-1034": {
+    "filename": "HL-PLA-CO-1034.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-CO-1034.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-CO-1034.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d9276e5b35e282bf6ece0d1ce92b29415d4dbba8f23bce5e802710558fd23917",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
   "HL-PLA-CO-1161": {
     "filename": "HL-PLA-CO-1161.png",
     "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/c0c22637baff052d1564b0614dcbd99264072cbd/images/HL-PLA-CO-1161.png",
@@ -1070,6 +1092,17 @@ window.JINTAI_PLA_IMAGES = {
     "model": "GPT Image",
     "method": "codex_builtin_imagegen_historical_reconstruction"
   },
+  "HL-PLA-CO-2465": {
+    "filename": "HL-PLA-CO-2465.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-CO-2465.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-CO-2465.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "32d73a8c81ea164ea978cd7f3aece055e00537e7b5a4d35d877d6d5be46ccece",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
   "HL-PLA-CO-2561": {
     "filename": "HL-PLA-CO-2561.png",
     "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/57f1652c0b0e2984390c24fa2bfdd962530c9e2f/images/HL-PLA-CO-2561.png",
@@ -1540,6 +1573,17 @@ window.JINTAI_PLA_IMAGES = {
     "model": "GPT Image",
     "method": "codex_builtin_imagegen_historical_reconstruction"
   },
+  "HL-PLA-FA-0049": {
+    "filename": "HL-PLA-FA-0049.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-FA-0049.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-FA-0049.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e03cd191566cf48e2239ce5b08cadf147d6c2d262c8422d91221453c49f58af6",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
   "HL-PLA-FA-0145": {
     "filename": "HL-PLA-FA-0145.png",
     "original": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/739610878e85c0b98c518297e31a6467426b9d89/images/HL-PLA-FA-0145.png",
@@ -1977,6 +2021,28 @@ window.JINTAI_PLA_IMAGES = {
     "width": 1536,
     "height": 1024,
     "sha256": "ecab1bce8e63e9d0435e461728fb29fab521221d8d9fe77d0aa717f76584d8ed",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-FA-1072": {
+    "filename": "HL-PLA-FA-1072.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-FA-1072.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-FA-1072.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3d4844eb9acd7d882ac0972952c58a344a86e76865615f446cf5830667f0f0c7",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-FA-1073": {
+    "filename": "HL-PLA-FA-1073.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-FA-1073.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-FA-1073.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a9a1b78bc61149bd01a0e3a62fdaa7f45612b2879e687251767a57f7636dad5b",
     "model": "GPT Image",
     "method": "codex_builtin_imagegen_historical_reconstruction"
   },
@@ -2426,6 +2492,270 @@ window.JINTAI_PLA_IMAGES = {
     "width": 1536,
     "height": 1024,
     "sha256": "ae4ae8a33e07946935db9d0039607a1581accff99fef4eb23cb32cfcd300a86e",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0001": {
+    "filename": "HL-PLA-LS-0001.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0001.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0001.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8eb5cc849f6145b0d99f307a8e17e8d17d59879e866dda85e89548084535ad9d",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0002": {
+    "filename": "HL-PLA-LS-0002.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0002.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0002.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "17a4afcc058b985ba548f92dcd3166fb5b412b811af6b243e97f691515a1b72e",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0012": {
+    "filename": "HL-PLA-LS-0012.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0012.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0012.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5ba29b2c080216ec7523ec838790a471fec97c5075b8ae0c1e5ef9f04922eb7a",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0013": {
+    "filename": "HL-PLA-LS-0013.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0013.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0013.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b0d66d4801eb025fdd54334621b2742f776b0aeaeae2059f115a56197fc44fc0",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0014": {
+    "filename": "HL-PLA-LS-0014.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0014.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0014.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e029d301ee1ca4e8b8b75e3a054b7626bd16a148e184320df83241d5f147c129",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0015": {
+    "filename": "HL-PLA-LS-0015.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0015.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0015.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "99dc191104eb634f25b360826959cfb987f4d9d336693a58f0ba3c2cac060adb",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0016": {
+    "filename": "HL-PLA-LS-0016.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0016.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0016.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "41dc259207da16c7d2379d8be5fa63e4f172f673107896247691173de57281f0",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0017": {
+    "filename": "HL-PLA-LS-0017.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0017.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0017.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "83831709db5887b5547a7aba7af87418451a74998566539f3b667960634a4118",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0018": {
+    "filename": "HL-PLA-LS-0018.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0018.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0018.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1368a4bfa909eb80df14d0cc7698ae7ae45a3dd3e0a49ab2a64b8e17125ba507",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-LS-0019": {
+    "filename": "HL-PLA-LS-0019.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-LS-0019.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-LS-0019.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6c04f18cf8547e1f3d2f1eb6ecc54eddfc9ec66a945709d67a8b4ff668f5cff7",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0001": {
+    "filename": "HL-PLA-SC-0001.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0001.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0001.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bbcb2d8403031ab92c41588172b02bbd041610d4f215cf8789a447f8b8edfa1a",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0002": {
+    "filename": "HL-PLA-SC-0002.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0002.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0002.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "359c9dde1606d44604bd61dba70753511169689d0b1db70d1d73e51568bae9ff",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0003": {
+    "filename": "HL-PLA-SC-0003.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0003.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0003.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "80b3d18ab8d052c3ab029ffcd8da8056c8fbfd6ad14ff60b99f4763cc4e0830e",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0004": {
+    "filename": "HL-PLA-SC-0004.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0004.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0004.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e73870a60c0933fe5109e945266403eedaaf242cd4a853f6d509ac70e3e41837",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0005": {
+    "filename": "HL-PLA-SC-0005.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0005.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0005.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "003941983b090cfbfc900aa96ace65a728e7b98318a10017b9ebe6266cf4de2f",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0006": {
+    "filename": "HL-PLA-SC-0006.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0006.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0006.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d1f4ac6aa67e277b425a00aaf423eb544099b85a62ae7090448085ae193fc62f",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0408": {
+    "filename": "HL-PLA-SC-0408.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0408.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0408.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e717f7e2debdba5c1d89468b89827e6a6361788b006eebe94cda1b173312c54f",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0409": {
+    "filename": "HL-PLA-SC-0409.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0409.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0409.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "53407fe947ef97066055107bef48307224a584dc66d23166c40168926ee94fb5",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0410": {
+    "filename": "HL-PLA-SC-0410.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0410.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0410.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0d408d754dfafbd3e3eb366a27db4b3afe27f1af48a73c1e64069a2b8887723a",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0411": {
+    "filename": "HL-PLA-SC-0411.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0411.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0411.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "aaf943ff513fe257ce407e6e458110bdb2768ff517b3576e805ebc9b5fe4cea9",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0412": {
+    "filename": "HL-PLA-SC-0412.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0412.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0412.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "572e72dabafc22b141b736f76c026eb297c79ec5edeed083bc0262011484a5ec",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0413": {
+    "filename": "HL-PLA-SC-0413.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0413.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0413.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f943d546e87d6fc84bcc46195d0eff2045c35b05328dbc7c5e9b35938f2f22b7",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0414": {
+    "filename": "HL-PLA-SC-0414.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0414.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0414.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e090167725d2d9a78b91988a9bb97a4e8b73bf60a9d9b76be0cac7bb44199402",
+    "model": "GPT Image",
+    "method": "codex_builtin_imagegen_historical_reconstruction"
+  },
+  "HL-PLA-SC-0415": {
+    "filename": "HL-PLA-SC-0415.png",
+    "original": "https://github.com/aikingtai-ctrl/jintai-history-image-library/releases/download/pla-originals-0001/HL-PLA-SC-0415.png",
+    "release_tag": "pla-originals-0001",
+    "preview": "https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/afe5ce65269f3679c24fb8add463e8acfd8ae008/previews/HL-PLA-SC-0415.jpg",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "51cbc1b5d36ff75c2393d33ffa9bf5b2b947a0482c07bc76931cc8f1ebd30439",
     "model": "GPT Image",
     "method": "codex_builtin_imagegen_historical_reconstruction"
   }
