@@ -1,0 +1,1 @@
+window.JINTAI_EPICS_MAIN_STATUS={"version":"713788908dd23e9eb45ae2831ce95157f1c9b6053a18933d49309d3c70c2b899","accepted":200,"total":4148,"updated_at":"2026-12-11T15:46:56.275585+08:00","h3_accepted":0,"gpt_reused":200};
