@@ -6414,7 +6414,7 @@ function histSouthernSongAlternative(id){
 function histSouthernSongAlternativeKind(id){return /_gpt_image_/.test(histSouthernSongAlternative(id)?.original_dir||'')?'GPT Image':'MiniMax-H3-Image';}
 function openHistOriginal(r){if(window.JINTAI_GPT_2000_CORRECTIONS?.[r.id]?.action==='metadata_hold')return;
   const info=histOriginalInfo(r.id);
-  if(!info){openHistLightbox(r);return;}
+  if(!info||(info===window.JINTAI_PLA_IMAGES?.[r.id]&&info.release_tag)){openHistLightbox(r);return;}
   const tab=window.open('about:blank','_blank');
   if(!tab){alert('浏览器阻止弹出原图，请允许弹出窗口后重试。');return;}
   tab.opener=null;
@@ -6783,7 +6783,7 @@ function renderHlb(){
       const originalUrl=new URL(url,location.href),previewUrl=new URL(preview,location.href);
       if(originalUrl.origin===previewUrl.origin&&originalUrl.pathname===previewUrl.pathname)throw new Error('原图与预览路径相同');
       originalSrc=url;
-      raw.href=url;raw.textContent=native===window.JINTAI_QINHAN_IMAGES?.[r.id]?'新窗口查看秦汉原始 PNG ↗':groupMain?'新窗口查看十态组主图原生 PNG ↗':histMuseumCopy(r.id)?'新窗口查看馆藏高清浏览版 ↗':gpt||three?'新窗口查看 GPT Image PNG ↗':minguo?`新窗口查看 ${minguo.method==='gpt_image'?'GPT Image':'MiniMax-H3-Image'} 原生 PNG ↗`:regenerated?'新窗口查看重生成原始 PNG ↗':`新窗口查看原始 ${nativeFormat} ↗`;
+      raw.href=url;raw.textContent=native===window.JINTAI_PLA_IMAGES?.[r.id]&&native.release_tag?'打开 GitHub 下载 ↗':native===window.JINTAI_QINHAN_IMAGES?.[r.id]?'新窗口查看秦汉原始 PNG ↗':groupMain?'新窗口查看十态组主图原生 PNG ↗':histMuseumCopy(r.id)?'新窗口查看馆藏高清浏览版 ↗':gpt||three?'新窗口查看 GPT Image PNG ↗':minguo?`新窗口查看 ${minguo.method==='gpt_image'?'GPT Image':'MiniMax-H3-Image'} 原生 PNG ↗`:regenerated?'新窗口查看重生成原始 PNG ↗':`新窗口查看原始 ${nativeFormat} ↗`;
       download.href=histMuseumTiff(r.id)||historyDownloadUrl(url);download.textContent=groupMain?'下载十态组主图原生 PNG':histMuseumTiff(r.id)?'下载馆藏 TIFF 原件':gpt?.method==='museum_open_access_original'?'下载馆藏高清浏览版':gpt||three?'下载 GPT Image PNG':minguo?`下载 ${minguo.method==='gpt_image'?'GPT Image':'MiniMax-H3-Image'} 原生 PNG`:regenerated?'下载重生成原始 PNG':`下载原始 ${nativeFormat}`;download.hidden=true;
       $('hlbNote').textContent=`原图入口已就绪，当前显示预览图；原始 ${nativeFormat} 正在后台加载…`;
       const full=new Image();
@@ -7026,7 +7026,7 @@ document.addEventListener('keydown',e=>{
 <script src="history-ai/page24-originals-manifest.js?v=20261126-page24-120-r4" onload="if(typeof render==='function'&&window.DATA?.length)render()"></script>
 <script src="history-ai/page25-originals-manifest.js?v=20261127-page25-120" onload="if(typeof render==='function'&&window.DATA?.length)render()"></script>
 <script src="history-ai/page26-originals-manifest.js?v=20261130-page26-90" onload="if(typeof render==='function'&&window.DATA?.length)render()"></script>
-<script src="pla-originals-manifest.js?v=8b8921947d42" onload="if(typeof render==='function'&&R.length)render()"></script>
+<script src="pla-originals-manifest.js?v=c91d38da1a0b" onload="if(typeof render==='function'&&R.length)render()"></script>
 <script src="history-ai/specials-views-ui.js?v=20261126-4000"></script>
 <script src="qinhan-live.js?v=20261201-raw-manifest"></script>
 <script id="jt-original-modal-a11y-hlbRaw">(()=>{const link=document.getElementById("hlbRaw");if(!link)return;const sync=()=>{const label=(link.textContent||"").trim();if(label){link.setAttribute("aria-label",label);link.title=label;}const href=link.getAttribute("href");const active=!!href&&href!=="#"&&!/(加载失败|尺寸异常|暂不可用|解析失败|地址无效)/.test(label);link.classList.toggle("jt-original-action-icon",active);if(!href||href==="#")link.setAttribute("aria-disabled","true");else link.removeAttribute("aria-disabled");};sync();new MutationObserver(sync).observe(link,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:["href"]});})();</script><script>/* 首页朝代时间线 2026-12-03：复用既有筛选函数，不改原有逻辑 */
