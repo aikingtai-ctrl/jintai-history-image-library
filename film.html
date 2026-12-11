@@ -870,6 +870,7 @@ async function updateLiveShotManifest(){
 }
 const REJECTED_FILM_SOURCES=new Set(["film-ai/dune-2021.jpg","film-ai/avatar-2009.jpg","film-ai/battle-royale-2000.jpg","film-ai/cold-war-2018.jpg","film-ai/restored/princess-mononoke-1997.jpg","film-ai/gladiator-2000.jpg","film-ai/src-212567cf6648b055.jpg","film-ai/nike-airport-1998.jpg","film-ai/src-0e3b742ee32ab984.jpg","film-ai/levis-drugstore-1995.jpg","film-ai/loteria-de-navidad-justino-2015.jpg","film-ai/life-is-beautiful-1997.jpg","film-ai/johnnie-walker-the-man-who-walked-around-the-world-2009.jpg","film-ai/john-lewis-monty-the-penguin-2014.jpg","film-ai/jay-chou-mojito-2020.jpg"]);
 const FILM_IMAGE_HOLD_WIDS=new Set(["levis-drugstore-1995","loteria-de-navidad-justino-2015"]);
+const FILM_REVIEWED_HOLD_CONCEPTS=Object.freeze({"loteria-de-navidad-justino-2015":"https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/4a66543fe4be58c55fcb8a5a79d1dd0f4a0bc809/film-ai/loteria-de-navidad-justino-2015-20261211-concept.png","levis-drugstore-1995":"https://raw.githubusercontent.com/aikingtai-ctrl/jintai-history-image-library/4a66543fe4be58c55fcb8a5a79d1dd0f4a0bc809/film-ai/levis-drugstore-1995-20261211-concept.png"});
 const SAFE_FILM_FALLBACKS={"dune-2021":"film-ai/shots/YS-20261028-C15-dune-2021-11.webp","avatar-2009":"film-ai/decks/film-avatar-2009.webp","battle-royale-2000":"film-ai/quality-reviewed/battle-royale-2000.png","cold-war-2018":"film-ai/shots/YS-20261110-2300-cold-war-2018-06.webp","princess-mononoke-1997":"film-ai/decks/film-princess-mononoke-1997.webp","gladiator-2000":"film-ai/decks/film-gladiator-2000.webp"};
 function isKnownBadFilmSource(src){if(!src)return false;const value=String(src).split(/[?#]/)[0].toLowerCase(),at=value.lastIndexOf("film-ai/");return REJECTED_FILM_SOURCES.has(value)||(at>=0&&REJECTED_FILM_SOURCES.has(value.slice(at)));}
 window.FILM_BAD_SOURCE_CHECK=isKnownBadFilmSource;
@@ -1816,7 +1817,7 @@ function resolveFilmAiLegacyAsset(rel){return resolveFilmAiAsset(rel);}
 function isFilmConceptCover(wid,src){const cover=(window.FILM_CONCEPT_COVERS||{})[wid];return !!(cover&&src&&resolveFilmAiAsset(cover)===resolveFilmAiAsset(src));}
 function isFilmGptCover(wid,src){const cover=(window.FILM_GPT_COVERS||{})[wid];return !!(cover&&src&&resolveFilmAiAsset(cover)===resolveFilmAiAsset(src));}
 function getFilmAiSrc(wid){
- if(FILM_IMAGE_HOLD_WIDS.has(wid))return'';
+ if(FILM_IMAGE_HOLD_WIDS.has(wid)){const src=FILM_REVIEWED_HOLD_CONCEPTS[wid];return src&&(window.FILM_AI_IMAGES||{})[wid]===src?src:'';}
  const batchRepresentative=(window.FILM_AI_IMAGES||{})[wid];if(typeof batchRepresentative==='string'&&(batchRepresentative.startsWith('film-ai/firstshot-')||batchRepresentative.startsWith('film-ai/contentref-20261127-batch2/')))return resolveFilmAiAsset(batchRepresentative);
   const gallery=(window.FILM_WORK_GALLERIES||{})[wid];
   if(Array.isArray(gallery)&&gallery.length){for(const first of gallery){const src=typeof first==='string'?first:first&&first.src;if(src&&!isKnownBadFilmSource(src))return resolveFilmAiAsset(src);}}
@@ -1836,7 +1837,7 @@ function getFilmAiSrc(wid){
  const concept=(window.FILM_CONCEPT_COVERS||{})[wid];
  return concept&&!isKnownBadFilmSource(concept)?resolveFilmAiAsset(concept):'';
 }
- function workPhotoEntries(w){if(!w||FILM_IMAGE_HOLD_WIDS.has(w.wid))return[];const out=[],seen=new Set(),kindNames={primary:'影片主图',representative:'单片代表图',cover:'AI 图集封面',shot:'逐镜参考图',work:'作品关联图',concept:'AI 概念参考图'};
+ function workPhotoEntries(w){if(!w)return[];if(FILM_IMAGE_HOLD_WIDS.has(w.wid)){const src=getFilmAiSrc(w.wid);return src?[{src,shotId:"",kind:"AI原创概念图（非原片帧）"}]:[];}const out=[],seen=new Set(),kindNames={primary:'影片主图',representative:'单片代表图',cover:'AI 图集封面',shot:'逐镜参考图',work:'作品关联图',concept:'AI 概念参考图'};
   const add=(src,shotId='',kind='参考画面')=>{if(!src||out.length>=5||window.FILM_BAD_SOURCE_CHECK?.(src))return;const resolved=resolveFilmAiAsset(src),key=filmImageKey(resolved);if(seen.has(key))return;seen.add(key);const label=(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'';out.push({src:resolved,shotId,kind:kind==='primary'&&label.startsWith('GPT Image ·')?'AI 概念参考图':kindNames[kind]||kind});};
   const batchRepresentative=(window.FILM_AI_IMAGES||{})[w.wid];if(typeof batchRepresentative==='string'&&batchRepresentative.startsWith('film-ai/firstshot-'))add(batchRepresentative,'',(window.FILM_AI_REFERENCE_LABELS||{})[w.wid]||'representative');
   const curated=(window.FILM_WORK_GALLERIES||{})[w.wid];
