@@ -114,6 +114,7 @@ button, input, select { font-family: var(--font-sans); }
   gap: 12px;
 }
 .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.filter-row[hidden] { display: none; }
 .filter-label { font-size: 15px; font-weight: 700; color: var(--muted); min-width: 84px; }
 .chip {
   padding: 8px 12px;
@@ -343,7 +344,7 @@ button, input, select { font-family: var(--font-sans); }
       <button type="button" class="chip" data-cat="SH-01">SH-01 天火陨星与惊天巨爆 (30)</button><button type="button" class="chip" data-cat="SH-02">SH-02 奇天异象与诡谲气象 (30)</button><button type="button" class="chip" data-cat="SH-03">SH-03 古墓奇闻与千年异尸 (30)</button><button type="button" class="chip" data-cat="SH-04">SH-04 生灵异变与罕见奇兽 (30)</button><button type="button" class="chip" data-cat="SH-05">SH-05 宫廷悬案与帝王诡事 (30)</button><button type="button" class="chip" data-cat="SH-06">SH-06 幽冥奇案与刑狱悬谜 (30)</button><button type="button" class="chip" data-cat="SH-07">SH-07 异人方术与奇工幻戏 (30)</button><button type="button" class="chip" data-cat="SH-08">SH-08 城池异动与山川诡变 (30)</button><button type="button" class="chip" data-cat="SH-09">SH-09 疫疠怪症与社会异潮 (30)</button><button type="button" class="chip" data-cat="SH-10">SH-10 器物自鸣与秘宝奇踪 (30)</button>
     </div>
     <details class="sec-panel">
-      <summary>展开精细筛选：史料可信等级 / 朝代筛选 / 提示词显示模式</summary>
+      <summary>展开精细筛选：史料可信等级 / 朝代筛选</summary>
       <div class="sec-panel-body">
         <div class="filter-row" id="gradeRow">
           <span class="filter-label">史料等级</span>
@@ -352,7 +353,7 @@ button, input, select { font-family: var(--font-sans); }
           <button type="button" class="chip" data-grade="B">乙级·时人笔记 (76)</button>
           <button type="button" class="chip" data-grade="C">丙级·刑狱法医 (27)</button>
         </div>
-        <div class="filter-row" id="modeRow">
+        <div class="filter-row" id="modeRow" hidden>
           <span class="filter-label">呈现语言</span>
           <button type="button" class="chip on" data-mode="both">双语详版与引文</button>
           <button type="button" class="chip" data-mode="zh">仅中文十二段与史源</button>
@@ -454,21 +455,23 @@ function render() {
       <h2>${esc(x.t)}</h2>
       <p class="sub-en">${esc(x.te)}</p>
       ${illustration}
-      <p class="summary-p">${esc(x.sm)}</p>
-      <blockquote class="quote-box">
-        <div>“${esc(x.qt)}”</div>
-        <div class="quote-meta">
-          <span>史源：${esc(x.sb)} · ${esc(x.sc)}（${esc(x.ad)}）</span>
-          <a href="${safeUrl}" target="_blank" rel="noopener noreferrer">维基文库原文查证</a>
+      <div class="case-details" hidden>
+        <p class="summary-p">${esc(x.sm)}</p>
+        <blockquote class="quote-box">
+          <div>“${esc(x.qt)}”</div>
+          <div class="quote-meta">
+            <span>史源：${esc(x.sb)} · ${esc(x.sc)}（${esc(x.ad)}）</span>
+            <a href="${safeUrl}" target="_blank" rel="noopener noreferrer">维基文库原文查证</a>
+          </div>
+        </blockquote>
+        <p class="sci-note"><strong>现代科学/史学释疑：</strong>${esc(x.sn)}</p>
+        ${zhBlock}
+        ${enBlock}
+        <div class="card-actions">
+          <button type="button" class="btn primary copy-zh" data-id="${esc(x.i)}">复制中文十二段</button>
+          <button type="button" class="btn copy-en" data-id="${esc(x.i)}">复制英文 MJ</button>
+          <button type="button" class="btn slate copy-qt" data-id="${esc(x.i)}">复制古籍原句</button>
         </div>
-      </blockquote>
-      <p class="sci-note"><strong>现代科学/史学释疑：</strong>${esc(x.sn)}</p>
-      ${zhBlock}
-      ${enBlock}
-      <div class="card-actions">
-        <button type="button" class="btn primary copy-zh" data-id="${esc(x.i)}">复制中文十二段</button>
-        <button type="button" class="btn copy-en" data-id="${esc(x.i)}">复制英文 MJ</button>
-        <button type="button" class="btn slate copy-qt" data-id="${esc(x.i)}">复制古籍原句</button>
       </div>
     </article>`;
   }).join('');
