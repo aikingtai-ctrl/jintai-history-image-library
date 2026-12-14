@@ -324,15 +324,17 @@ function attachEpicMainImage(card, group) {
   if (!info || !epicMainBase || !/^[A-Za-z0-9_.-]+$/.test(info.original_dir || '') ||
       !/^[A-Za-z0-9_.-]+\.png$/.test(info.filename || '') ||
       !/^[A-Za-z0-9_.-]+\.webp$/.test(info.preview_filename || '') ||
-      !/^[0-9a-f]{64}$/i.test(info.sha256 || '')) {
+      !/^[0-9a-f]{64}$/i.test(info.sha256 || '') ||
+      !/^[0-9a-f]{64}$/i.test(info.preview_sha256 || '')) {
     if (old) old.remove();
     return;
   }
-  if (old?.dataset.sha === info.sha256 && old.dataset.base === epicMainBase) return;
+  if (old?.dataset.sha === info.sha256 && old.dataset.previewSha === info.preview_sha256 && old.dataset.base === epicMainBase) return;
   if (old) old.remove();
   const wrap = document.createElement('div');
   wrap.className = 'epic-main-wrap';
   wrap.dataset.sha = info.sha256;
+  wrap.dataset.previewSha = info.preview_sha256;
   wrap.dataset.base = epicMainBase;
   const link = document.createElement('a');
   link.className = 'epic-main-link';
@@ -344,7 +346,7 @@ function attachEpicMainImage(card, group) {
   img.loading = 'lazy';
   img.decoding = 'async';
   img.alt = group.code + ' ' + group.work_name + '主场景概念图';
-  img.src = epicMainBase + '/gallery-previews/' + encodeURIComponent(info.original_dir) + '/' + encodeURIComponent(info.preview_filename) + '?v=' + info.sha256;
+  img.src = epicMainBase + '/gallery-previews/' + encodeURIComponent(info.original_dir) + '/' + encodeURIComponent(info.preview_filename) + '?v=' + info.preview_sha256;
   link.appendChild(img);
   wrap.appendChild(link);
   const caption = document.createElement('div');
