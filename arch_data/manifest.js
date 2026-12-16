@@ -1,1 +1,1 @@
-window.SPEC_ALL_MANIFEST={"page":"arch5680.html","dir":"arch_data","version":"a45c1d91aaf8","meta_shard":null,"total_items":10164,"chunk_size":1500,"item_shards":["a_000.js","a_001.js","a_002.js","a_003.js","a_004.js","a_005.js","a_006.js"]};
+window.SPEC_ALL_MANIFEST={"page":"arch5680.html","dir":"arch_data","version":"c07b1a26489d","meta_shard":null,"total_items":10177,"chunk_size":1500,"item_shards":["a_000.js","a_001.js","a_002.js","a_003.js","a_004.js","a_005.js","a_006.js"]};
