@@ -292,7 +292,7 @@ jobs:
                   ):
                       continue
                   # Keep all daily index.html and current-month (202612+) pagination; omit older 202611 page_*.html (~38 MiB) from Pages artifact to keep _site safely under 950 MiB.
-                  if re.match(r"^每日更新/每日成果/(?:202611\d{2}|202612(?:0\d|1[0-4]))/.*/page_\d+\.html$", rel, re.I):
+                  if re.match(r"^每日更新/每日成果/(?:202611\d{2}|202612(?:0\d|1\d))/.*/page_\d+\.html$", rel, re.I):
                       continue
               if top == "film-originals" and name in ("png-assets.json", "build.mjs"):
                   continue
