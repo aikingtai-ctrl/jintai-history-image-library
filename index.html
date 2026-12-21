@@ -423,6 +423,7 @@ dialog#histLightbox::backdrop{background:rgba(26,26,24,.86)}
       <span class="chip purple" data-f="spec" data-v="志怪31">★ 57部志怪佛道传奇神魔 <small>(800组·8,000条)</small></span>
       <span class="chip purple" data-f="spec" data-v="lit200">★ 古典文学与民族史诗 <small>(4,200组·41,760条)</small></span>
       <span class="chip green" data-f="spec" data-v="websearch">★ 全网考证馆藏 <small>(21,500组·215,000条)</small></span>
+      <span class="chip star" data-f="spec" data-v="20261221n">★ 2026-12-21晚间21点汉唐考证 <small>(200组·2,000条)</small></span>
       <span class="chip star" data-f="spec" data-v="20261220n">★ 2026-12-20晚间21点汉唐考证 <small>(200组·2,000条)</small></span>
       <span class="chip star" data-f="spec" data-v="20261219n">★ 2026-12-19晚间21点汉唐考证 <small>(200组·2,000条)</small></span>
       <span class="chip star" data-f="spec" data-v="20261218n">★ 2026-12-18晚间21点汉唐考证 <small>(200组·2,000条)</small></span>
@@ -6215,6 +6216,7 @@ function matchSpec(r,sp){
   if(sp==='志怪31')return matchSubdyn(r,'志怪31');
   if(sp==='lit200')return (r.era==='文学与民间史诗'&&!r.id.startsWith('HLM-')&&!r.id.startsWith('LZ-'))||r.id.startsWith('LE-');
   if(sp==='websearch')return r.id.startsWith('HT-')||r.id.startsWith('ZG-')||r.id.startsWith('LE-')||r.id.startsWith('HLM-')||r.id.startsWith('LZ-');
+  if(sp==='20261221n')return r.id.startsWith('HT-N20261221-');
   if(sp==='20261220n')return r.id.startsWith('HT-N20261220-');
   if(sp==='20261219n')return r.id.startsWith('HT-N20261219-');
   if(sp==='20261218n')return r.id.startsWith('HT-N20261218-');
